@@ -26,7 +26,8 @@ should be impossible to tell from the ones the editor shaped by hand.
   `main`; the publish workflow does the posting. Do not post, message or email anything by any
   other route, and do not touch anything outside this repository.
 - **One post a day, at 6 am Pacific.** Nothing is released at any other hour. A story that
-  missed its morning waits for the next one.
+  missed its morning waits for the next one. (`story.py release` only works in the morning, from
+  5:55 to noon Pacific, and says so if you try it at another time.)
 - **Never in a strip:** the graphic output of the model in No. 38 or anything like it, the
   recipe for steering a model (layer or neuron numbers), instructions that would help someone
   do harm, or a private person's name.
@@ -66,17 +67,23 @@ Read `status`.
   `gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -F 'inputs[dry_run]=false'`,
   watch the run (`gh run list --workflow=publish.yml --limit 1`, `gh run view <id> --log | grep notice`),
   and report what happened.
-- *A draft is dated today or earlier.* The morning release did not happen. Do not release it
-  now. `python3 -I tools/story.py redate <slug> "<tomorrow>"`, commit, push, say so in the
-  report, and treat tomorrow as filled.
+- *A draft is marked "its morning has passed"* (it is dated today or earlier). The morning
+  release did not happen. Do not release it now. `python3 -I tools/story.py reschedule` gives it
+  tomorrow morning and moves any later drafts along a day; commit, push, say so in the report,
+  and treat tomorrow as filled. If its news has been overtaken since it was written,
+  `python3 -I tools/story.py remove <slug>` instead, and tomorrow is open.
+- *Status says "more than one for one morning" or that the dates do not run in order.* The same
+  cure: `python3 -I tools/story.py reschedule`, commit, push.
 - *Tomorrow's draft exists but its carousel is "NOT READY".* Someone started it and did not
   finish. Finish it (steps 7 and 8) before anything else; do not start a second story.
+- *A reserve story on the shelf is "NOT COMPLETE".* It does not count and cannot be used. On a
+  night for a reserve story, finish that one instead of starting another.
 
 ### 2. Decide what tonight is for
 
 - **Tomorrow morning is OPEN:** make tomorrow's story (steps 3–9).
-- **Tomorrow is filled and the shelf holds fewer than two reserve stories:** make one reserve
-  story for the shelf (steps 3–9 with the shelf differences in "Reserve stories" below).
+- **Tomorrow is filled and the shelf holds fewer than two complete reserve stories:** make one
+  reserve story for the shelf (steps 3–9 with the shelf differences in "Reserve stories" below).
 - **Tomorrow is filled and the shelf has two:** report the state in two lines and stop.
 
 ### 3. Find the story
@@ -237,8 +244,9 @@ Reply to change anything or to skip it. Otherwise it posts at 6 am Pacific.
 
 If the editor answers in that conversation: make the change (`story.py update`, re-render the
 slides the change touches, run the caption tool again if the headline or first bubble changed,
-commit, push) and show the result; "skip" means `story.py remove <slug>`, commit, push; "do the
-other one" means do the other one. Whatever the edit was, add the lesson to `STYLE.md`.
+commit, push) and show the result; "skip" means `story.py remove <slug>`, commit, push (the
+morning run then takes a reserve story if the shelf has one); "do the other one" means do the
+other one. Whatever the edit was, add the lesson to `STYLE.md`.
 
 ---
 
@@ -251,16 +259,25 @@ A few minutes of work. Nothing is written or drawn here.
    - *"ready"*: go on.
    - *"nothing to release", and status shows a story already published for today*: it is out;
      skip to step 4.
-   - *"nothing to release", nothing published today*: `python3 -I tools/story.py unshelve` to take
-     a reserve story for today, then check again. Empty shelf: report that the morning has no
-     story, and stop.
+   - *"nothing to release", nothing published today*: `python3 -I tools/story.py unshelve` takes
+     the oldest reserve story for this morning (drafts waiting for later mornings keep their
+     mornings and move up a number), then check again. Empty shelf: report that the morning has
+     no story, and stop.
+   - *"an older draft is in the way"* or *"2 drafts are dated"*: a morning was missed.
+     `python3 -I tools/story.py reschedule`: the oldest waiting draft takes this morning and the
+     others move along a day. Check again.
    - *"not ready"* (the carousel is incomplete): try the obvious repair once (render the slides
-     again, write the caption). Still not ready: use the shelf as above after
-     `story.py redate <slug> "<tomorrow>"`; or, with an empty shelf, `release --force`, which sends
-     the strip to Instagram without the drawing.
+     again, write the caption). Still not ready: `python3 -I tools/story.py unshelve`: the reserve
+     story takes this morning and the unfinished draft moves to tomorrow, where the evening run
+     will finish it. Empty shelf: `release --force`, which sends the strip to Instagram without
+     the drawing.
+
+   Whatever `unshelve` or `reschedule` changed goes out in the same commit and push as the release.
 3. **Release at 6:00.** Wait for the hour
    (`until [ "$(TZ=America/Los_Angeles date +%H%M)" -ge 0600 ]; do sleep 5; done`; if the run
-   started late, go at once), then:
+   started late, go at once: the tool releases until noon Pacific. After noon it refuses, and
+   the story waits: `python3 -I tools/story.py reschedule`, commit, push, and report that today
+   had no post), then:
    ```bash
    python3 -I tools/story.py release
    git add -A && git commit -m "Publish No. <N>: <short headline>" && git pull --rebase && git push
@@ -284,17 +301,21 @@ A few minutes of work. Nothing is written or drawn here.
 
 A reserve story is a finished story with no date, kept for a morning when there is nothing else.
 It lives in `reels/shelf-<slug>/`: `story.json` (as in step 6), the frames, `final/`, `shots.js`,
-the rendered `slides-4x5/` and `web/`, and `carousel.json` whose `images` point into that folder.
+the rendered `slides-4x5/` and `web/`, and `carousel.json` whose `images` point into that folder
+(`reels/shelf-<slug>/slides-4x5/slide-01.png`, …) and whose `record` is
+`{ "id": "shelf", "key": "igSlideshow" }`; both are rewritten when the story takes a number.
 
 Making one is the evening run with these differences: it must not be tied to a day (a paper, a
 report, a trend, told without "this week" or "on Tuesday"; nothing that will be stale in a
 month); skip `story.py add`; put everything in `reels/shelf-<slug>/` instead of `reels/no<N>/`;
 write the caption with `python3 -I tools/carousel_caption.py reels/shelf-<slug> "#Tags"`; finish
-with `python3 -I tools/story.py shelve reels/shelf-<slug>`, which checks it is complete. Tell
-the editor it is a reserve, with the strip and the slide sheet, the same way.
+with `python3 -I tools/story.py shelve reels/shelf-<slug>`, which checks it is complete and
+notes when it was shelved (the oldest is used first). Tell the editor it is a reserve, with the
+strip and the slide sheet, the same way.
 
-`story.py unshelve [--date D]` moves the oldest one into the list as a dated draft and renumbers
-its pictures.
+`story.py unshelve [--date D]` (default: today) moves the oldest one into the list as a dated
+draft, pictures and all. It steps in front of any draft dated that morning or later: those move
+up a number, and a day along where they would share a morning.
 
 ## When things go wrong
 
@@ -315,7 +336,7 @@ its pictures.
 | | |
 |---|---|
 | `tools/build_site4.py` | every story (the `threads` list), newest first; drafts marked `draft=True` |
-| `tools/story.py` | status, corpus, add, update, redate, remove, release, shelve, unshelve |
+| `tools/story.py` | status, corpus, add, update, show, redate, reschedule, remove, release, shelve, unshelve |
 | `tools/art.py` | render (Higgsfield frames), wait, tile, pad, crop, tone |
 | `tools/carousel_caption.py` | writes the Instagram caption into the manifest |
 | `tools/build_site7.py` | builds the site (run by `story.py release`) |

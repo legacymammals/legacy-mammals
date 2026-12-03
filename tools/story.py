@@ -11,18 +11,26 @@
 #   python3 -I tools/story.py corpus [--last 20]
 #       Every strip as plain text, newest first: read it before writing one.
 #   python3 -I tools/story.py add story.json [--date "Dec 5, 2026"]
-#       Adds a draft at the top of the list (default date: tomorrow, Pacific time) and prints its folio.
+#       Adds a draft (default date: tomorrow, Pacific time) and prints its folio. It goes on top of the list,
+#       or under any draft dated later, which then moves up a number with its pictures.
 #       story.json: {"href", "title", "shared_by": "mech"|"meatbag", "slug", "chat": [["mech", "..."], ["meatbag", "..."]]}
 #   python3 -I tools/story.py update story.json
 #       Rewrites the draft that has this slug (the headline, link and bubbles) from the file.
 #   python3 -I tools/story.py show <slug or folio>
 #       Prints a story as story.json (to edit and feed back to update).
 #   python3 -I tools/story.py redate <slug> "Dec 6, 2026"
+#       One draft to another morning, when that morning is free and the order of the drafts stays the same.
+#   python3 -I tools/story.py reschedule [--from "Dec 6, 2026"]
+#       Lines the drafts up again after a missed morning: oldest first, none in the past, one a morning. The
+#       oldest waiting draft takes the first morning that can still happen (today until noon Pacific when
+#       nothing has gone out today, otherwise tomorrow) and the others follow; a draft already on a later
+#       free morning stays there.
 #   python3 -I tools/story.py remove <slug>
 #       Takes a draft out of the list; its pictures move to reels/removed-<slug>/ and later drafts move down a number.
 #   python3 -I tools/story.py release [--date "Dec 5, 2026"] [--check]
 #       Publishes the draft dated today (Pacific): clears its draft mark and rebuilds the site. Refuses when
-#       there is no such draft, when an older draft is in the way, or when its carousel is incomplete.
+#       there is no such draft, when an older draft is in the way, when its carousel is incomplete, or when
+#       it is not morning (5:55 to noon Pacific; --anytime only if the editor asked for a release right now).
 #       --check does everything except change files. Commit and push afterwards: the push posts it everywhere.
 #       --force releases a story whose carousel is not complete: the manifest is set aside and Instagram gets
 #       the strip itself instead of the drawing. A last resort for a morning with nothing else.
@@ -30,6 +38,9 @@
 #       Checks that a reserve story on the shelf is complete.
 #   python3 -I tools/story.py unshelve [--date "Dec 5, 2026"]
 #       Moves the oldest reserve story into the list as a draft for that date (default today), pictures and all.
+#       It steps in front of any draft dated that day or later: those move up a number, and one morning on
+#       where they would collide.
+# Dates are written "Dec 5, 2026"; the words today and tomorrow (Pacific) are accepted too.
 import sys, os, re, json, html, shutil, subprocess, datetime
 from urllib.parse import urlparse
 
@@ -52,6 +63,8 @@ def fmt(d):
 
 
 def parse(s):
+    if s.strip().lower() in ("today", "tomorrow"):
+        return pacific_now().date() + datetime.timedelta(days=s.strip().lower() == "tomorrow")
     try:
         return datetime.datetime.strptime(s.strip(), "%b %d, %Y").date()
     except ValueError:
@@ -86,24 +99,25 @@ def folios():
     return rows, published, drafts, M, H
 
 
-def carousel_state(folio):
-    d = os.path.join(ROOT, "reels", f"no{folio}")
+def manifest_state(rel, record=None):
+    """Is the drawn carousel in this folder (a repo path such as reels/no62 or reels/shelf-<slug>) complete?"""
+    d = os.path.join(ROOT, rel)
     man = os.path.join(d, "carousel.json")
     if not os.path.exists(man):
-        return False, "no reels/no%d/carousel.json" % folio
+        return False, "no %s/carousel.json" % rel
     try:
         m = json.load(open(man, encoding="utf-8"))
     except Exception as e:
         return False, "carousel.json does not parse: %s" % e
-    if (m.get("record") or {}).get("id") != f"no-{folio}":
-        return False, "carousel.json records %r, not no-%d" % ((m.get("record") or {}).get("id"), folio)
+    if record and (m.get("record") or {}).get("id") != record:
+        return False, "carousel.json records %r, not %s" % ((m.get("record") or {}).get("id"), record)
     imgs = m.get("images") or []
     if len(imgs) < 2:
         return False, "carousel.json lists fewer than two slides"
     missing = [p for p in imgs if not os.path.exists(os.path.join(ROOT, p))]
     if missing:
         return False, "slides missing: " + ", ".join(missing[:3])
-    wrong = [p for p in imgs if not p.startswith(f"reels/no{folio}/")]
+    wrong = [p for p in imgs if not p.startswith(rel + "/")]
     if wrong:
         return False, "slides point at another folder: " + wrong[0]
     if not (m.get("caption") or "").strip():
@@ -113,6 +127,26 @@ def carousel_state(folio):
     if nweb != len(imgs) - 1:
         return False, "web/ has %d slides for the site, expected %d (every slide but the end card)" % (nweb, len(imgs) - 1)
     return True, "%d slides" % len(imgs)
+
+
+def carousel_state(folio):
+    return manifest_state(f"reels/no{folio}", f"no-{folio}")
+
+
+def shelf_state(name):
+    """A reserve story's folder (reels/<name>): its story.json must be a valid story and its carousel complete."""
+    rel = "reels/" + name
+    try:
+        s = json.load(open(os.path.join(ROOT, rel, "story.json"), encoding="utf-8"))
+    except Exception as e:
+        return False, "no readable story.json (%s)" % type(e).__name__
+    try:
+        validate(s)
+    except SystemExit as e:
+        return False, str(e)
+    if name != "shelf-" + s["slug"]:
+        return False, "the folder is not named after its slug (shelf-%s)" % s["slug"]
+    return manifest_state(rel)
 
 
 def entry_text(s, date, draft=True):
@@ -206,6 +240,63 @@ def rewrite_manifest(folder, folio):
         json.dump(m, f, indent=2, ensure_ascii=False); f.write("\n")
 
 
+DAY = datetime.timedelta(days=1)
+
+
+def set_date(text, slug, date):
+    a, b = extent(text, slug)
+    return text[:a] + re.sub(r'dict\(date="[^"]*"', f'dict(date="{date}"', text[a:b], count=1) + text[b:]
+
+
+def first_morning(published):
+    """The first morning a waiting story can still take: today until noon Pacific when nothing has gone out
+    today, otherwise tomorrow."""
+    now = pacific_now()
+    out_today = any(t["date"] == today() for _, t in published)
+    return now.date() if now.hour < 12 and not out_today else now.date() + DAY
+
+
+def line_up(text, drafts, published, floor=None):
+    """Re-dates the drafts, oldest first, so that no two share a morning, none sits on a morning that already
+    has a published story, their dates run in the order of their numbers and (with a floor) none is before it.
+    A draft that is already on a free later morning keeps it. Returns the new text and what changed."""
+    taken = {t["date"] for _, t in published}
+    prev, changes = None, []
+    for f, t in drafts:
+        d = parse(t["date"])
+        if floor and d < floor:
+            d = floor
+        if prev and d <= prev:
+            d = prev + DAY
+        while fmt(d) in taken:
+            d += DAY
+        if fmt(d) != t["date"]:
+            text = set_date(text, t["slug"], fmt(d))
+            changes.append((f, t["slug"], t["date"], fmt(d)))
+        prev = d
+    return text, changes
+
+
+def place(text, entry, date, drafts, total):
+    """Where a new draft goes. Drafts are kept in date order, newest on top, because they are released in
+    list order: so it is written under any draft dated the same day or later and takes the lowest of their
+    numbers. Returns the new text, the new draft's number, and the drafts that each move up one."""
+    later = [(f, t) for f, t in drafts if parse(t["date"]) >= parse(date)]
+    if not later:
+        return insert_top(text, entry, date), total + 1, []
+    a, b = extent(text, later[0][1]["slug"])
+    return text[:b] + entry + text[b:], later[0][0], later
+
+
+def bump(later):
+    """Moves the pictures of drafts that went up a number: reels/no<f>/ to reels/no<f+1>/, newest first."""
+    for f, t in sorted(later, key=lambda r: -r[0]):
+        src, dst = os.path.join(ROOT, "reels", f"no{f}"), os.path.join(ROOT, "reels", f"no{f + 1}")
+        if os.path.isdir(src):
+            shutil.move(src, dst); rewrite_manifest(dst, f + 1)
+        print(f"{t['slug']} is now No. {f + 1}" + (f"; its pictures moved to reels/no{f + 1}/" if os.path.isdir(dst) else ""))
+
+
 # ------------------------------------------------------------------ commands
 def status():
     rows, published, drafts, M, H = folios()
@@ -217,15 +308,19 @@ def status():
         print("drafts (released oldest first):")
         for f, t in drafts:
             ok, why = carousel_state(f)
-            late = "  <-- dated in the past; release, redate or remove it" if parse(t["date"]) < now.date() else ""
+            missed = parse(t["date"]) < now.date() or (parse(t["date"]) == now.date() and now.hour >= 12)
+            late = "  <-- its morning has passed: story.py reschedule (or remove it)" if missed else ""
             print(f"  No. {f}  {t['date']:>13}  {t['slug']}\n          carousel: {'complete, ' + why if ok else 'NOT READY: ' + why}{late}")
+        ds = [parse(t["date"]) for _, t in drafts]
+        if any(b <= a for a, b in zip(ds, ds[1:])):
+            print("  <-- the drafts' dates do not run in the order of their numbers: story.py reschedule")
     else:
         print("drafts: none")
-    dated = {t["date"] for _, t in rows}
     for off, label in ((0, "this morning"), (1, "tomorrow morning"), (2, "the morning after")):
         d = today(off)
         who = [f"No. {f}{' (draft)' if t.get('draft') else ''}" for f, t in rows if t["date"] == d]
-        print(f"  {label} ({d}): {', '.join(who) if who else 'OPEN'}")
+        clash = "  <-- more than one for one morning: story.py reschedule" if len(who) > 1 and any(t.get("draft") for _, t in rows if t["date"] == d) else ""
+        print(f"  {label} ({d}): {', '.join(who) if who else 'OPEN'}{clash}")
     try:
         ledger = json.load(open(os.path.join(ROOT, "social", "posted.json"), encoding="utf-8"))["posted"]
         f = top[0]
@@ -238,8 +333,10 @@ def status():
             print(f"No. {f} is on the site but NOT in the ledger: it has not been posted to X or Instagram yet")
     except Exception as e:
         print("could not read the ledger:", e)
-    shelf = sorted(d for d in os.listdir(os.path.join(ROOT, "reels")) if d.startswith("shelf-"))
-    print("shelf (reserve stories):", ", ".join(shelf) if shelf else "empty")
+    states = [(n,) + shelf_state(n) for n in shelf_folders()]
+    print("shelf (reserve stories):", f"{sum(ok for _, ok, _ in states)} complete" if states else "empty")
+    for n, ok, why in states:
+        print(f"  {n}: {'complete, ' + why if ok else 'NOT COMPLETE: ' + why}")
 
 
 def corpus(last):
@@ -277,14 +374,25 @@ def add(path, date):
         sys.exit("there is already a story with this slug; use update")
     if any(t["date"] == date for _, t in rows if t.get("draft")):
         sys.exit(f"a draft is already dated {date}; one story a morning")
-    newest = max((parse(t["date"]) for _, t in rows), default=None)
-    if newest and parse(date) < newest:
-        sys.exit(f"{date} is before the newest story in the list ({fmt(newest)}); stories are added in date order")
-    text = open(SRC, encoding="utf-8").read()
-    write(insert_top(text, entry_text(s, date), date))
-    rows, published, drafts, M, H = folios()
-    folio = next(f for f, t in rows if t["slug"] == s["slug"])
+    if any(t["date"] == date for _, t in published):
+        sys.exit(f"a story is already published for {date}; one story a morning")
+    if parse(date) < pacific_now().date():
+        sys.exit(f"{date} has passed")
+    text0 = open(SRC, encoding="utf-8").read()
+    text, folio, later = place(text0, entry_text(s, date), date, drafts, len(rows))
+    if later and os.path.exists(os.path.join(ROOT, "reels", f"no{later[-1][0] + 1}")):
+        sys.exit(f"reels/no{later[-1][0] + 1}/ already exists; clear it first")
+    write(text)
+    try:
+        ok = next(f for f, t in folios()[0] if t["slug"] == s["slug"]) == folio
+    except SystemExit:
+        write(text0); raise
+    if not ok:
+        write(text0); sys.exit("the new draft did not land where it should; nothing was changed")
+    bump(later)
     print(f"added as a draft dated {date}: No. {folio}; its pictures go in reels/no{folio}/")
+    if not later and os.path.isdir(os.path.join(ROOT, "reels", f"no{folio}")):
+        print(f"note: reels/no{folio}/ already holds files; make sure they belong to this story")
     for n in notes:
         print("note:", n)
 
@@ -320,11 +428,33 @@ def redate(slug, date):
     hit = [(f, t) for f, t in drafts if t["slug"] == slug]
     if not hit:
         sys.exit("no draft with slug " + slug)
-    text = open(SRC, encoding="utf-8").read()
-    a, b = extent(text, slug)
-    entry = re.sub(r'dict\(date="[^"]*"', f'dict(date="{date}"', text[a:b], count=1)
-    write(text[:a] + entry + text[b:])
+    f, d = hit[0][0], parse(date)
+    if d < pacific_now().date():
+        sys.exit(f"{date} has passed")
+    if any(t["date"] == date for _, t in rows if t["slug"] != slug):
+        sys.exit(f"another story is already dated {date}; one story a morning (story.py reschedule lines the drafts up)")
+    if any((g < f and parse(t["date"]) > d) or (g > f and parse(t["date"]) < d) for g, t in drafts if g != f):
+        sys.exit("that would put the drafts out of order: they are released in the order of their numbers "
+                 "(story.py reschedule lines them up; to run a later draft first, remove the earlier one)")
+    write(set_date(open(SRC, encoding="utf-8").read(), slug, date))
     print(f"{slug} is now dated {date}")
+
+
+def reschedule(start):
+    rows, published, drafts, M, H = folios()
+    if not drafts:
+        print("no drafts; nothing to reschedule"); return
+    floor = parse(start) if start else first_morning(published)
+    if floor < pacific_now().date():
+        sys.exit("that morning has passed")
+    text, changes = line_up(open(SRC, encoding="utf-8").read(), drafts, published, floor)
+    if not changes:
+        print("nothing to move: " + ", ".join(f"No. {f} on {t['date']}" for f, t in drafts)); return
+    write(text)
+    folios()  # proves the file still loads
+    for f, slug, old, new in changes:
+        print(f"No. {f} {slug}: {old} -> {new}")
+    print("commit and push")
 
 
 def remove(slug):
@@ -351,15 +481,19 @@ def remove(slug):
     print("removed the draft", slug)
 
 
-def release(date, check, force=False):
+def release(date, check, force=False, anytime=False):
     date = fmt(parse(date)) if date else today()
     rows, published, drafts, M, H = folios()
+    now = pacific_now()
+    if not check and not anytime and not (5 * 60 + 55 <= now.hour * 60 + now.minute < 12 * 60):
+        sys.exit(f"it is {now.strftime('%H:%M')} Pacific: stories are released at 6 am (this works from 5:55 to noon). A story that "
+                 "missed its morning waits for the next one: story.py reschedule. Only if the editor asked for a release right now: add --anytime")
     due = [(f, t) for f, t in drafts if t["date"] == date]
     if not due:
         on_site = [f for f, t in published if t["date"] == date]
         sys.exit(f"nothing to release: no draft is dated {date}" + (f" (No. {on_site[0]} is already published for that date)" if on_site else ""))
     if len(due) > 1:
-        sys.exit(f"{len(due)} drafts are dated {date}; one story a morning")
+        sys.exit(f"{len(due)} drafts are dated {date}; one story a morning. story.py reschedule lines them up (the oldest keeps the morning)")
     folio, t = due[0]
     queued = ""
     if drafts[0][0] != folio:
@@ -368,7 +502,8 @@ def release(date, check, force=False):
         if check and all(pacific_now().date() <= parse(x["date"]) < parse(date) for _, x in older):
             queued = " (after " + ", ".join(f"No. {f} on {x['date']}" for f, x in older) + ")"
         else:
-            sys.exit(f"an older draft is in the way: No. {drafts[0][0]} {drafts[0][1]['slug']} dated {drafts[0][1]['date']}. Remove or release it first, or the numbers and pictures will not line up")
+            sys.exit(f"an older draft is in the way: No. {drafts[0][0]} {drafts[0][1]['slug']} dated {drafts[0][1]['date']}. Drafts go out in the order of their "
+                     "numbers: story.py reschedule gives the oldest the next morning and moves the rest along (or remove the older one)")
     ok, why = carousel_state(folio)
     if not ok and not force:
         sys.exit(f"No. {folio} is not ready: {why}")
@@ -402,41 +537,73 @@ def shelve(folder):
     full = os.path.join(ROOT, folder)
     if not re.fullmatch(r"reels/shelf-[a-z0-9-]+", folder) or not os.path.isdir(full):
         sys.exit("a reserve story lives in reels/shelf-<slug>/")
+    ok, why = shelf_state(os.path.basename(folder))
+    if not ok:
+        sys.exit("the reserve story is not complete: " + why)
     s = json.load(open(os.path.join(full, "story.json"), encoding="utf-8"))
     notes = validate(s)
-    if folder != "reels/shelf-" + s["slug"]:
-        sys.exit("the folder is named after the slug: reels/shelf-" + s["slug"])
     m = json.load(open(os.path.join(full, "carousel.json"), encoding="utf-8"))
-    missing = [p for p in m.get("images", []) if not os.path.exists(os.path.join(ROOT, p))]
-    if len(m.get("images", [])) < 2 or missing or not (m.get("caption") or "").strip():
-        sys.exit("the reserve story's carousel is not complete: " + (", ".join(missing[:3]) or "slides or caption missing"))
+    if not s.get("shelved"):
+        s["shelved"] = pacific_now().strftime("%Y-%m-%d %H:%M")
+        with open(os.path.join(full, "story.json"), "w", encoding="utf-8") as f:
+            json.dump(s, f, indent=2, ensure_ascii=False); f.write("\n")
     print(f"on the shelf and complete: {s['slug']}, {len(m['images'])} slides")
     for n in notes:
         print("note:", n)
 
 
+def shelf_folders():
+    """The reserve stories, oldest first. Age is the "shelved" date in story.json (a file's time means nothing
+    in a fresh clone), then the name."""
+    out = []
+    for d in os.listdir(os.path.join(ROOT, "reels")):
+        if d.startswith("shelf-") and os.path.isdir(os.path.join(ROOT, "reels", d)):
+            try:
+                when = str(json.load(open(os.path.join(ROOT, "reels", d, "story.json"), encoding="utf-8")).get("shelved", ""))
+            except Exception:
+                when = ""
+            out.append((when or "9999", d))
+    return [d for _, d in sorted(out)]
+
+
 def unshelve(date):
     date = fmt(parse(date)) if date else today()
-    shelf = sorted((os.path.getmtime(os.path.join(ROOT, "reels", d)), d) for d in os.listdir(os.path.join(ROOT, "reels")) if d.startswith("shelf-"))
+    shelf = [n for n in shelf_folders() if shelf_state(n)[0]]
     if not shelf:
-        sys.exit("the shelf is empty")
-    folder = os.path.join(ROOT, "reels", shelf[0][1])
+        sys.exit("the shelf is empty" if not shelf_folders() else "nothing on the shelf is complete: " + "; ".join(f"{n}: {shelf_state(n)[1]}" for n in shelf_folders()))
+    folder = os.path.join(ROOT, "reels", shelf[0])
     s = json.load(open(os.path.join(folder, "story.json"), encoding="utf-8"))
     validate(s)
     rows, published, drafts, M, H = folios()
-    if any(t["date"] == date for _, t in rows if t.get("draft")):
-        sys.exit(f"a draft is already dated {date}")
-    text = open(SRC, encoding="utf-8").read()
-    write(insert_top(text, entry_text(s, date), date))
-    rows, published, drafts, M, H = folios()
-    folio = next(f for f, t in rows if t["slug"] == s["slug"])
+    if any(t["slug"] == s["slug"] for _, t in rows):
+        sys.exit("a story with this slug is already in the list: " + s["slug"])
+    if any(t["date"] == date for _, t in published):
+        sys.exit(f"a story is already published for {date}; give another morning with --date")
+    if parse(date) < pacific_now().date():
+        sys.exit(f"{date} has passed")
+    text0 = open(SRC, encoding="utf-8").read()
+    text, folio, later = place(text0, entry_text(s, date), date, drafts, len(rows))
+    top = (later[-1][0] if later else folio - 1) + 1     # the folder the move ends in: the newest draft's new one, or the story's own
+    if os.path.exists(os.path.join(ROOT, "reels", f"no{top}")):
+        sys.exit(f"reels/no{top}/ already exists; clear it first")
+    write(text)
+    try:
+        ok = next(f for f, t in folios()[0] if t["slug"] == s["slug"]) == folio
+    except SystemExit:
+        write(text0); raise
+    if not ok:
+        write(text0); sys.exit("the reserve story did not land where it should; nothing was changed")
+    bump(later)
     dst = os.path.join(ROOT, "reels", f"no{folio}")
-    if os.path.exists(dst):
-        write(text)
-        sys.exit(f"reels/no{folio}/ already exists; clear it first")
     shutil.move(folder, dst)
     rewrite_manifest(dst, folio)
     print(f"took {s['slug']} off the shelf: a draft dated {date}, No. {folio}, pictures in reels/no{folio}/")
+    rows, published, drafts, M, H = folios()
+    text, changes = line_up(open(SRC, encoding="utf-8").read(), drafts, published)   # a draft it stepped in front of waits one more morning
+    if changes:
+        write(text); folios()
+        for f, slug, old, new in changes:
+            print(f"No. {f} {slug} waits: {old} -> {new}")
 
 
 if __name__ == "__main__":
@@ -444,8 +611,9 @@ if __name__ == "__main__":
     opt = lambda name: (a.pop(a.index(name) + 1), a.remove(name))[0] if name in a and a.index(name) + 1 < len(a) else None
     date = opt("--date")
     last = opt("--last")
-    check, force = "--check" in a, "--force" in a
-    a = [x for x in a if x not in ("--check", "--force")]
+    start = opt("--from")
+    check, force, anytime = "--check" in a, "--force" in a, "--anytime" in a
+    a = [x for x in a if x not in ("--check", "--force", "--anytime")]
     cmd = a[0] if a else ""
     if cmd == "status": status()
     elif cmd == "add" and len(a) == 2: add(a[1], date)
@@ -453,8 +621,9 @@ if __name__ == "__main__":
     elif cmd == "show" and len(a) == 2: show(a[1])
     elif cmd == "redate" and len(a) == 3: redate(a[1], a[2])
     elif cmd == "remove" and len(a) == 2: remove(a[1])
-    elif cmd == "release": release(date, check, force)
+    elif cmd == "reschedule": reschedule(start or date)
+    elif cmd == "release": release(date, check, force, anytime)
     elif cmd == "corpus": corpus(int(last) if last else 0)
     elif cmd == "shelve" and len(a) == 2: shelve(a[1])
     elif cmd == "unshelve": unshelve(date)
-    else: sys.exit("usage: story.py status | corpus [--last N] | add <story.json> [--date D] | update <story.json> | show <slug|folio> | redate <slug> <date> | remove <slug> | release [--date D] [--check] [--force] | shelve <folder> | unshelve [--date D]")
+    else: sys.exit("usage: story.py status | corpus [--last N] | add <story.json> [--date D] | update <story.json> | show <slug|folio> | redate <slug> <date> | reschedule [--from D] | remove <slug> | release [--date D] [--check] [--force] [--anytime] | shelve <folder> | unshelve [--date D]")
