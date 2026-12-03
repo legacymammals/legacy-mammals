@@ -75,6 +75,19 @@ These rules all came from notes on finished slides.
   (`pos: "top"`, `side`, `w`). Ask for heads "no higher than the middle of the picture" and "plain
   wall, one flat colour to the top", then add headroom with `tools/art.py pad` and keep the top of
   the frame in the crop with `focus: "50% 0%"`. If a long bubble still reaches a head, pad more.
+- **A long bubble needs room.** Mech's opener runs 60 to 110 words and its bubble covers the top
+  half of a slide: use a closer shot of him with 300 or more rows of pad and `w: "70%"` or wider.
+  An answer of more than about 60 words beside a question will reach the heads in a wide shot:
+  split it at a sentence break and give the second half its own slide (No. 62, slides 3 and 4).
+- **A small headline gets cropped in.** If the lettering in the best title take fills less than
+  60 % of the frame, `tools/art.py crop <take> final/01-title.jpg <cx> <cy> <fraction>` cuts a 4:5
+  window around it and enlarges it.
+- **One wall colour.** Takes of the same room can come back in two shades. `tools/art.py tone
+  <reference> <frames...>` brings them to one; a take that is far off gets rendered again.
+- **Say where they sit, every time.** A "the only change is ..." render still moves people unless
+  the prompt repeats it: "Meatbag stays on the chair at the far left ... Mech stays on the chair
+  nearest the door, three empty chairs away from her." Reject a take where anyone has moved,
+  grown, or turned around.
 - **Whole pictures.** Reject takes with a dark band, a border, or furniture and windows jammed
   against the frame edge; re-prompt ("the whole photocopier inside the picture with plain wall to
   its right"). `art.py pad` paints out a thin band at the top, nothing else.
@@ -89,7 +102,7 @@ These rules all came from notes on finished slides.
   faces clear, every bubble inside the frame, the same room throughout, the lines exactly the
   strip's lines.
 
-The tools: `tools/art.py render | wait | tile | pad` (ask for frames, wait and pull, contact
-sheet, headroom), `reels/slides-strip.js <folder> --ratio 4:5` (the slides and the site's JPEGs),
+The tools: `tools/art.py render | wait | tile | pad | crop | tone` (ask for frames, wait and pull,
+contact sheet, headroom, crop in on a title, match wall colours), `reels/slides-strip.js <folder> --ratio 4:5` (the slides and the site's JPEGs),
 `tools/carousel_caption.py` (the caption). A render is three takes of one prompt, about nine cents
 a take; a story takes eight to twelve renders.

@@ -178,7 +178,7 @@ starting. Then:
    "The same <place> as image 3, closer on Mech …, his head no higher than the middle of the
    picture; above him the plain wall, one flat colour to the top. No words anywhere." Wait, tile,
    look, pick; render again what fails the rules.
-4. **Headroom.** Copy each pick into `reels/no<N>/final/` with
+4. **Headroom.** (Recent worked examples: `reels/no62/shots.js` with `reels/no62/notes.md`.) Copy each pick into `reels/no<N>/final/` with
    `python3 -I tools/art.py pad <take> reels/no<N>/final/03-wide.jpg <rows>`: about 100–200 rows
    for a wide shot, 250–350 for a close-up under a long bubble; the title usually 0.
    `cp reels/endcard-4x5.png reels/no<N>/final/<last>-end.png`.
@@ -311,7 +311,7 @@ its pictures.
 |---|---|
 | `tools/build_site4.py` | every story (the `threads` list), newest first; drafts marked `draft=True` |
 | `tools/story.py` | status, corpus, add, update, redate, remove, release, shelve, unshelve |
-| `tools/art.py` | render (Higgsfield frames), wait, tile, pad |
+| `tools/art.py` | render (Higgsfield frames), wait, tile, pad, crop, tone |
 | `tools/carousel_caption.py` | writes the Instagram caption into the manifest |
 | `tools/build_site7.py` | builds the site (run by `story.py release`) |
 | `reels/slides-strip.js` | frames + lines → the 4:5 slides and the site's JPEGs |

@@ -361,8 +361,14 @@ def release(date, check, force=False):
     if len(due) > 1:
         sys.exit(f"{len(due)} drafts are dated {date}; one story a morning")
     folio, t = due[0]
+    queued = ""
     if drafts[0][0] != folio:
-        sys.exit(f"an older draft is in the way: No. {drafts[0][0]} {drafts[0][1]['slug']} dated {drafts[0][1]['date']}. Remove or release it first, or the numbers and pictures will not line up")
+        older = [(f, x) for f, x in drafts if f < folio]
+        # a check ahead of time is fine when the older drafts are simply due on earlier mornings
+        if check and all(pacific_now().date() <= parse(x["date"]) < parse(date) for _, x in older):
+            queued = " (after " + ", ".join(f"No. {f} on {x['date']}" for f, x in older) + ")"
+        else:
+            sys.exit(f"an older draft is in the way: No. {drafts[0][0]} {drafts[0][1]['slug']} dated {drafts[0][1]['date']}. Remove or release it first, or the numbers and pictures will not line up")
     ok, why = carousel_state(folio)
     if not ok and not force:
         sys.exit(f"No. {folio} is not ready: {why}")
@@ -373,7 +379,7 @@ def release(date, check, force=False):
             os.replace(man, man.replace("carousel.json", "carousel.off.json"))
         why = "NO drawn carousel (" + why + "); Instagram gets the strip"
     if check:
-        print(f"ready: No. {folio} {t['slug']} dated {date}, {why}; headline: {t['title']}")
+        print(f"ready{queued}: No. {folio} {t['slug']} dated {date}, {why}; headline: {t['title']}")
         return
     text = open(SRC, encoding="utf-8").read()
     a, b = extent(text, t["slug"])

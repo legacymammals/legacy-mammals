@@ -13,6 +13,11 @@
 #   python3 -I tools/art.py pad reels/no62/frame-03-mech-2.jpeg reels/no62/final/02-mech.jpg 260
 #       Copies a frame into final/ with ADD rows of its own wall colour on top (room for the bubbles), after
 #       painting over any dark band the generator left along the top edge. ADD 0 just cleans and copies.
+#   python3 -I tools/art.py crop reels/no62/frame-01-title-2.jpeg reels/no62/final/01-title.jpg 0.5 0.45 0.74
+#       A 4:5 window on a frame (centre x, centre y, fraction of the width kept), enlarged to the slide size:
+#       for a title whose lettering fills less than 60% of the frame.
+#   python3 -I tools/art.py tone reels/no62/final/04-point.jpg reels/no62/final/03-wide.jpg reels/no62/final/02-mech.jpg
+#       Brings the wall colour of the later frames to the first one's, when takes of one room came out in two shades.
 import sys, os, subprocess, json, time
 
 REPO = "legacymammals/legacy-mammals"
@@ -122,10 +127,40 @@ def pad(src, dst, add):
     print(dst, a.shape[1], "x", a.shape[0])
 
 
+def crop(src, dst, cx, cy, frac):
+    """A 4:5 window on a frame, centred at (cx, cy) as fractions of the picture, frac of its width wide, enlarged to 1080 x 1350."""
+    from PIL import Image
+    im = Image.open(src).convert("RGB"); W, H = im.size
+    w = int(W * float(frac)); h = int(w * 1.25)
+    if h > H:
+        h = H; w = int(h / 1.25)
+    x0 = max(0, min(W - w, int(W * float(cx)) - w // 2)); y0 = max(0, min(H - h, int(H * float(cy)) - h // 2))
+    os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
+    im.crop((x0, y0, x0 + w, y0 + h)).resize((1080, 1350), Image.LANCZOS).save(dst, quality=95)
+    print(dst, "from", (x0, y0, w, h))
+
+
+def tone(ref, frames):
+    """Bring each frame's wall to the reference frame's wall colour (the top rows of each picture are bare wall)."""
+    from PIL import Image
+    import numpy as np
+    top = lambda a: a[: max(8, a.shape[0] // 25)].reshape(-1, 3).mean(0)
+    target = top(np.array(Image.open(ref).convert("RGB")).astype(float))
+    for f in frames:
+        a = np.array(Image.open(f).convert("RGB")).astype(float)
+        g = target / np.maximum(top(a), 1)
+        if np.abs(g - 1).max() < 0.012:
+            print(f, "already matches"); continue
+        if g.min() < 0.85 or g.max() > 1.18:
+            print(f, "is too far from the reference to tone (", g.round(2), "); render it again instead"); continue
+        Image.fromarray(np.clip(a * g[None, None, :], 0, 255).astype("uint8")).save(f, quality=95)
+        print(f, "toned", g.round(3))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a:
-        sys.exit(__doc__ or "usage: art.py render|wait|tile|pad ...")
+        sys.exit("usage: art.py render|wait|tile|pad|crop|tone ...")
     cmd, a = a[0], a[1:]
     if cmd == "render":
         style = "--no-style" not in a
@@ -143,5 +178,13 @@ if __name__ == "__main__":
         if len(a) != 3:
             sys.exit("usage: art.py pad <src> <dst> <rows to add on top>")
         pad(a[0], a[1], a[2])
+    elif cmd == "crop":
+        if len(a) != 5:
+            sys.exit("usage: art.py crop <src> <dst> <centre x 0-1> <centre y 0-1> <fraction of the width to keep>")
+        crop(*a)
+    elif cmd == "tone":
+        if len(a) < 2:
+            sys.exit("usage: art.py tone <reference frame> <frame> [<frame> ...]")
+        tone(a[0], a[1:])
     else:
-        sys.exit("usage: art.py render|wait|tile|pad ...")
+        sys.exit("usage: art.py render|wait|tile|pad|crop|tone ...")
