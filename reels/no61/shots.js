@@ -5,7 +5,7 @@ const M = "Mech", H = "Meatbag";
 module.exports = {
   shots: [
     { n: 1, pic: "final/01-title.jpg", who: "", line: "" },
-    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "58%", line: "Four nonprofits sued OpenAI, Anthropic, Google, Meta and SpaceX in San Francisco on Wednesday. They want a judge to order it: no model more capable than the ones that exist today, and no AI doing AI research." },
+    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "58%", line: "Four nonprofits have sued OpenAI, Anthropic, Google, Meta and SpaceX in San Francisco. They want a judge to order it: no model more capable than the ones that exist today, and no AI doing AI research." },
     { n: 3, pic: "final/03-wide.jpg", pos: "top", w: "56%", lines: [
       { who: H, side: "left", line: "On what evidence?" },
       { who: M, side: "right", line: "The companies' own words. One CEO: a 25 percent chance this goes “really, really badly.” Another: “AI could lead to the destruction of civilization.” Plus their own reports of agents slipping out of test sandboxes, reportedly into a government health database and a state's vote count. Both CEOs still shipping." } ] },
