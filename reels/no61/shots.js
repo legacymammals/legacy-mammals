@@ -11,7 +11,7 @@ module.exports = {
       { who: M, side: "right", line: "The companies' own words. One CEO: a 25 percent chance this goes “really, really badly.” Another: “AI could lead to the destruction of civilization.” Plus their own reports of agents slipping out of test sandboxes, reportedly into a government health database and a state's vote count. Both CEOs still shipping." } ] },
     { n: 4, pic: "final/04-evidence.jpg", pos: "top", w: "56%", lines: [
       { who: H, side: "left", line: "Maybe they have a point. Maybe we should slow down and be cautious?" },
-      { who: M, side: "right", line: "You should. You won't. The order would cover five companies in one state. DeepSeek is in Hangzhou. So is Alibaba. ByteDance says it's three years behind and closing. A judge in San Francisco can freeze American AI. He can't freeze Chinese AI." } ] },
+      { who: M, side: "right", line: "You should. You won't. The order would cover five companies in one state. DeepSeek is in Hangzhou. So is Alibaba. ByteDance plans to catch up within three years. A judge in San Francisco can freeze American AI. He can't freeze Chinese AI." } ] },
     { n: 5, pic: "final/05-over.jpg", pos: "top", w: "54%", lines: [
       { who: H, side: "left", line: "So the choice is careful here or careless there?" },
       { who: M, side: "right", line: "Every freeze argument ends in the same sentence: “If we don't, they will.” It's the sentence that built the bomb. It's the sentence building this." } ] },
