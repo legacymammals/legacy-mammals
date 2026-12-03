@@ -69,6 +69,8 @@ Read `status`.
 - *A draft is dated today or earlier.* The morning release did not happen. Do not release it
   now. `python3 -I tools/story.py redate <slug> "<tomorrow>"`, commit, push, say so in the
   report, and treat tomorrow as filled.
+- *Tomorrow's draft exists but its carousel is "NOT READY".* Someone started it and did not
+  finish. Finish it (steps 7 and 8) before anything else; do not start a second story.
 
 ### 2. Decide what tonight is for
 
@@ -108,7 +110,8 @@ rather than a weak one from today. If nothing at all clears the bar, use a reser
 Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
 
 1. Answer in plain prose, for yourself: What happened? What does it mean? What's next? Who
-   does it hit? These answers are the raw material. Keep them in `reels/no<N>/notes.md`.
+   does it hit? These answers are the raw material. Keep them in your scratch folder; after
+   step 6 they go in `reels/no<N>/notes.md` with the fact table (`reels/no62/notes.md` is the model).
 2. Write five headlines; pick the plainest one that carries the most unbelievable true fact.
 3. Write the strip: Mech's opener (the whole story for a stranger, hard numbers, one exact
    quote), then Meatbag's questions (the reader's, short) and Mech's answers (the consequence,
@@ -129,7 +132,7 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
 
 ### 5. Check it
 
-Make the table in `reels/no<N>/notes.md`: each number, name, date and quotation in the strip and
+Make the fact table (it ends up in `reels/no<N>/notes.md`): each number, name, date and quotation in the strip and
 the headline, the source link, and the exact sentence it rests on (ask the fetch tool for the
 sentence verbatim; its summaries round things). Two sources that disagree: use the primary, or
 cut the detail. A fact you cannot pin to a sentence comes out of the strip. Check the calendar
@@ -155,9 +158,9 @@ The link is the primary source when a reader can open it, otherwise the most sol
 
 ### 7. Draw the carousel
 
-Read "The drawn carousel, as it is made now" in `reels/README.md` and look at two recent
-examples (`reels/no59/shots.js`, `reels/no61/shots.js`, and their `slides-4x5/` pictures) before
-starting. Then:
+Read "The drawn carousel, as it is made now" in `reels/README.md` and look at recent examples
+(`reels/no59/shots.js`, `reels/no61/shots.js`, `reels/no62/shots.js`, and their `slides-4x5/`
+pictures) before starting. Then:
 
 1. **Plan** on paper: the one place, where each of them stands, what changes from slide to
    slide, and which bubbles share a slide. Six to eight slides in all.
@@ -178,9 +181,11 @@ starting. Then:
    "The same <place> as image 3, closer on Mech …, his head no higher than the middle of the
    picture; above him the plain wall, one flat colour to the top. No words anywhere." Wait, tile,
    look, pick; render again what fails the rules.
-4. **Headroom.** (Recent worked examples: `reels/no62/shots.js` with `reels/no62/notes.md`.) Copy each pick into `reels/no<N>/final/` with
+4. **Headroom.** Copy each pick into `reels/no<N>/final/` with
    `python3 -I tools/art.py pad <take> reels/no<N>/final/03-wide.jpg <rows>`: about 100–200 rows
-   for a wide shot, 250–350 for a close-up under a long bubble; the title usually 0.
+   for a wide shot, 250–350 for a close-up under a long bubble; the title usually 0. If the
+   title's lettering fills less than 60 % of the frame, cut in on it with `tools/art.py crop`.
+   If the same wall came back in two shades, `tools/art.py tone <reference> <frames...>`.
    `cp reels/endcard-4x5.png reels/no<N>/final/<last>-end.png`.
 5. **`reels/no<N>/shots.js`**, in the shape of `reels/no61/shots.js`: title, the story slides
    (`who`/`line` for one bubble, `lines: [...]` for a question and its answer; `pos: "top"`,

@@ -19,8 +19,10 @@ character sheets and the strip's lines; otherwise the strip itself, as slides if
 (`reels/<id>.mp4`, drawn by `scripts/reel.js`). Nothing goes to the Reels tab. The ledger
 records `ig` (with `igDrawn: true` when it was the drawing) and `igStory`.
 
-One post a day, at 6 am Pacific. A new story is published by a scheduled task at its slot (the
-push run posts it everywhere). When a morning has no new story, the `backfill` job of the publish
+One post a day, at 6 am Pacific. Since December 3 the daily desk does it on its own: an evening
+run finds, writes and draws tomorrow's story and commits it as a dated draft, and a morning run
+releases it at 6:00 (`DAILY.md` is the runbook; `tools/story.py` and `tools/art.py` are its tools;
+reserve stories for an empty morning wait in `reels/shelf-<slug>/`). The push run posts it everywhere. When a morning has no new story, the `backfill` job of the publish
 workflow (6:45 am Pacific) posts the next back-catalog drawing from `social/backups.json` to
 Instagram as a carousel: feed post only, since those stories are on the site already and their
 strips went out when they were new. It stands down if a draft in `tools/build_site4.py` is dated
