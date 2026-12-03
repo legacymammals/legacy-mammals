@@ -141,10 +141,11 @@ def crop(src, dst, cx, cy, frac):
 
 
 def tone(ref, frames):
-    """Bring each frame's wall to the reference frame's wall colour (the top rows of each picture are bare wall)."""
+    """Bring each frame's wall to the reference frame's wall colour. The wall is taken to be the commonest
+    colour in the upper 45% of the picture, which is where these frames keep bare wall for the bubbles."""
     from PIL import Image
     import numpy as np
-    top = lambda a: a[: max(8, a.shape[0] // 25)].reshape(-1, 3).mean(0)
+    top = lambda a: np.median(a[: int(a.shape[0] * 0.45)].reshape(-1, 3), axis=0)
     target = top(np.array(Image.open(ref).convert("RGB")).astype(float))
     for f in frames:
         a = np.array(Image.open(f).convert("RGB")).astype(float)
