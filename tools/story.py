@@ -8,6 +8,8 @@
 #   python3 -I tools/story.py status
 #       Where things stand: how many are published, the drafts with their dates, folios and whether their
 #       carousels are complete, which mornings are filled, what last went out, and what is on the shelf.
+#   python3 -I tools/story.py corpus [--last 20]
+#       Every strip as plain text, newest first: read it before writing one.
 #   python3 -I tools/story.py add story.json [--date "Dec 5, 2026"]
 #       Adds a draft at the top of the list (default date: tomorrow, Pacific time) and prints its folio.
 #       story.json: {"href", "title", "shared_by": "mech"|"meatbag", "slug", "chat": [["mech", "..."], ["meatbag", "..."]]}
@@ -22,6 +24,8 @@
 #       Publishes the draft dated today (Pacific): clears its draft mark and rebuilds the site. Refuses when
 #       there is no such draft, when an older draft is in the way, or when its carousel is incomplete.
 #       --check does everything except change files. Commit and push afterwards: the push posts it everywhere.
+#       --force releases a story whose carousel is not complete: the manifest is set aside and Instagram gets
+#       the strip itself instead of the drawing. A last resort for a morning with nothing else.
 #   python3 -I tools/story.py shelve <folder>        e.g. reels/shelf-my-slug (holds story.json and a finished carousel)
 #       Checks that a reserve story on the shelf is complete.
 #   python3 -I tools/story.py unshelve [--date "Dec 5, 2026"]
@@ -238,6 +242,32 @@ def status():
     print("shelf (reserve stories):", ", ".join(shelf) if shelf else "empty")
 
 
+def corpus(last):
+    """Every strip, newest first, as plain text: the thing to read before writing one."""
+    rows, published, drafts, M, H = folios()
+    name = {M: "MECH", H: "MEATBAG"}
+    for f, t in rows[: last or len(rows)]:
+        print(f"=== No. {f} | {t['date']} | shared by {name[t['shared_by']]}{' | DRAFT' if t.get('draft') else ''}")
+        print("HEADLINE:", t["title"])
+        print("LINK:", t["href"])
+        for item in t["chat"]:
+            who, body = item[0], item[1]
+            if isinstance(body, str):
+                line = body
+            elif "emoji" in body:
+                line = "[big emoji " + body["emoji"] + "]"
+            elif "img" in body:
+                line = f"[photo: {body['img']['alt']}; caption: {body.get('top', '')} {body.get('bottom', '')}]".replace("  ", " ")
+            elif "chart" in body:
+                line = "[chart: " + body["chart"]["title"] + "; " + "; ".join(f"{b[0]} {b[2]}" for b in body["chart"]["bars"]) + "]"
+            elif "shot" in body:
+                line = "[screenshot of " + body["shot"]["name"] + ": " + " / ".join(x for x in body["shot"]["lines"] if x) + "]"
+            else:
+                line = "[" + json.dumps(body, ensure_ascii=False)[:200] + "]"
+            print(f"  {name[who]}: {line}" + (f"   [tapback {item[2]}]" if len(item) > 2 else ""))
+        print()
+
+
 def add(path, date):
     s = json.load(open(path, encoding="utf-8"))
     notes = validate(s)
@@ -321,7 +351,7 @@ def remove(slug):
     print("removed the draft", slug)
 
 
-def release(date, check):
+def release(date, check, force=False):
     date = fmt(parse(date)) if date else today()
     rows, published, drafts, M, H = folios()
     due = [(f, t) for f, t in drafts if t["date"] == date]
@@ -334,8 +364,14 @@ def release(date, check):
     if drafts[0][0] != folio:
         sys.exit(f"an older draft is in the way: No. {drafts[0][0]} {drafts[0][1]['slug']} dated {drafts[0][1]['date']}. Remove or release it first, or the numbers and pictures will not line up")
     ok, why = carousel_state(folio)
-    if not ok:
+    if not ok and not force:
         sys.exit(f"No. {folio} is not ready: {why}")
+    if not ok:
+        # without a readable manifest the poster falls back to the strip itself as the Instagram post
+        man = os.path.join(ROOT, "reels", f"no{folio}", "carousel.json")
+        if os.path.exists(man):
+            os.replace(man, man.replace("carousel.json", "carousel.off.json"))
+        why = "NO drawn carousel (" + why + "); Instagram gets the strip"
     if check:
         print(f"ready: No. {folio} {t['slug']} dated {date}, {why}; headline: {t['title']}")
         return
@@ -401,8 +437,9 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     opt = lambda name: (a.pop(a.index(name) + 1), a.remove(name))[0] if name in a and a.index(name) + 1 < len(a) else None
     date = opt("--date")
-    check = "--check" in a
-    a = [x for x in a if x != "--check"]
+    last = opt("--last")
+    check, force = "--check" in a, "--force" in a
+    a = [x for x in a if x not in ("--check", "--force")]
     cmd = a[0] if a else ""
     if cmd == "status": status()
     elif cmd == "add" and len(a) == 2: add(a[1], date)
@@ -410,7 +447,8 @@ if __name__ == "__main__":
     elif cmd == "show" and len(a) == 2: show(a[1])
     elif cmd == "redate" and len(a) == 3: redate(a[1], a[2])
     elif cmd == "remove" and len(a) == 2: remove(a[1])
-    elif cmd == "release": release(date, check)
+    elif cmd == "release": release(date, check, force)
+    elif cmd == "corpus": corpus(int(last) if last else 0)
     elif cmd == "shelve" and len(a) == 2: shelve(a[1])
     elif cmd == "unshelve": unshelve(date)
-    else: sys.exit("usage: story.py status | add <story.json> [--date D] | update <story.json> | show <slug|folio> | redate <slug> <date> | remove <slug> | release [--date D] [--check] | shelve <folder> | unshelve [--date D]")
+    else: sys.exit("usage: story.py status | corpus [--last N] | add <story.json> [--date D] | update <story.json> | show <slug|folio> | redate <slug> <date> | remove <slug> | release [--date D] [--check] [--force] | shelve <folder> | unshelve [--date D]")

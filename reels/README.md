@@ -41,3 +41,55 @@ Rules so far:
 - **On the site.** `slides-strip.js --ratio 4:5` also writes `web/slide-NN.jpg` (every slide but the
   end card). When a story folder has one, `tools/build_site7.py` shows the story as a carousel: the
   comic first, the text strip as the last slide, pictures fetched as you swipe.
+
+## The drawn carousel, as it is made now (Nos. 55–61)
+
+Every story gets one: six to eight slides at 4:5, lettered in the strip's own bubbles by
+`slides-strip.js` (the comic balloons above were the first experiment; the iMessage bubbles won).
+These rules all came from notes on finished slides.
+
+- **Length.** Title, four to six story slides, end card. A question and its answer share a slide
+  (`lines: [...]`), so a seven-bubble strip is five or six slides, never eleven.
+- **One place.** Pick the one location that is the story's own picture: a courtroom for the
+  lawsuit, an office copy room for the cloud that was copied, an operations room for the
+  targeting system, a generator yard, a lab bench. Everything happens there. Props belong to the
+  place and stay put from slide to slide (no desk in a car lot; the same robot on the bench).
+- **Title slide.** The headline, or its main sentence when it is long, lettered by the generator
+  onto something in that place (a brass plaque, a whiteboard, the wall screen, the sheet coming
+  out of the copier), filling 60–80 % of the frame. Give the exact words in capitals, say how
+  many centred lines, and end with "No other words anywhere." Nobody needs to be in it. Check
+  every letter of the take you pick; reject any take with a misspelling.
+- **The anchor.** Draw the wide shot first: Meatbag full length at the left, Mech at the right,
+  turned toward each other, small in the frame with plain wall above them. Every other frame
+  names the anchor as a reference picture ("The same copy room as image 3 ...") so the room, the
+  props, the clothes and where each of them stands do not change.
+- **Hold the camera, or keep their places.** The surest sequence is one camera for the whole
+  conversation with something changing in it from slide to slide: the paper rising from the floor
+  to their knees to their chests, the form being signed, the evidence held up. If the camera does
+  move (a close-up of whoever is speaking, a view over Meatbag's shoulder), both keep their spots
+  and keep facing the way they faced in the anchor. Angles that do not cut together are worse
+  than no angles: fall back to the fixed camera.
+- **The speaker is in the picture** when they talk. Only when that is impossible, `cam:` stands a
+  cut-out from the expression sheets beside the bubble.
+- **Bubbles never touch a face.** They sit on bare wall or sky beside or above the speaker
+  (`pos: "top"`, `side`, `w`). Ask for heads "no higher than the middle of the picture" and "plain
+  wall, one flat colour to the top", then add headroom with `tools/art.py pad` and keep the top of
+  the frame in the crop with `focus: "50% 0%"`. If a long bubble still reaches a head, pad more.
+- **Whole pictures.** Reject takes with a dark band, a border, or furniture and windows jammed
+  against the frame edge; re-prompt ("the whole photocopier inside the picture with plain wall to
+  its right"). `art.py pad` paints out a thin band at the top, nothing else.
+- **On model.** Mech is toddler-sized, in the locked design (`characters/mech/mech.jpg`): beige
+  CRT head, blue screen face, rainbow striped tee, denim dungaree shorts. Meatbag has worn look 1
+  (`characters/meatbag/looks/1-01.jpg`: green beanie, black leather jacket, grey tee) since No. 55;
+  her skin is a normal light brown, never flushed. Say both descriptions in every prompt.
+- **No words** in any frame but the title: screens show plain maps, papers show ruled lines. Say
+  "No words anywhere."
+- **End card.** `reels/endcard-4x5.png`, copied in as the last slide.
+- **Look before it ships.** Tile the finished slides (`tools/art.py tile`) and read every one:
+  faces clear, every bubble inside the frame, the same room throughout, the lines exactly the
+  strip's lines.
+
+The tools: `tools/art.py render | wait | tile | pad` (ask for frames, wait and pull, contact
+sheet, headroom), `reels/slides-strip.js <folder> --ratio 4:5` (the slides and the site's JPEGs),
+`tools/carousel_caption.py` (the caption). A render is three takes of one prompt, about nine cents
+a take; a story takes eight to twelve renders.

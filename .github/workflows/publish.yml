@@ -46,6 +46,10 @@ on:
         description: "Report how the Instagram posts are doing (likes, comments, reach, saves); nothing else runs"
         type: boolean
         default: false
+      renew_token:
+        description: "Renew the Instagram token now (it also renews itself twice a month); nothing else runs"
+        type: boolean
+        default: false
 
 # One run at a time, so two quick pushes can't post the same story twice.
 concurrency:
@@ -57,7 +61,7 @@ permissions:
 
 jobs:
   renew-instagram-token:
-    if: github.event.schedule == '17 9 1,15 * *'
+    if: github.event.schedule == '17 9 1,15 * *' || inputs.renew_token == true
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -113,7 +117,7 @@ jobs:
           exit 1
 
   publish:
-    if: github.event_name != 'schedule' || github.event.schedule == '23 * * * *'
+    if: (github.event_name != 'schedule' || github.event.schedule == '23 * * * *') && inputs.renew_token != true
     runs-on: ubuntu-24.04
     env:
       MAX_PER_RUN: ${{ vars.MAX_PER_RUN }}

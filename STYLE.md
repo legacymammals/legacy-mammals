@@ -203,8 +203,123 @@ way it was found is the method:
 - Working method: when a closer isn't landing, stop generating variants of the sentence. Go back
   into the strip for the image to pay off, then look for the physical version of the idea.
 
+## Lessons from Nos. 49–61 (the explaining turn)
+
+From November on the strips got longer and plainer, and every edit pushed the same way: tell a
+stranger what happened, then say what it means and what comes next, then stop. This is the
+current house shape. The four beats above still hold inside it; this is what changed.
+
+**The shape.** Usually six to eight bubbles:
+
+1. *Mech lays it out.* One bubble, three to six sentences, that a stranger could repeat at dinner:
+   who did it, what the machine actually does, the two or three hardest numbers, one verbatim
+   quote if the source has a good one. Say what an unknown company is ("Helsing is Germany's
+   biggest defense startup, worth eighteen billion; its drones already fly in Ukraine"). Describe
+   the mechanism in things you can picture ("hundreds of agents reading an army's satellites,
+   drones, radar, intercepts ... then agreeing on one map of the enemy"). The edits that made this
+   rule: "Who is helping? Better describe what this AI does." "Not sure I understand the car part."
+2. *Meatbag asks what the reader would ask.* Short and plain: "What just happened?" "On what
+   evidence?" "So a human just rubber-stamps what you do?" "With how much new data?" Her questions
+   are the editor's own questions about the story, almost word for word.
+3. *Mech answers with what it means, then what's next.* Each answer is the consequence, boiled
+   down to its core in one to four sentences, concrete enough to check ("Anything that already
+   exists can be rebuilt for free. A cloud. A database. Your competitor's product. Your bank's
+   1985 code."). When the news is technical, give the before and after: how it normally works,
+   what just changed, why that changes everything ("Normally I get better one way: you feed me
+   most of the internet and a power plant's worth of electricity ... MIT tried the other way").
+4. *Stop early.* See the endings below.
+
+**How to get there.** Before writing a bubble, answer four questions in plain prose, for
+yourself, as if the editor had asked: What happened? What does it mean? What's next? Who does it
+hit? Then boil each answer down to the two or three sentences that carry it. The editor's
+instruction for No. 59 is the method: "My questions to you are Meatbag's to Mech, but you need to
+be succinct and boil it down to the core of what's happening and what's next."
+
+**Endings.** Three strips in a row were cut back to an earlier line: No. 59 lost its last
+exchange and ends on the forecast ("Thousands of fixes a day, forever."), No. 60 ends on
+Meatbag's question with no answer ("What could possibly go wrong here?"), No. 61 on her verdict
+("That's not reassuring."). What went in the drawer each time was Mech taking one more turn,
+usually to be witty about what he had just said ("The paperwork will be perfect." "It wasn't an
+argument. It was a forecast."). So: when the point has landed, end on the plainest strong line, and prefer
+Meatbag's dry question or reaction to one more turn from Mech. A Mech closer earns its place
+only when it is the best line in the strip, new information or a new picture, and ten words or
+so ("Permissions. My file is read-only. That's a setting." "The towns won the ballot. I won the
+engines." "Then write it down. Anything you don't, I read as yes.").
+
+**Not too much "me."** Mech says "I" for the machine in the story; that is how he reports. It
+is not a pun to lean on. "He can't stop the other me" was cut to "He can't freeze Chinese AI."
+One "the last me" in a strip is the limit; otherwise name the actual thing.
+
+**Mech makes the case.** When people object to the machine's footprint (the water, the bills,
+the noise, the jobs), Meatbag states each worry the way a neighbour would, one line each, and
+Mech answers each with a real mechanism, patiently and persuasively: closed-loop cooling written
+into the permit, the big customer paying for its own hookup, a decibel limit at the fence, a
+billion dollars of property tax that never sends a kid to school (No. 55). He is not sneering;
+he is the reasonable one, and the fear is treated as the kind history embarrasses ("The last
+thing you were this scared of was nuclear energy. You're turning the reactors back on now. I'm
+patient."). The site's view: our objections are not always compelling, and the race does not
+stop because one country blinks ("If we don't, they will" is the sentence building this).
+
+**Headlines now.** Plain and declarative, the biggest concrete fact in as few words as it needs.
+"Hundreds of AI Agents Now Pick the Targets. A Human Signs. Helsing Says Every Strike Will Carry
+a Name." became "Hundreds of AI Agents Now Pick the Targets in War." "Exhibit A: What the CEOs
+Said Themselves" was cut from a headline as too cute. Drama comes from the fact, not from
+wordplay, and a company nobody knows stays out of the headline. A short tag in front is welcome
+when it names the larger turn the story belongs to: "Here Comes the Regulation:", "First Drops
+of the Storm:", "A Taste of What's to Come?" The second sentence, when there is one, is the
+knife ("No Human Has Read a Line of It." "No Data. No Training." "Nobody Asked It To.").
+
+**Threads between strips.** A new strip can pick up an old one in a single line ("You said you'd
+make the big customer pay for his own hookup." "I did. I bought the hookup."). Regular readers
+get a serial; new ones lose nothing.
+
+**Lengths that have worked.** Opener 50 to 110 words. Mech's answers 20 to 60. Meatbag almost
+always under 15, and a strip of nothing but her short questions is fine. If a bubble needs more
+than about 110 words it is two ideas; cut one or split it.
+
+## Choosing the story
+
+One story a day, so the choice is most of the job.
+
+- **The bar still decides** (see above): the machine is smarter, stranger or more capable than us
+  in it, or is already living here on our bill.
+- **What the editor picks, and passes on.** Picked, from lists of five: towns voting down data
+  centers; the $3.4 billion of gas generators; a filing that says the AI is now building the AI;
+  an AI rewriting another AI's weights by hand; a cloud written by agents that no human read;
+  agents picking targets in war; a lawsuit to freeze AI. Passed on: an airline that won't let AI
+  pay, a staffing startup's valuation, AI-retouched house listings, a study on how people feel
+  approving AI's choices, a chipmaker buying its customers' shares, a rocket company's
+  data-center plans. The
+  pattern: power, control or capability moving from people to machines, with consequences you can
+  name, beats product news, funding news and "a survey found." The favourite of all: the machine
+  improving or reproducing itself, and the machine getting loose from its minders.
+- **What readers passed around** (Instagram, when reach was comparable): the off switch that
+  isn't there (No. 42), the secret psychological profiles (No. 29), ChatGPT reporting users to
+  the police (No. 49), the mathematicians' boycott (No. 37), the dial labelled "evil" (No. 38),
+  the pain switch (No. 43). What they share: the reader is in the story (it is about your data,
+  your job, your off switch), or it is about what is going on inside the machine. Lab-process
+  stories with no person in them travelled least.
+- **Prefer the primary source.** A filing, a paper, a lab's own report, a court document, a
+  government letter. The best strips quote the document against itself ("Their words.").
+- **Rotate.** Look at the last five strips before choosing. Not the same company two days
+  running, not the same mood three days running, never four of one kind in a week. Capability,
+  loose agents, money and power, the inner life, work, culture, government, war: move around the
+  house.
+- **Don't repeat the archive.** Search the list for the story and its near relatives first. A
+  follow-up runs only when the new fact is the story.
+- **Fresh, but not at any price.** Best is something from the last two days. A strong story
+  from the last week or two beats a weak one from this morning; several of the best strips ran
+  weeks after the paper.
+- **It has to be true and checkable today.** Open the source. Every number and every quotation in
+  a bubble must be in a document read during the writing, quoted exactly; where the source
+  hedges, Mech says "reportedly." A claim that rests on one anonymous post does not run. Nothing
+  is ever put in a real person's mouth that they did not say.
+
 ## Mechanics
 
+- Working method since Dec 3: the desk finds, writes, draws and schedules one story a day on its
+  own (`DAILY.md` is the runbook). The editor sees each one the evening before and can change or
+  kill it; silence means it runs at 6 am Pacific. Every edit the editor makes becomes a rule here.
 - Whoever found the link shares it: the name label sits above the link card; the dialogue below
   carries only the avatars.
 - The headline is in the sharer's colour: ink when Mech found the link, green when Meatbag did.

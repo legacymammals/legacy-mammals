@@ -508,6 +508,8 @@ async function refresh() {
   const j = await r.json().catch(() => ({}));
   if (!r.ok || !j.access_token) throw new Error("Instagram refused to refresh the token: " + JSON.stringify(j).slice(0, 300) + " (if it has expired, generate a new one in the Meta developer portal and paste it into IG_ACCESS_TOKEN)");
   const days = Math.round((j.expires_in || 0) / 86400);
+  // Instagram usually answers with the very same token, its life extended: then there is nothing to store.
+  if (j.access_token === IG.token) { note("Instagram: the token was renewed in place; good for " + days + " more days (nothing to store)"); return; }
   if (!env("SECRETS_TOKEN")) throw new Error("Instagram gave a fresh token good for " + days + " days, but it cannot be stored: add a SECRETS_TOKEN secret (fine-grained GitHub token, this repository, Secrets: read and write)");
   const { spawnSync } = require("child_process");
   const res = spawnSync("gh", ["secret", "set", "IG_ACCESS_TOKEN", "--repo", process.env.GITHUB_REPOSITORY || "legacymammals/legacy-mammals"], { input: j.access_token, env: Object.assign({}, process.env, { GH_TOKEN: env("SECRETS_TOKEN") }), encoding: "utf8" });
