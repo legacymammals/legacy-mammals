@@ -50,7 +50,8 @@ gives you. Before every push: `git pull --rebase` (the picture workflow commits 
 
 Waiting: do not use a bare `sleep`. Wait on a condition, e.g.
 `until [ "$(TZ=America/Los_Angeles date +%H%M)" -ge 0600 ]; do sleep 5; done`, and
-`python3 -I tools/art.py wait` for pictures.
+`python3 -I tools/art.py wait` for pictures. Give a command that waits the longest timeout the
+shell tool allows (ten minutes); if it is cut off, run it again.
 
 ---
 
@@ -288,7 +289,8 @@ A few minutes of work. Nothing is written or drawn here.
    then `gh run view <id> --log | grep "notice"` and `git pull --rebase && python3 -I tools/story.py status`.
    Wanted: posted to X, posted to Instagram as its drawn carousel, posted the reel as an
    Instagram story.
-   - *The Story did not post* (its video was not live yet): wait three minutes, then
+   - *The Story did not post* (its video was not live yet): wait three minutes
+     (`end=$(( $(date +%s) + 180 )); until [ "$(date +%s)" -ge "$end" ]; do sleep 5; done`), then
      `gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[story_reel]=no-<N>' -F 'inputs[dry_run]=false'`.
    - *X or Instagram failed*: dispatch the workflow once more with only `-F 'inputs[dry_run]=false'`;
      the poster retries the side that failed and never posts a side twice.
