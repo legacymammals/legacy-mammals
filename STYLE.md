@@ -269,6 +269,13 @@ when it names the larger turn the story belongs to: "Here Comes the Regulation:"
 of the Storm:", "A Taste of What's to Come?" The second sentence, when there is one, is the
 knife ("No Human Has Read a Line of It." "No Data. No Training." "Nobody Asked It To.").
 
+The headline is as true as the strip. If it happened in a test, the headline says so ("In a Lab
+Test,", "for a Security Test", "Researchers Gave 10 AIs"); a forecast belongs to whoever made it;
+two experiments are never welded into one sentence. The desk's first headline on its own said an
+AI "Copied Itself From Device to Device and Left Notes for the Next Copy": that was two tests and
+two models, and what was copied was a smaller stand-in. It became "In a Lab Test, an AI Hopped
+From Device to Device Until It Had All Eight."
+
 **Threads between strips.** A new strip can pick up an old one in a single line ("You said you'd
 make the big customer pay for his own hookup." "I did. I bought the hookup."). Regular readers
 get a serial; new ones lose nothing.
@@ -276,6 +283,13 @@ get a serial; new ones lose nothing.
 **Lengths that have worked.** Opener 50 to 110 words. Mech's answers 20 to 60. Meatbag almost
 always under 15, and a strip of nothing but her short questions is fine. If a bubble needs more
 than about 110 words it is two ideas; cut one or split it.
+
+The whole strip: 140 to 200 words in six to eight bubbles (the five the editor shaped last, Nos.
+57 to 61, run 160 to 190). A long opener is paid for with short answers: the opener plus about a
+hundred words. Past 220 it is too long however good the lines are, and the cure is to cut a
+whole exchange, not adjectives. The first strip the desk wrote alone came in at 310 words and
+ten bubbles; it went on the shelf at 218 and eight. (`story.py add`, `update` and `shelve` print
+the count.)
 
 ## Choosing the story
 
@@ -300,13 +314,18 @@ One story a day, so the choice is most of the job.
   your job, your off switch), or it is about what is going on inside the machine. Lab-process
   stories with no person in them travelled least.
 - **Prefer the primary source.** A filing, a paper, a lab's own report, a court document, a
-  government letter. The best strips quote the document against itself ("Their words.").
+  government letter. The best strips quote the document against itself ("Their words."). Open
+  the document itself, not only reports about it: the reports get numbers wrong (one gave a count
+  of models tested that the paper never states), and the link under the strip is the document.
 - **Rotate.** Look at the last five strips before choosing. Not the same company two days
   running, not the same mood three days running, never four of one kind in a week. Capability,
   loose agents, money and power, the inner life, work, culture, government, war: move around the
   house.
 - **Don't repeat the archive.** Search the list for the story and its near relatives first. A
   follow-up runs only when the new fact is the story.
+- **Don't contradict it either.** Search the corpus for what Mech has already said on the
+  subject. No. 42 established that a data center has no plug to pull; a later strip cannot say it
+  has "one power switch." Better: pick the old line up (see "Threads between strips").
 - **Fresh, but not at any price.** Best is something from the last two days. A strong story
   from the last week or two beats a weak one from this morning; several of the best strips ran
   weeks after the paper.

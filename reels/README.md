@@ -79,6 +79,10 @@ These rules all came from notes on finished slides.
   half of a slide: use a closer shot of him with 300 or more rows of pad and `w: "70%"` or wider.
   An answer of more than about 60 words beside a question will reach the heads in a wide shot:
   split it at a sentence break and give the second half its own slide (No. 62, slides 3 and 4).
+  Two bubbles over a wide shot have two heads to miss: a wider bubble runs into the listener's
+  head, a narrower one grows a line and lands on the speaker's. When neither fits, move the
+  crop: `focus: "50% 50%"` instead of `"50% 100%"` slides the figures down and buys wall above
+  them. After any change to a line, look at that slide again.
 - **A small headline gets cropped in.** If the lettering in the best title take fills less than
   60 % of the frame, `tools/art.py crop <take> final/01-title.jpg <cx> <cy> <fraction>` cuts a 4:5
   window around it and enlarges it.

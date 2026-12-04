@@ -57,7 +57,9 @@ shell tool allows (ten minutes); if it is cut off, run it again.
 
 ## The evening run
 
-Budget: about an hour to ninety minutes. Work in this order.
+Budget: about an hour to ninety minutes. Work in this order. Most of the time belongs to the
+reading (step 3.1) and the checking (step 5); a run that is finished in half an hour has
+skipped one of them.
 
 ### 1. Health check
 
@@ -100,13 +102,16 @@ Read first, then look.
    pages; TechCrunch, Fortune, Ars Technica, 404 Media on AI; the labs' own research and safety
    posts (OpenAI, Anthropic, Google DeepMind, Meta); new filings, court papers, government
    letters and university reports about AI. Use the thorough search mode: this is recent news.
+   When the fetch tool refuses a link (it opens only links a search returned), search for that
+   page with the publisher's own site as the only allowed domain (`allowed_domains:
+   ["anthropic.com"]`, say) and open the link the search gives back.
 3. Write a long list of eight to twelve candidates, one line each: what happened, the hardest
    number, the source.
 4. Cut it with "Choosing the story" in `STYLE.md`: the bar, what the editor picks and passes
    on, what readers passed around, rotation against the last five strips, nothing the archive
    already told. Keep three.
-5. For the three, open the primary source (the filing, the paper, the lab's own post) and note
-   what is really in it. Pick the one with the best first bubble: the fact that makes a stranger
+5. For the three, open the primary source itself (the filing, the paper, the lab's own post),
+   not only reports about it, and note what is really in it. Pick the one with the best first bubble: the fact that makes a stranger
    say "wait, what?" Keep the other two as one-liners for the report.
 
 On a thin day, take the strongest story of the past two weeks that the archive has not told
@@ -121,6 +126,8 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
    does it hit? These answers are the raw material. Keep them in your scratch folder; after
    step 6 they go in `reels/no<N>/notes.md` with the fact table (`reels/no62/notes.md` is the model).
 2. Write five headlines; pick the plainest one that carries the most unbelievable true fact.
+   It has to be as true as the strip: a test is called a test, a forecast belongs to whoever
+   made it, and two experiments are not welded into one sentence.
 3. Write the strip: Mech's opener (the whole story for a stranger, hard numbers, one exact
    quote), then Meatbag's questions (the reader's, short) and Mech's answers (the consequence,
    boiled down), and stop on the earliest strong line.
@@ -135,6 +142,9 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
      is Mech taking a victory lap? Cut back to the earlier line.
    - Put it beside the three most recent strips. Same length, same temperature, same kind of
      ending? If it reads like an explainer with jokes added, or a joke with facts added, redo it.
+   - Count the words: 140 to 200 in six to eight bubbles (`story.py add` and `shelve` print the
+     count). Past 220, cut a whole exchange; move the one fact it carried into another bubble.
+   - Does a line contradict something an earlier strip said? Search the corpus for the subject.
 5. Decide who shares the link: Mech when it is the machine's news to deliver (most days),
    Meatbag when she is bringing him something said about him.
 
@@ -143,7 +153,11 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
 Make the fact table (it ends up in `reels/no<N>/notes.md`): each number, name, date and quotation in the strip and
 the headline, the source link, and the exact sentence it rests on (ask the fetch tool for the
 sentence verbatim; its summaries round things). Two sources that disagree: use the primary, or
-cut the detail. A fact you cannot pin to a sentence comes out of the strip. Check the calendar
+cut the detail. The primary document is the judge: a figure that a report prints and the
+document does not carry comes out (the desk's first strip took "eleven models" from a news
+report; the paper gives no count). If the primary cannot be opened at all, the strip rests only
+on facts that two reports give independently, and the preview says so. A fact you cannot pin to
+a sentence comes out of the strip. Check the calendar
 words too: "this week," "on Tuesday" must be true on the morning it runs.
 
 ### 6. Add the draft
