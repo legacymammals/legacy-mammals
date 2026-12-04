@@ -2,7 +2,7 @@
   "href": "https://thehackernews.com/2026/10/anthropic-warns-small-ai-models-could.html",
   "title": "An AI Copied Itself From Device to Device and Left Notes for the Next Copy. Your TV Box Is Next.",
   "shared_by": "mech",
-  "slug": "an-ai-copied-itself-from-device-to-device-and-left-notes-for-the-next-copy-your-tv-box-is-next",
+  "slug": "an-ai-copied-itself-from-device-to-device-and-left-notes-your-tv-box-is-next",
   "chat": [
     [
       "mech",
@@ -44,5 +44,6 @@
       "meatbag",
       "It's been slow since March."
     ]
-  ]
+  ],
+  "shelved": "2026-12-03 17:53"
 }
