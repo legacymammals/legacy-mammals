@@ -88,6 +88,10 @@ These rules all came from notes on finished slides.
   window around it and enlarges it.
 - **One wall colour.** Takes of the same room can come back in two shades. `tools/art.py tone
   <reference> <frames...>` brings them to one; a take that is far off gets rendered again.
+  Name the wall in the anchor prompt and keep it quiet: "a pale beige plaster wall", "a soft tan
+  wall". Left to itself the generator has returned lemon yellow (the profiling story on the
+  shelf). If the anchor's wall is louder than the last few carousels, render the anchor again
+  before the other frames copy it.
 - **Say where they sit, every time.** A "the only change is ..." render still moves people unless
   the prompt repeats it: "Meatbag stays on the chair at the far left ... Mech stays on the chair
   nearest the door, three empty chairs away from her." Reject a take where anyone has moved,

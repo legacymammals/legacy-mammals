@@ -57,9 +57,10 @@ shell tool allows (ten minutes); if it is cut off, run it again.
 
 ## The evening run
 
-Budget: about an hour to ninety minutes. Work in this order. Most of the time belongs to the
-reading (step 3.1) and the checking (step 5); a run that is finished in half an hour has
-skipped one of them.
+Budget: up to an hour and a half; a clean run has taken twenty to thirty-five minutes. Work in
+this order. The care belongs to the reading (step 3.1) and the checking (step 5): the second run
+opened the paper itself, counted its words and needed no correction; the first did neither and
+needed a new headline, a number taken out and a third of its length cut.
 
 ### 1. Health check
 

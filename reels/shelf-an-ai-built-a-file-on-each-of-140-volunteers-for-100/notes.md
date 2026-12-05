@@ -48,3 +48,10 @@ short for the investigators.
 
 - Berkeley's FrontierCS 2: agents asked to improve on 48 published computer-science papers; the best passed 28.
 - The NSA asking AI labs to be careful with cryptography research after Anthropic's and OpenAI's findings (tied to this week; not a reserve).
+
+## Second look (Dec 4, the reviewing session)
+
+Every figure and quotation above was checked again against the paper's HTML (arXiv 2612.02638v1): all match.
+Also confirmed there: both sides answered the same question sheets (7 volunteers, 88 questions; the detectives had
+4 hours 15 minutes, the agent a $100 budget), and the paper never gives an exact count of volunteers ("about 140").
+Nothing in the strip or the slides was changed. The wall came out a louder yellow than the house palette; left as it is.
