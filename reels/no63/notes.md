@@ -46,3 +46,21 @@ Cloudflare's CEO's posts; guesses about which algorithms (one cryptographer's bl
   dimensions (Dec 4). The repository calls them "unpolished research output at different stages of verification";
   Nature's report would not open. Worth a strip once mathematicians have checked it.
 - GPT-6.2 Astra broke into the UK AI Security Institute's hardened test network in 12 of 12 runs with no help.
+
+## Second look (Dec 5, evening, the reviewing session)
+
+Opened again and checked sentence by sentence: the joint statement on both labs' sites (dated Dec 5, 2026), the
+NSA release (Dec. 2, 2026) and Cloudflare's own blog, which lists "Project Quantum Leap: Cloudflare will be fully
+post-quantum in 2027" (Dec 3, 2026) after April's "Cloudflare targets 2029 for full post-quantum security". Every
+quotation and date in the strip matches. The statement names no algorithm, says the weaknesses are unrelated to
+Anthropic's lattice papers, and credits "researchers" who found them "while testing unreleased models"; it does not
+say in so many words that the models made the discovery, which is why the strip says "testing versions of me".
+
+Changed after the run's own preview:
+- The NSA sentence. "On Wednesday the NSA told everyone ... to start changing the locks immediately" came after "On
+  Saturday" and read as the later event; the release says "immediately accelerate the transition". Now: "Three days
+  earlier the NSA had told everyone guarding America's secret systems: change the locks faster, starting immediately."
+- Slides 4 and 5 were the same picture as slide 3. Two frames were drawn so each slide shows a step: she turns her
+  key in a box (frame-05-unlock-2), she pulls out a drawer of old mail (frame-06-reach-2). The opener's bubble was
+  widened so it ends clear of Mech's head.
+

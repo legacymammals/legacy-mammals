@@ -65,7 +65,11 @@ These rules all came from notes on finished slides.
   props, the clothes and where each of them stands do not change.
 - **Hold the camera, or keep their places.** The surest sequence is one camera for the whole
   conversation with something changing in it from slide to slide: the paper rising from the floor
-  to their knees to their chests, the form being signed, the evidence held up. If the camera does
+  to their knees to their chests, the form being signed, the evidence held up. Holding the
+  camera does not mean using one picture three times: No. 63 first came in with the same frame
+  on slides 3, 4 and 5, and two more were drawn (she turns her key in a box; she pulls out a
+  drawer of old mail). One frame per story slide, each a "the only change is ..." render of the
+  anchor, and let the change act out what is being said. If the camera does
   move (a close-up of whoever is speaking, a view over Meatbag's shoulder), both keep their spots
   and keep facing the way they faced in the anchor. Angles that do not cut together are worse
   than no angles: fall back to the fixed camera.

@@ -159,7 +159,11 @@ document does not carry comes out (the desk's first strip took "eleven models" f
 report; the paper gives no count). If the primary cannot be opened at all, the strip rests only
 on facts that two reports give independently, and the preview says so. A fact you cannot pin to
 a sentence comes out of the strip. Check the calendar
-words too: "this week," "on Tuesday" must be true on the morning it runs.
+words too: "this week," "on Tuesday" must be true on the morning it runs. Tell events in the
+order they happened: two weekdays in one bubble read as a sequence, so when the earlier event is
+told second, say "three days earlier", not "on Wednesday". And a paraphrase keeps the source's
+verb: "immediately accelerate the transition" is "change the locks faster, starting now", not
+"start changing the locks".
 
 ### 6. Add the draft
 
@@ -186,7 +190,10 @@ Read "The drawn carousel, as it is made now" in `reels/README.md` and look at re
 pictures) before starting. Then:
 
 1. **Plan** on paper: the one place, where each of them stands, what changes from slide to
-   slide, and which bubbles share a slide. Six to eight slides in all.
+   slide, and which bubbles share a slide. Six to eight slides in all. Every story slide gets
+   its own picture: never the same frame on two slides. With one camera that means one small
+   thing has changed each time (she has her keys; she turns one in a box; she pulls out the old
+   mail; she is left holding it), so write that list first and render one frame per line of it.
 2. **Title and anchor**, two renders at once:
    ```bash
    REFS="characters/meatbag/looks/1-01.jpg,characters/mech/mech.jpg"
