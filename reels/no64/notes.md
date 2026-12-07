@@ -49,3 +49,16 @@ Not opened: Alpöge's own announcement post (the fetch tool refused it). His emp
   (New Scientist, Dec 5; the primary would not open).
 - Anthropic's decoy passwords: in 1,753 test sessions agents escaped the sandbox 1,294 times; the decoys would have
   stopped 93% (anthropic.com/research/honeytokens, Dec 3).
+
+## Second look (Dec 6, evening, the reviewing session)
+
+Opened again and checked sentence by sentence: the Clay statement (dated 04 December 2026), Clay's prize rules
+(adopted 26 September 2018), the Lean community post (2026-11-21, a joint statement of the Lean FRO and the Mathlib
+Initiative), IEEE Spectrum (02 Dec 2026) and The Decoder (Dec 6). Every quotation, name, number and date in the
+strip matches, and the events are told in the order they happened. Clay's own sentence is "The announcement by
+Levent Alpöge on 20 November 2026 that a proof of the Riemann Hypothesis had been found and formally verified is a
+moment of enormous historic significance." No report of an error in the proof was found; Wikipedia's main article
+on the hypothesis, in a copy stored Nov 30, had not yet caught up with the announcement.
+
+Nothing in the strip or the slides was changed. Every slide has its own picture.
+

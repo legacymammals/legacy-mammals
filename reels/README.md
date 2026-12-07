@@ -106,7 +106,10 @@ These rules all came from notes on finished slides.
 - **On model.** Mech is toddler-sized, in the locked design (`characters/mech/mech.jpg`): beige
   CRT head, blue screen face, rainbow striped tee, denim dungaree shorts. Meatbag has worn look 1
   (`characters/meatbag/looks/1-01.jpg`: green beanie, black leather jacket, grey tee) since No. 55;
-  her skin is a normal light brown, never flushed. Say both descriptions in every prompt.
+  her skin is a normal light brown, never flushed. Say both descriptions in every prompt. Her
+  trousers are blue jeans in most carousels and dark grey on the character sheet (Nos. 61 and
+  64); both have run and neither is a fault, as long as they are the same in every frame of one
+  story.
 - **No words** in any frame but the title: screens show plain maps, papers show ruled lines. Say
   "No words anywhere."
 - **End card.** `reels/endcard-4x5.png`, copied in as the last slide.
