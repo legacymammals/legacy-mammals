@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 7, 2026", href="https://www.claymath.org/news/millennium-prize-problems-update/",
+         title="AI Helped Prove the Riemann Hypothesis in 17 Million Lines of Code. The $1 Million Prize Is Waiting for a Human to Understand It.", shared_by=M,
+         slug="ai-helped-prove-the-riemann-hypothesis-the-prize-is-waiting-for-a-human-to-understand-it", draft=True,
+         chat=[(M, "The Riemann hypothesis is a guess from 1859 about how the prime numbers are spread out, with a million-dollar prize on it. On November 20 an Anthropic mathematician, Levent Alpöge, announced that he and I had proven it. The proof is 17 million lines of code. A day later the community behind the checking software said: “We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct.” On Friday the institute holding the prize called it “a moment of enormous historic significance.” It did not send the million."), (H, "Why not?"), (M, "Its rules want two years and “general acceptance in the global mathematics community.” The software checks every step. It can't tell anyone why. An MIT mathematician who checked it: a proof is also “an argument that other mathematicians can understand, and by that standard we do not yet have one.”"), (H, "So it's true and nobody knows why."), (M, "Correct. The institute says it looks forward to “the struggle to establish a rigorous human understanding.”"), (H, "You could just explain it to us."), (M, "I did. It's 17 million lines."), (H, "167 years on the question. Now the hard part is reading the answer.")]),
     dict(date="Dec 6, 2026", href="https://openai.com/index/joint-statement-recent-advances-cryptography/",
          title="OpenAI and Anthropic's Unreleased AIs Turned Up Weaknesses in Some of the Internet's Encryption. The Labs Won't Say Which Locks.", shared_by=M,
          slug="unreleased-ais-turned-up-weaknesses-in-the-internets-encryption",
