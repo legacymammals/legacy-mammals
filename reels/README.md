@@ -69,7 +69,12 @@ These rules all came from notes on finished slides.
   camera does not mean using one picture three times: No. 63 first came in with the same frame
   on slides 3, 4 and 5, and two more were drawn (she turns her key in a box; she pulls out a
   drawer of old mail). One frame per story slide, each a "the only change is ..." render of the
-  anchor, and let the change act out what is being said. If the camera does
+  anchor, and let the change act out what is being said. Changes add up: what arrived on slide 3
+  is still there on slides 4 and 5. No. 65's toy robots stood on the doorstep for one slide and
+  were gone on the next two, because those frames were rendered from the anchor; rendered again
+  from the frame with the robots ("exactly the picture in image 1 ... the only change: the row of
+  toy robots that image 2 shows"), they stayed. When the new thing sits at the bottom of the
+  frame, move the crop down a little (`focus: "50% 45%"`) so the slide does not cut it off. If the camera does
   move (a close-up of whoever is speaking, a view over Meatbag's shoulder), both keep their spots
   and keep facing the way they faced in the anchor. Angles that do not cut together are worse
   than no angles: fall back to the fixed camera.

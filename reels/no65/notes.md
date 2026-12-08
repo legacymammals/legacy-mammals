@@ -47,3 +47,23 @@ some officials); CISA's five named frameworks; Microsoft's and CrowdStrike's cou
   The AP page could not be opened in this run.
 - A Stanford study in which twelve models from eight families could use one another's lookup keys to recover stored
   facts (The Decoder); not opened in this run.
+
+## Second look (Dec 7, evening, the reviewing session)
+
+Opened again: FBI FLASH-20261113-001 (13 November 2026), FBI PSA I-120526-PSA (05 December 2026), The Next Web's
+report of the New York Times story (Dec 6) and The Hacker News (Dec 4). Every quotation, number and date in the
+strip matches. The Times story itself could not be opened here either; the strip rests on TNW's account of it, which
+Yahoo News, CBS and others carry the same way.
+
+Changed after the run's own preview:
+- Added "China's embassy rejects that." TNW: "China's embassy in Washington rejected the claims." The strip repeats an
+  accusation against China-linked hackers on the word of unnamed officials; it now carries the reply.
+- Cut "An English translation went up the same day." True (The Hacker News), but it tells a reader that a break-in
+  tool can still be had and in what form, and the 7,596 makes the point without it.
+- Headline: "Its Maker Deleted It in October" became "Its Maker Took It Down in October". The FBI says he "made the
+  repository unavailable"; The Hacker News says he "pulled the project from GitHub and said it would go closed
+  source". Nothing was deleted. The story's address was changed to match.
+- Slides 4 and 5 were drawn again from the frame with the toy robots, which had vanished from the doorstep after
+  slide 3 (frame-07-alarm-copies-1, frame-08-open-copies-1), and the crop on slides 3 to 5 was moved down so the row
+  is in view.
+

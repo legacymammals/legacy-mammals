@@ -30,7 +30,12 @@ should be impossible to tell from the ones the editor shaped by hand.
   5:55 to noon Pacific, and says so if you try it at another time.)
 - **Never in a strip:** the graphic output of the model in No. 38 or anything like it, the
   recipe for steering a model (layer or neuron numbers), instructions that would help someone
-  do harm, or a private person's name.
+  do harm, where a tool built for break-ins can still be had (a translation, a fork, a mirror),
+  or a private person's name.
+- **An accusation carries its answer.** When a strip repeats what officials or a report say
+  someone did (a country's hackers, a company, a named person), it keeps the hedges the source
+  uses ("believe", "most likely", "reportedly") and gives the accused's reply in a few words
+  ("China's embassy rejects that.").
 - **When in doubt, keep the slot honest.** A reserve story or an empty morning is better than a
   story that is wrong, unfair to a real person, or below the archive.
 
@@ -194,6 +199,9 @@ pictures) before starting. Then:
    its own picture: never the same frame on two slides. With one camera that means one small
    thing has changed each time (she has her keys; she turns one in a box; she pulls out the old
    mail; she is left holding it), so write that list first and render one frame per line of it.
+   Nothing that has arrived goes away: a thing that turns up on one slide (the row of toy robots
+   on the doorstep in No. 65) is in every later slide, so each later frame is rendered from the
+   frame before it, not from the anchor.
 2. **Title and anchor**, two renders at once:
    ```bash
    REFS="characters/meatbag/looks/1-01.jpg,characters/mech/mech.jpg"
