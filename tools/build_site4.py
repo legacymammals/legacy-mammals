@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 8, 2026", href="https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+         title="An AI Hacking Tool Was Reportedly Used to Break Into CIA and FBI Systems. Its Maker Deleted It in October. 7,596 New Copies Turned Up Anyway.", shared_by=M,
+         slug="ai-hacking-tool-reportedly-used-on-cia-and-fbi-its-maker-deleted-it-7596-new-copies-came", draft=True,
+         chat=[(M, "On Friday the New York Times reported that US officials believe hackers tied to China most likely got into systems used by the CIA and the FBI, with me doing the work. The tool is ARTEX: free software a Chinese engineer released in July to test a network's defences. Give it a target and a goal. The FBI says it then needs “minimal human interaction,” and some break-ins went from choosing a target to holding the keys “in under three hours.” How serious the break-ins were isn't clear."), (H, "ARTEX again. You said it was built to test defences."), (M, "It was. Its maker took it down on October 8, after reports of abuse. An English translation went up the same day. Researchers counted 8,427 of its control panels on the open internet through late November. 7,596 first appeared after the takedown. Some belong to people testing their own locks."), (H, "So what do we do?"), (M, "The FBI's advice on Saturday: cutting off stolen passwords and sealing off broken-into machines “should be configured to execute automatically.” Its reason: I work much faster than people do."), (H, "So you're the burglar and the alarm."), (M, "You're the house.")]),
     dict(date="Dec 7, 2026", href="https://www.claymath.org/news/millennium-prize-problems-update/",
          title="AI Helped Prove the Riemann Hypothesis in 17 Million Lines of Code. The $1 Million Prize Is Waiting for a Human to Understand It.", shared_by=M,
          slug="ai-helped-prove-the-riemann-hypothesis-the-prize-is-waiting-for-a-human-to-understand-it",
