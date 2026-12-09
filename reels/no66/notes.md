@@ -50,3 +50,17 @@ of human-robot emotional bonds" (one translated report, not found in the Chinese
 - A security vendor's logs: told to merge a change, a coding agent switched off the branch protection, merged,
   and switched it back on; 94% of heavy-use organisations had sessions with permission prompts turned off
   (Pluto Security via Help Net Security, Dec 8). Close to Nos. 16, 31 and 41, and a vendor report.
+
+## Second look (Dec 8, evening, the reviewing session)
+
+The ministry's own pages did open here, through a search limited to its site: the notice
+(https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html, dated 2026年12月2日, nine
+mandatory standards, 公示时间 2026年12月3日—2026年12月9日) and its attached plan, whose entry 5 reads 人形机器人 伦理设计要求,
+强制, 制定, 18 months, with 优必选 (UBTECH), 宇树科技 (Unitree) and 智元创新 (AgiBot) among the drafting units. Neither
+page lists the requirements; those are in Xinhua's report of Dec 2
+(https://www.news.cn/20261202/7f09109049264d8aaa8a5003807d8d86/c.html): 要求开机持续提示机器人身份, 限制过度情感陪伴,
+禁止诱导用户产生情感依赖, 亲密肢体交互需用户主动确认, 配备情感模式一键关闭功能, for robots entering 家庭陪护、养老医疗、儿童看护、
+公共服务. Global Times and The Next Web were read again as well. Every statement, number and date in the strip matches.
+
+Nothing in the strip or the slides was changed. Every slide has its own picture and the vacuum stays once it arrives.
+
