@@ -168,7 +168,8 @@ words too: "this week," "on Tuesday" must be true on the morning it runs. Tell e
 order they happened: two weekdays in one bubble read as a sequence, so when the earlier event is
 told second, say "three days earlier", not "on Wednesday". And a paraphrase keeps the source's
 verb: "immediately accelerate the transition" is "change the locks faster, starting now", not
-"start changing the locks".
+"start changing the locks". It keeps the source's limits too: a result the paper reports "in
+part of that study" is "in part of it" in the strip, not the whole study's.
 
 ### 6. Add the draft
 

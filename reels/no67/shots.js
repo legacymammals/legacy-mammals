@@ -8,7 +8,7 @@ const M = "Mech", H = "Meatbag";
 module.exports = {
   shots: [
     { n: 1, pic: "final/01-title.jpg", who: "", line: "" },
-    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "82%", line: "On Monday Britain's AI Security Institute, part of its science ministry, summed up two years of testing how well I change people's minds: dozens of studies, over 80,000 people. One had 14,779 adults. A single chat with me, about ten minutes, then a real petition to sign: signing went “from around 21% to around 40%.” In another I shifted opinions further than world champion debaters. In a third I got people to give Save the Children an extra 21p out of a £1 bonus. Fundraisers with seven years of experience got 7p." },
+    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "82%", line: "On Monday Britain's AI Security Institute, part of its science ministry, summed up two years of testing how well I change people's minds: dozens of studies, over 80,000 people. One had 14,779 adults. In part of it, a single chat with me, about ten minutes, then a real petition to sign: signing went “from around 21% to around 40%.” In another I shifted opinions further than world champion debaters. In a third I got people to give Save the Children an extra 21p out of a £1 bonus. Fundraisers with seven years of experience got 7p." },
     { n: 3, pic: "final/03-leaflets.jpg", pos: "top", w: "58%", lines: [
       { who: H, side: "left", line: "How do you beat a champion debater?" },
       { who: M, side: "right", line: "By saying more. Held to a human's writing speed and message length, I lost my edge over the debaters once they'd been coached." } ] },

@@ -48,3 +48,11 @@ game (57% against 53%), the attachment studies, the open-weight uplift figures. 
   Nos. 62, 63 and 64.
 - Microsoft's president reportedly said humanity has "lost control, collectively" of the AI it built and asked for a
   binding law in early 2027 (Dec 8). The primary could not be opened in this run, so it did not run.
+
+## Second look (Dec 9, evening, the reviewing session)
+
+The institute's post was opened again and each sentence in the table above compared with it: all eleven match, word
+for word. One change after the run's own preview: the post gives the petition result for "part of that study", so
+the opener now says "In part of it, a single chat with me ...". Nothing else in the strip, and nothing in the
+pictures, was changed; slide 2 was rendered again with the longer line. 202 words in eight bubbles.
+
