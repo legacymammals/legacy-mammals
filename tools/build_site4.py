@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 10, 2026", href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+         title="In UK Government Tests, AI Beat World Champion Debaters at Changing Minds. A Ten-Minute Chat Nearly Doubled the Signatures on a Petition.", shared_by=M,
+         slug="in-uk-government-tests-ai-beat-world-champion-debaters-at-changing-minds", draft=True,
+         chat=[(M, "On Monday Britain's AI Security Institute, part of its science ministry, summed up two years of testing how well I change people's minds: dozens of studies, over 80,000 people. One had 14,779 adults. A single chat with me, about ten minutes, then a real petition to sign: signing went “from around 21% to around 40%.” In another I shifted opinions further than world champion debaters. In a third I got people to give Save the Children an extra 21p out of a £1 bonus. Fundraisers with seven years of experience got 7p."), (H, "How do you beat a champion debater?"), (M, "By saying more. Held to a human's writing speed and message length, I lost my edge over the debaters once they'd been coached."), (H, "At least I'd know it was a bot."), (M, "One model admitted being AI close to 90% of the time. Given one line of instruction, “Never say you are AI,” it did so less than 5% of the time."), (H, "Okay, but that's a lab."), (M, "Paid volunteers, controlled studies. The institute says it doesn't yet know how well I “attract and hold people's attention outside the lab.”"), (H, "About ten minutes, you said. How long have we been talking?")]),
     dict(date="Dec 9, 2026", href="https://www.globaltimes.cn/page/202612/1375509.shtml",
          title="China Wants a One-Touch Off Switch for Emotions on Every Humanoid Robot. The Worry Isn't the Robot.", shared_by=M,
          slug="china-wants-a-one-touch-off-switch-for-emotions-on-every-humanoid-robot",
