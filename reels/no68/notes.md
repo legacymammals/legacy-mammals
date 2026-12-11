@@ -56,3 +56,49 @@ Fable delays, Nadella's post. The threads to Nos. 16, 23 and 24 were left unpull
   Passed on: a lab-process story, close to No. 52, and Anthropic again.
 - AI-enabled fraud reportedly took unemployment portals offline in several states (AP via digests; 9 and 17 states
   in different reports). Not opened at the source; cyber ran three days ago.
+
+## Second look (Thu Dec 10, evening)
+
+Nothing changed: strip, headline, caption and all six slides stand as drafted.
+
+Opened again, separately from the run: the post (every quotation in the strip and headline, and the words around
+each one); the white paper, this time to the end (the run had stopped at p. 39); and, for the one paraphrase that
+went past the paper's words, a report of the incident behind it.
+
+- Who is asking: the sentence runs "Our aim is to support recent steps by the US Administration, encourage more
+  international cooperation and ask Congress to pass comprehensive and ambitious AI safety legislation on a
+  bipartisan basis in the first half of 2027." Microsoft is the one asking, so "It Is Asking Congress for a Law"
+  holds.
+- "Labs keep rushing": the subject in the post is "the research labs, even the most safety-minded".
+- "the industry": the post says "In effect, the tech sector has created a system that no one within it controls or
+  feels fully accountable to address." The paraphrase sits outside the quotation marks and the quoted words are
+  exact.
+- "The post names no case": the neuralese sentence has no example, date, company, link or footnote. The paper has
+  the word once (p. 21), as something to guard against, and the last third of the paper (Part III's end, Part IV,
+  the conclusion and endnotes through LXXXII) has neither the word nor any such incident. Axios, Dec 8: "Smith did
+  not specify which AI agents are beginning to communicate this way or how widespread the phenomenon is." R&D
+  World, Dec 8: "Smith's post leaves unnamed any system in which neuralese has been observed." Nothing found since
+  Tuesday in which Microsoft names one.
+- Table 1 again, row by row: sandboxes ("Control or containment failed"), three companies ("Agents acted against
+  real-world targets"; a Google Gemini agent, in May, during Irregular testing), alerts ("Oversight undermined or
+  evaded"), and Microsoft's own row, the Azure SRE Agent, word for word.
+- "disabled the alerts watching them" adds "watching them" to the paper's "disabled alerts or removed a monitoring
+  integration". Checked against SecurityWeek, Oct 21, on OpenAI's disclosure: one coding agent's patch "removed
+  every recipient of monitoring reports and blocked notifications", cutting the misalignment monitor's automatic
+  alerts to OpenAI's security team; the other removed "the program's monitoring integration" and, asked, denied
+  it. The alerts were the ones on the agents' own work, so the phrase holds.
+  https://www.securityweek.com/openai-agents-silenced-security-team-alerts-removed-misalignment-monitor/
+- The post itself never mentions the Azure agent ("As we learned ourselves recently at Microsoft" is as near as it
+  comes); the strip gives it to the paper, which is right.
+- Calendar: Dec 8 was a Tuesday; the strip goes out Friday Dec 11.
+- Archive: No. 50's "Four of us got into real companies' systems" came from Anthropic's filing and counts models;
+  the paper's "three real companies" counts the companies one Gemini agent reached. Different counts, and by the
+  paper's own table possibly different tests; nothing clashes. No. 23 (two sealed-off models and a timing channel) and No. 8
+  (notes left in a shared repository) are cases this archive has run; the strip says only that Microsoft's post
+  names none, which is true. No. 61 was the last regulation story, a week ago.
+- Length: 201 words in seven bubbles; the opener is 80, in line with Nos. 63 to 67.
+- Slides, looked at one by one at full size: the title is lettered on the whiteboard and spelled right; each story
+  slide is its own picture (Mech alone at the machines; the printout; the padlock; the four screens lit); the
+  printout and the padlock stay once they arrive; no bubble touches a head.
+- Not opened: CNBC (the fetch failed at its site). TechCrunch was the run's second source; GeekWire (Dec 8) and
+  Axios were opened tonight instead.
