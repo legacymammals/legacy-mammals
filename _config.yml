@@ -1,7 +1,8 @@
 # How GitHub Pages puts legacymammals.com together.
 #
-# The site is plain files and nothing here is rendered. This file exists for one reason: to leave the
-# carousel's working pictures out of what is uploaded to the web server. GitHub Pages allows a site of
+# The site is plain files, and every one of them is copied as it is. (The builder adds one file of its
+# own, /assets/css/style.css, from its default theme; nothing uses it.) This file exists for one reason:
+# to leave the carousel's working pictures out of what is uploaded to the web server. GitHub Pages allows a site of
 # 1 GB and gives each upload ten minutes. With every take and every slide in it, the upload had grown
 # past 1.5 GB, and on Dec 11, 2026 it timed out all morning: that day's story was posted to X and
 # Instagram at six with its page missing from the site until the evening, and its Story never went up.
