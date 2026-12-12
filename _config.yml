@@ -1,0 +1,26 @@
+# How GitHub Pages puts legacymammals.com together.
+#
+# The site is plain files and nothing here is rendered. This file exists for one reason: to leave the
+# carousel's working pictures out of what is uploaded to the web server. GitHub Pages allows a site of
+# 1 GB and gives each upload ten minutes. With every take and every slide in it, the upload had grown
+# past 1.5 GB, and on Dec 11, 2026 it timed out all morning: that day's story was posted to X and
+# Instagram at six with its page missing from the site until the evening, and its Story never went up.
+#
+# Left out:
+#   reels/*/frame-*        the raw takes from the picture model
+#   reels/*/final/         the takes chosen for the slides
+#   reels/*/slides-4x5/    the Instagram slides (and slides/, the older shape)
+#   *.md                   notes and runbooks; they are for the repository, not the site
+# Instagram and X are sent their pictures from the repository itself (raw.githubusercontent.com), not
+# from the site, so none of this is needed there. What the site does serve stays: the pages, og/, img/,
+# each story's web/ slides, and reels/no-<N>.mp4, which Instagram fetches from the site for the Story.
+#
+# A new kind of working file goes on this list. Do not put a .nojekyll file back: with it, everything
+# in the repository is uploaded again. `gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/site-check.yml/dispatches -f ref=main`
+# checks the live site against the repository and this list (tools/site_check.py).
+exclude:
+  - "reels/*/frame-*"
+  - "reels/*/final"
+  - "reels/*/slides-4x5"
+  - "reels/*/slides"
+  - "*.md"

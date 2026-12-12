@@ -76,6 +76,13 @@ Read `status`.
   `gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -F 'inputs[dry_run]=false'`,
   watch the run (`gh run list --workflow=publish.yml --limit 1`, `gh run view <id> --log | grep notice`),
   and report what happened.
+- *The newest published story shows "Story NO".* The site was not serving its video when the
+  poster asked. Check that the site has caught up
+  (`gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/site-check.yml/dispatches -f ref=main`,
+  then read that run's log: it should end "all … files … match the repository"), then put the
+  Story up: `gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[story_reel]=no-<N>' -F 'inputs[dry_run]=false'`.
+  A Story late in the day is better than none; it never posts twice. If the site check fails,
+  see "The site is behind the repository" below, and say so in the report.
 - *A draft is marked "its morning has passed"* (it is dated today or earlier). The morning
   release did not happen. Do not release it now. `python3 -I tools/story.py reschedule` gives it
   tomorrow morning and moves any later drafts along a day; commit, push, say so in the report,
@@ -328,6 +335,13 @@ A few minutes of work. Nothing is written or drawn here.
    - *The Story did not post* (its video was not live yet): wait three minutes
      (`end=$(( $(date +%s) + 180 )); until [ "$(date +%s)" -ge "$end" ]; do sleep 5; done`), then
      `gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[story_reel]=no-<N>' -F 'inputs[dry_run]=false'`.
+     If that fails too, the site itself is behind (the log's other sign: "its preview image is
+     not live yet; posting anyway"). Look at the site's own deployments:
+     `gh api "repos/legacymammals/legacy-mammals/actions/runs?per_page=15" --jq '.workflow_runs[] | select(.name=="pages build and deployment") | [.id,.status,(.conclusion//"-"),.created_at] | @tsv'`.
+     The newest should be `success`. If it ended in `failure`, run it again
+     (`gh api -X POST repos/legacymammals/legacy-mammals/actions/runs/<id>/rerun-failed-jobs`),
+     wait for it with the until-loop above, then dispatch the Story once more. Say in the report
+     that the site was late and by how long: until it deploys, the links in the posts lead nowhere.
    - *X or Instagram failed*: dispatch the workflow once more with only `-F 'inputs[dry_run]=false'`;
      the poster retries the side that failed and never posts a side twice.
    - *No run started*: the push did not change `index.html`; check `git log -1 --stat`.
@@ -365,6 +379,16 @@ up a number, and a day along where they would share a morning.
   do not need them.
 - **The site did not build** during `release`: the tool puts the draft mark back and prints the
   error; fix the entry in `tools/build_site4.py` (usually a quote character) and release again.
+- **The site is behind the repository** (a story's page is missing, the Story says "not live
+  yet"): GitHub Pages uploads the site after every push, allows it 1 GB and ten minutes, and on
+  Dec 11, 2026 the upload, then 1.5 GB, timed out all morning. `_config.yml` now keeps the working
+  pictures out of the upload (about 0.3 GB). To see what is wrong: the deployments list and the
+  re-run in the morning run's step 4, and the site check
+  (`gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/site-check.yml/dispatches -f ref=main`;
+  its log names every file that differs). If a deployment's log warns that the upload "exceeds
+  the allowed size", a new kind of working file has piled up: add its pattern to the list in
+  `_config.yml`, and never add a `.nojekyll` file. Do not push a change to `index.html` to force
+  a deployment: that is a release.
 - **Instagram or X rejects the keys:** nothing a run can fix. Say so plainly in the report; the
   editor has to renew the key in the repository's secrets.
 - **You are not sure a story is fair or true:** it does not run. Use the shelf.
@@ -385,3 +409,5 @@ up a number, and a day along where they would share a morning.
 | `social/posted.json` | the ledger of what went out where |
 | `.github/workflows/publish.yml` | posts on every push that changes `index.html` |
 | `.github/workflows/images.yml` | draws frames when `art.py render` asks |
+| `_config.yml` | what GitHub Pages leaves out of the site (the working pictures and the notes) |
+| `tools/site_check.py`, `.github/workflows/site-check.yml` | compares the live site with the repository, file by file |
