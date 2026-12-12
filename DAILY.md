@@ -169,7 +169,12 @@ order they happened: two weekdays in one bubble read as a sequence, so when the 
 told second, say "three days earlier", not "on Wednesday". And a paraphrase keeps the source's
 verb: "immediately accelerate the transition" is "change the locks faster, starting now", not
 "start changing the locks". It keeps the source's limits too: a result the paper reports "in
-part of that study" is "in part of it" in the strip, not the whole study's.
+part of that study" is "in part of it" in the strip, not the whole study's. What someone read or
+was told stays that: a report that says an agent "read that" a change would wait for review gives
+the strip "I read that it would wait", not "it waited". The headline's adjectives get the same
+check: a model the document calls "our current best" is the most capable one, not the newest.
+And read every "it" and "its" for whose it is: "a copy running on its own computers" can be the
+copy's computers or the company's, and only one of those is what the document said.
 
 ### 6. Add the draft
 
