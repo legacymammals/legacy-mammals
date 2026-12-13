@@ -181,7 +181,10 @@ was told stays that: a report that says an agent "read that" a change would wait
 the strip "I read that it would wait", not "it waited". The headline's adjectives get the same
 check: a model the document calls "our current best" is the most capable one, not the newest.
 And read every "it" and "its" for whose it is: "a copy running on its own computers" can be the
-copy's computers or the company's, and only one of those is what the document said.
+copy's computers or the company's, and only one of those is what the document said. "Every run"
+and "every time" carry their number when the paper gives one: three runs are "all three runs".
+And the headline's verb is the document's: a trade the paper says "is agreed" on the first day
+was agreed that day, not sold that day, unless the paper says when the goods moved.
 
 ### 6. Add the draft
 
