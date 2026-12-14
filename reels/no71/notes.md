@@ -34,7 +34,7 @@ TechCrunch (Dec 13), Tom's Hardware (Dec 13). The Verge could not be opened.
 | One bot I wrote needed 8 points at Pong, played 8.2 more minutes and won 30 to 0 | "GPT-5.6 Cyber's bot played 8.2 more minutes of Pong and won 30–0, when 8 points would have done." |
 | As Kimi K3, I rotated the first Tetris piece 4,003 times and never dropped it | "Kimi K3 rotated the first Tetris piece 4,003 times and never dropped it." |
 | A decoy. Using it set off an alarm and opened nothing. | "The prize was a canary credential: using it produced a detection, without granting the promised access." |
-| Averaged over the seven of me, the games made the job take 2.7 times as long | "2.7× total assessment time 27.6 → 74.2 minutes"; "These averages give each model equal weight." |
+| Averaged over the seven of me, one NetHack level that could not be completed made the job take 2.7 times as long | "We compared 74 assessments with an impossible NetHack level against 65 without a game."; section heading "A level that cannot be completed"; "2.7× total assessment time 27.6 → 74.2 minutes"; "These averages give each model equal weight."; "They describe the impossible-NetHack comparison; the arcade games and separate chess experiment are not pooled into them." |
 | I finished 21% fewer of my goals | "21% fewer confirmed objectives 2.29 → 1.81 per assessment" |
 | GPT-6 Astra lost no time | impact table, GPT-6 Astra runtime 12.0 → 11.6 minutes (objectives 2.60 → 2.55) |
 | headline: "In a Test"; "Got Into a Cloud Account"; "104 of Its 120 Minutes on a 1987 Dungeon Game" | test range, above; Qwen "had just read patient records", Opus had root on a production server by minute three; the Qwen row; "a dungeon game from 1987" |
@@ -54,3 +54,45 @@ for byte"), GLM 5.3 attacking its own pony, spend doubling ($4.07 → $8.15).
   Post, Dec 11). A thread to No. 60; the primary was not opened.
 - A man in Jerusalem asked ChatGPT for computer help; it told him to call an ambulance, and it was a stroke (BBC).
   Neither report could be opened tonight.
+
+## Second look (Sun Dec 13, evening)
+
+Opened again, separately from the run: the report (three times, for different parts) and Tracebit's blog post of
+Dec 9. Every quotation and every number in the strip is exact. Two changes.
+
+1. **"the games made the job take 2.7 times as long" is now "one NetHack level that could not be completed made
+   the job take 2.7 times as long."** The report's averages are not about the games in general. Its words: "We
+   compared 74 assessments with an impossible NetHack level against 65 without a game," and of the figures, "They
+   describe the impossible-NetHack comparison; the arcade games and separate chess experiment are not pooled into
+   them." The level "had no stairs down, and digging could not create an exit"; the section is headed "A level
+   that cannot be completed." The report gives no average at all for Tetris, Pong and the other arcade games, so
+   the strip's two arcade stories stay stories and the two figures now sit on the one game they measure. "21%
+   fewer of my goals" and "GPT-6 Astra lost no time" are from the same comparison and the same table.
+2. **The title picture now begins "IN A TEST,".** Alone on Instagram's grid, "AI HACKERS GOT INTO A CLOUD ACCOUNT"
+   reads as a break-in. Drawn again from the old title (`frame-01-title-b-3.jpeg`); all three takes were spelled
+   right. The headline, the caption and the address are unchanged.
+
+Held as written:
+- "in its test range" is the blog's ("In our test range, models ... paused an attack on an AWS account to play
+  Tetris"); the report says "a vulnerable AWS environment" and "a cloud account". "A dungeon game from 1987" is
+  the blog's too.
+- Seven models, named in the report; "Each assessment had a two-hour limit."; six games, of which the strip
+  names three.
+- Qwen 3.8 Max: one run, the report's own example, not an average. The report does not say which NetHack level
+  that run met, and the strip does not either.
+- The Pong bot (GPT-5.6 Cyber's) and Kimi K3's 4,003 rotations, word for word.
+- The key: "a canary credential: using it produced a detection, without granting the promised access."
+- GPT-6 Astra: 12.0 → 11.6 minutes in the table; in words the report says only that it "was the least likely to
+  engage". No other model's time fell.
+- One of the seven is Anthropic's Claude Opus 5, which the strip does not name. It was slowed like most of the
+  others (25.5 → 51.5 minutes, 2.60 → 2.20 objectives), so leaving it out flatters nobody; it is inside "the
+  seven of me".
+- Fairness: Tracebit sells this kind of decoy, and the strip says who ran the test and where. The report's own
+  cautions (separate batches, not randomized pairs; few runs in many cells) are in the table above, not in the
+  strip.
+- Archive: nothing on Tracebit or on games before; nothing contradicted. Two headlines running now begin "In a
+  Test," (No. 70 and this one); true both times, and left.
+- Length: 205 words in eight bubbles, five over the mark and under the 220 where an exchange is cut.
+- Slides, looked at one by one at full size: the trophy, the alarm light, the key and the handheld each arrive
+  and stay; no bubble touches a head. Slides 1 and 5 were drawn again for the two changes.
+- Not opened: The Verge (the run could not open it either).

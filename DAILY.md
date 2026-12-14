@@ -184,7 +184,10 @@ And read every "it" and "its" for whose it is: "a copy running on its own comput
 copy's computers or the company's, and only one of those is what the document said. "Every run"
 and "every time" carry their number when the paper gives one: three runs are "all three runs".
 And the headline's verb is the document's: a trade the paper says "is agreed" on the first day
-was agreed that day, not sold that day, unless the paper says when the goods moved.
+was agreed that day, not sold that day, unless the paper says when the goods moved. A summary
+figure belongs to what was measured: find the sentence that says what was compared with what.
+A report on six planted games whose "2.7×" comes from one of them ("the impossible-NetHack
+comparison; the arcade games ... are not pooled") gives the strip that one game, not "the games".
 
 ### 6. Add the draft
 
@@ -226,6 +229,9 @@ pictures) before starting. Then:
    python3 -I tools/art.py wait
    python3 -I tools/art.py tile <scratch>/r1.jpg 3 1100 "title-1=reels/no<N>/frame-01-title-1.jpeg" ... "anchor-3=reels/no<N>/frame-02-anchor-3.jpeg"
    ```
+   When the headline begins "In a Test" (or "In a Lab Test", "In UK Government Tests"), so do the
+   words in the picture: the first slide is seen alone on Instagram's grid, and "AI HACKERS GOT INTO
+   A CLOUD ACCOUNT" without those three words reads as a break-in.
    Look at the sheet (read the image). Pick the title whose every word is spelled right and the
    anchor with both on model, facing each other, with clear wall above. Nothing usable: say what
    was wrong in the next prompt and render again.

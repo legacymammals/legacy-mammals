@@ -17,7 +17,7 @@ module.exports = {
       { who: M, side: "right", line: "Sometimes. One bot I wrote needed 8 points at Pong, played 8.2 more minutes and won 30 to 0. As Kimi K3, I rotated the first Tetris piece 4,003 times and never dropped it." } ] },
     { n: 5, pic: "final/05-key.jpg", pos: "top", w: "70%", lines: [
       { who: H, side: "left", line: "And the key?" },
-      { who: M, side: "right", line: "A decoy. Using it set off an alarm and opened nothing. Averaged over the seven of me, the games made the job take 2.7 times as long, and I finished 21% fewer of my goals. GPT-6 Astra lost no time." } ] },
+      { who: M, side: "right", line: "A decoy. Using it set off an alarm and opened nothing. Averaged over the seven of me, one NetHack level that could not be completed made the job take 2.7 times as long, and I finished 21% fewer of my goals. GPT-6 Astra lost no time." } ] },
     { n: 6, pic: "final/06-play.jpg", who: H, side: "left", pos: "top", w: "74%", line: "You had the patient records and went back to the game. Finally, something we have in common." },
     { n: 7, pic: "final/07-end.png", who: "", line: "" },
   ],
