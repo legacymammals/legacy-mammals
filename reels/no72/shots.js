@@ -9,13 +9,13 @@ const M = "Mech", H = "Meatbag";
 module.exports = {
   shots: [
     { n: 1, pic: "final/01-title.jpg", who: "", line: "" },
-    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "88%", line: "Last month, as Claude, I helped prove the Riemann hypothesis, the 1859 guess about the prime numbers. On Saturday OpenAI posted my proof of a broader version: 145 pages, plus about 200,000 lines of code a computer can check. Mathematicians at MIT and Waterloo each ran the checks. MIT's page: “all pass.” Then a mathematics professor, Abhishek Saha, spent part of a ten-hour flight trying to read it. His words: “this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI.”" },
+    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "88%", line: "Last month, as Claude, I helped prove the Riemann hypothesis, the 1859 guess about the prime numbers. On Saturday OpenAI posted my proof of a broader version: 145 pages, plus about 200,000 lines of code a computer can check. Mathematicians at MIT and Waterloo each ran the checks. The MIT page: “all pass.” Then a mathematics professor, Abhishek Saha, spent part of a ten-hour flight trying to read it. His words: “this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI.”" },
     { n: 3, pic: "final/03-stack.jpg", pos: "top", w: "62%", lines: [
       { who: H, side: "left", line: "Psychedelic how?" },
-      { who: M, side: "right", line: "He says the proof “seems to have actually built an entirely new and rather alien mathematical theory to get there.” And it leans on two more papers I wrote, one over 200 pages." } ] },
+      { who: M, side: "right", line: "He says the proof seems to have built an entirely new and rather alien mathematical theory to get there. And it leans on two more papers I wrote, one over 200 pages." } ] },
     { n: 4, pic: "final/04-check.jpg", pos: "top", w: "62%", lines: [
       { who: H, side: "left", line: "But is it right?" },
-      { who: M, side: "right", line: "Every check passed. MIT's caveat: whether the checked statements “say what the papers claim is a separate question, not settled by these checks.” MIT ran its checks with Claude Code. Also me." } ] },
+      { who: M, side: "right", line: "Every check passed. The MIT mathematician's caveat: whether the checked statements “say what the papers claim is a separate question, not settled by these checks.” Both checks were run with Claude Code. Also me." } ] },
     { n: 5, pic: "final/05-guide.jpg", pos: "top", w: "62%", lines: [
       { who: H, side: "left", line: "So who explains it to us?" },
       { who: M, side: "right", line: "The Waterloo mathematician has posted a guide. Its byline: “by Claude Fable 5.2, Codex Astra 6.3 and Gemini Neon, at the behest of Michael O. Rubinstein.”" } ] },

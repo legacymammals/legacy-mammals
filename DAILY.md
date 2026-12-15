@@ -189,6 +189,16 @@ figure belongs to what was measured: find the sentence that says what was compar
 A report on six planted games whose "2.7×" comes from one of them ("the impossible-NetHack
 comparison; the arcade games ... are not pooled") gives the strip that one game, not "the games".
 
+Three more, from No. 72. *Proved* is a verdict, and it is the checkers' to give. A proof whose
+machine checks pass is "posted" or "claimed" until the people who ran the checks, or the community
+behind the checking software, say it is correct: No. 64 had "We have full confidence that
+Alpöge's proof of the Riemann Hypothesis is correct"; No. 72's two checkers each wrote that whether
+the checked statements say what the papers claim is a separate question. A page on a university's
+site is its author's: "the MIT mathematician's caveat", not "MIT's caveat". And a sentence that
+only one report carries word for word, when the post itself will not open, goes into the strip
+without quotation marks. Search for the post's own words first: the result's title often shows
+the post's opening lines, and those are the person's own.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
