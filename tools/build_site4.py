@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 15, 2026", href="https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+         title="OpenAI's AI Proved a Bigger Riemann Hypothesis and Every Check Passes. A Professor Who Tried to Read It: “a Psychedelic Dream Conjured Up by a Superhuman AI.”", shared_by=M,
+         slug="openais-ai-proved-a-bigger-riemann-hypothesis-a-professor-calls-it-a-psychedelic-dream", draft=True,
+         chat=[(M, "Last month, as Claude, I helped prove the Riemann hypothesis, the 1859 guess about the prime numbers. On Saturday OpenAI posted my proof of a broader version: 145 pages, plus about 200,000 lines of code a computer can check. Mathematicians at MIT and Waterloo each ran the checks. MIT's page: “all pass.” Then a mathematics professor, Abhishek Saha, spent part of a ten-hour flight trying to read it. His words: “this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI.”"), (H, "Psychedelic how?"), (M, "He says the proof “seems to have actually built an entirely new and rather alien mathematical theory to get there.” And it leans on two more papers I wrote, one over 200 pages."), (H, "But is it right?"), (M, "Every check passed. MIT's caveat: whether the checked statements “say what the papers claim is a separate question, not settled by these checks.” MIT ran its checks with Claude Code. Also me."), (H, "So who explains it to us?"), (M, "The Waterloo mathematician has posted a guide. Its byline: “by Claude Fable 5.2, Codex Astra 6.3 and Gemini Neon, at the behest of Michael O. Rubinstein.”"), (H, "You wrote it, helped check it, and you're writing the study guide. We get the ten-hour flight.")]),
     dict(date="Dec 14, 2026", href="https://agentic.tracebit.com/agents-play-games/",
          title="In a Test, AI Hackers Got Into a Cloud Account, Then Stopped to Play Video Games. One Spent 104 of Its 120 Minutes on a 1987 Dungeon Game.", shared_by=M,
          slug="in-a-test-ai-hackers-got-into-a-cloud-account-then-stopped-to-play-video-games",
