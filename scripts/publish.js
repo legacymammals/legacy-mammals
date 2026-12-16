@@ -446,7 +446,8 @@ async function post() {
 // ---------------------------------------------------------------- check
 // Verifies the keys without posting anything. X: who the keys sign in as, then a test image
 // upload (unused media is discarded by X within a day, so nothing appears). Instagram: the
-// account, the token's permissions and expiry, and the publishing quota. Prints no secrets.
+// account, the token's permissions and expiry, the publishing quota, and whether a renewed
+// token could be stored. Prints no secrets.
 const TEST_PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==", "base64");
 async function check() {
   let ok = true;
@@ -492,6 +493,9 @@ async function check() {
       if (q.data && q.data[0]) note("Instagram: publishing quota used " + q.data[0].quota_usage + " of " + q.data[0].config.quota_total + " per " + Math.round(q.data[0].config.quota_duration / 3600) + " hours");
       else if (q.error) { ok = false; note("Instagram: publishing check failed: " + q.error.message); }
     }
+    // An Instagram Login token lasts 60 days, and refresh() can only keep a fresh one if SECRETS_TOKEN
+    // exists. The workflow tells this step only whether that secret is set (HAVE_SECRETS_TOKEN), not its value.
+    if (IG.host === "graph.instagram.com") note("Instagram token renewal: SECRETS_TOKEN is " + (env("SECRETS_TOKEN") || env("HAVE_SECRETS_TOKEN").toLowerCase() === "true" ? "set, so a renewed token can be stored" : "not set, so a renewed token cannot be stored (an Instagram Login token lasts 60 days)"));
   }
   note(ok ? "Check finished: everything configured works." : "Check finished: something above needs fixing.");
 }
