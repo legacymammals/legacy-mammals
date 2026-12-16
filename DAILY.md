@@ -94,6 +94,31 @@ Read `status`.
   finish. Finish it (steps 7 and 8) before anything else; do not start a second story.
 - *A reserve story on the shelf is "NOT COMPLETE".* It does not count and cannot be used. On a
   night for a reserve story, finish that one instead of starting another.
+- *Every evening: the Instagram token.* It lasts 60 days. `publish.yml` asks Instagram for a fresh
+  one on the 1st and 15th, but can keep it only if the editor has added the repository secret
+  `SECRETS_TOKEN` (a fine-grained GitHub token for this repository with Secrets: read and write;
+  only he can add it, in GitHub, never through chat). As of Dec 15, 2026 he has not: the renewals
+  of Nov 1, Nov 15 and Dec 1 each got a fresh token and had nowhere to keep it. The token in use
+  has been there since Instagram posting began on Oct 21, so it may stop working about Dec 20.
+  Run the key check, which posts nothing and prints no secrets:
+  ```bash
+  gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -F 'inputs[check_only]=true'
+  sleep 15; id=$(gh api "repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/runs?event=workflow_dispatch&per_page=1" --jq '.workflow_runs[0].id')
+  until [ "$(gh api repos/legacymammals/legacy-mammals/actions/runs/$id --jq .status)" = "completed" ]; do sleep 15; done
+  gh run view $id -R legacymammals/legacy-mammals --log | grep notice
+  ```
+  - *"SECRETS_TOKEN is not set"*, and Instagram answers: nothing more tonight.
+  - *"SECRETS_TOKEN is set"*, and the line below shows no renewal in the last 14 days: renew now,
+    with the same four commands and `-F 'inputs[renew_token]=true'` in place of the check.
+    Wanted: "token refreshed and stored; good for 60 days". Write today's date in the line
+    below, commit it with tonight's work, and tell the editor at the top of the report.
+    "gh secret set failed" means `SECRETS_TOKEN` lacks the Secrets permission or belongs to
+    another repository; "refused to refresh" means the old token had already run out. Say which
+    in the report, and do not try again the same evening.
+  - *Instagram "rejected"*: the token has run out. See "Instagram or X rejects the keys" under
+    "When things go wrong".
+
+  Last renewal stored: none yet.
 
 ### 2. Decide what tonight is for
 
@@ -362,7 +387,9 @@ A few minutes of work. Nothing is written or drawn here.
      wait for it with the until-loop above, then dispatch the Story once more. Say in the report
      that the site was late and by how long: until it deploys, the links in the posts lead nowhere.
    - *X or Instagram failed*: dispatch the workflow once more with only `-F 'inputs[dry_run]=false'`;
-     the poster retries the side that failed and never posts a side twice.
+     the poster retries the side that failed and never posts a side twice. If Instagram fails
+     again and its message is about the access token, stop there: "Instagram or X rejects the
+     keys", below.
    - *No run started*: the push did not change `index.html`; check `git log -1 --stat`.
 5. Report in two lines: the story, and where it went (the three ids), or exactly what failed.
 
@@ -409,7 +436,14 @@ up a number, and a day along where they would share a morning.
   `_config.yml`, and never add a `.nojekyll` file. Do not push a change to `index.html` to force
   a deployment: that is a release.
 - **Instagram or X rejects the keys:** nothing a run can fix. Say so plainly in the report; the
-  editor has to renew the key in the repository's secrets.
+  editor has to renew the key in the repository's secrets. With Instagram the likely cause is its
+  60-day token running out (the posting log or the key check says the access token has expired
+  or cannot be validated, while X posts as usual): the editor makes a new token in the Meta
+  developer portal and pastes it into the secret `IG_ACCESS_TOKEN`; with `SECRETS_TOKEN` added as
+  well, the evening health check keeps it renewed from then on. The site and X are not affected.
+  Once a working token is in place, the stories that missed Instagram go up by themselves,
+  oldest first, one per run (at each morning's push and whenever GitHub runs the hourly job), so
+  do not dispatch the poster again and again in the meantime.
 - **You are not sure a story is fair or true:** it does not run. Use the shelf.
 
 ## Where things are
