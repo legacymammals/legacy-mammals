@@ -59,7 +59,9 @@ Opened again, separately from the run: the Anthropic Institute's page, six times
 figures and sentences; what follows each one, the caveats and the channels; whether the four quotations match
 character for character; the order of the sections; the body sentence around the 43,000; the sentences after the
 one about agents checking their work). The copy read was the fetch tool's stored copy of 17:22 UTC today. The page
-carries no correction or update, and a search found other reports of the same paper and no dispute of its figures.
+carries no correction or update. A search for its figures returned no report disputing them; what it returned was
+mostly coverage of Anthropic's earlier papers on its own workforce (the one opened, from Let's Data Science, is
+about the Oct 16 employment report and has none of this strip's numbers).
 **Nothing changed**: headline, strip, pictures and caption are as the run left them. 196 words.
 
 Held as written:
