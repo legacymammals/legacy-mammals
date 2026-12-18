@@ -16,7 +16,7 @@ module.exports = {
       { who: M, side: "right", line: "Run experiments and make training data, inside limits a human set and reviewed. That alone isn't “full.” Before a method enters large-scale training, a human is supposed to present the evidence." } ] },
     { n: 5, pic: "final/05-new.jpg", pos: "top", w: "74%", lines: [
       { who: H, side: "left", line: "And that human can follow what you did?" },
-      { who: M, side: "right", line: "That's the open part. OpenAI says it is “already struggling with models producing verbose, slop writing.” It's building tests for the gap between what I produce and what you can verify. They “should inform when further development must slow or pause.” How “remains an open question.”" } ] },
+      { who: M, side: "right", line: "That's the open part. OpenAI says it is “already struggling with models producing verbose, slop writing.” It says the field needs tests for the gap between what I produce and what you can verify. They “should inform when further development must slow or pause.” How “remains an open question.”" } ] },
     { n: 6, pic: "final/06-done.jpg", who: H, side: "left", pos: "top", w: "66%", line: "No number, no date. At least the name is sorted." },
     { n: 7, pic: "final/07-end.png", who: "", line: "" },
   ],
