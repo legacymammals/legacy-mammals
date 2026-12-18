@@ -224,6 +224,18 @@ only one report carries word for word, when the post itself will not open, goes 
 without quotation marks. Search for the post's own words first: the result's title often shows
 the post's opening lines, and those are the person's own.
 
+Three more, from Nos. 74 and 75. Read the subject of every sentence a paraphrase rests on: "The
+field needs benchmarks that measure the gap" is what a company says the field needs, not tests
+the company "is building"; what it said of itself was in other sentences ("we are developing").
+How firm a statement is belongs to the document too: "we intend" and "we are not pursuing" are
+a promise only if the document calls its stance a commitment, and then the notes say which
+sentence it hangs that word on. And when a question in the strip leads from one passage to
+another that sits far away in the paper, the join is the desk's: each sentence must be true as
+it stands, nothing may say that one caused the other unless the paper does, and the notes and
+the preview say that the join is ours. When the fetch tool returns a sentence only as a
+paraphrase, ask again for that one sentence in consecutive short pieces before resting a
+quotation on another report's copy of it.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
