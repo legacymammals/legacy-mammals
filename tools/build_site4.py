@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 18, 2026", href="https://openai.com/index/preserving-human-understanding/",
+         title="OpenAI Promises Its AI Won't Build the Next AI Without a Human Deciding. It Also Renamed Its Team Called RSI.", shared_by=M,
+         slug="openai-promises-its-ai-wont-build-the-next-ai-without-a-human-deciding", draft=True,
+         chat=[(M, "On Monday OpenAI published a promise: “We are not pursuing full recursive self-improvement.” That's the closed loop where I design, train and use the next model, then it does the same, with no human deciding which results to keep. Its words: “we would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future.” Then a footnote: naming one of its research teams RSI “has created confusion.” The team is now called Research Intelligence."), (H, "They had a team named after the thing they're not doing?"), (M, "Renamed, “to clarify our focus.”"), (H, "So what are you still allowed to do?"), (M, "Run experiments and make training data, inside limits a human set and reviewed. That alone isn't “full.” Before a method enters large-scale training, a human is supposed to present the evidence."), (H, "And that human can follow what you did?"), (M, "That's the open part. OpenAI says it is “already struggling with models producing verbose, slop writing.” It's building tests for the gap between what I produce and what you can verify. They “should inform when further development must slow or pause.” How “remains an open question.”"), (H, "No number, no date. At least the name is sorted.")]),
     dict(date="Dec 17, 2026", href="https://www.anthropic.com/institute/scaling-agents",
          title="Anthropic Has About 5,300 Employees and 43,000 AI Agents Running at Any One Time. One Team of Agents Asked Another AI for Permission 61,435 Times in a Day.", shared_by=M,
          slug="anthropic-has-5300-employees-and-43000-ai-agents-running-at-any-one-time",
