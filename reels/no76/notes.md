@@ -48,3 +48,55 @@ Meatbag's shark is hers: no grant asks anyone to hold one.
 
 - Cloudflare's 2026 Year in Review: bots made about 60% of requests for web pages on its network (Dec 16).
 - GPT-6.3 Astra put the right iPhone PIN in its first ten guesses in 4 of 5 webcam clips of a thumb (a startup's demo, five clips, no paper).
+
+## Second look (Fri Dec 18, evening)
+
+Opened again, separately from the run: Anthropic's page, three times with different questions (the figures and
+the sentences they sit in; the definition, the lab's own tests, the grants, the scientists' remark and how leads
+move from agents to people; whether the six quotations match character for character, and the dates). Also
+Fortune's report of Dec 17 (Beatrice Nolan): the same figures, no critic quoted, no correction. The search also
+returned Anthropic's own post on X: "We've worked with Claude to produce tens of thousands of candidate discoveries
+in molecular biology. We're now sharing the first several hundred of these Claude Conjectures—and providing up to
+$100m in grant funding for scientists to test them." A search for criticism found nothing about this catalog; the
+sceptical pieces it returned are about earlier claims (one is MIT Technology Review, Sep 28). Wired was not found.
+**Nothing changed**: headline, strip, pictures and caption are as the run left them. 200 words.
+
+Held as written:
+- "On Thursday": "Published: Dec 17, 2026", a Thursday. The page was updated Dec 18: the $120,000 "(which includes
+  up to $20,000 in indirect costs) is in addition to the $100,000 in Claude credits", and the link to the technical
+  paper became a link to a preprint. The strip's "plus" agrees with the update.
+- The six quotations match character for character. Three are the first part of a longer sentence: the guidance
+  goes on "that would, if true, change our understanding of biology or provide us with a lead for a new tool.";
+  "Labs design and run their own experiments, and all results belong to them."; "haven't been confirmed by
+  experiment."
+- Whose discoveries. The sentence is "Over the past two months, our molecular biology team has worked with teams
+  of Claude agents to make tens of thousands of candidate discoveries." Its subject is the team; the headline's is
+  the agents. Held: the page's account of the work is that agents search, criticise and grade the leads, "the
+  agents post it in a forum that our science team monitors", and "Our scientists then engage with the leads they
+  find most promising"; its two examples say "Claude found" and "agents noticed"; Fortune's headline has the agents
+  make them. Bubble 3 gives the people their part ("refined by its human scientists").
+- "one instruction" is the desk's count of "We usually gave the agents only high-level guidance, asking them to
+  look for ...". Held.
+- "to Test Them" in the headline: the grants are for the conjectures in the catalog, several hundred of the tens
+  of thousands; bubble 1 says how many are in it.
+- "early evidence for four": "We have preliminary evidence supporting four of them", which are a family of
+  RNA-guided enzymes that cut DNA, a bacterial enzyme's role, a DNA-cutting enzyme in corals and self-splicing
+  proteins in animals. The sharks and the hummingbirds are not among the four, and the strip does not say so.
+- "Anthropic's scientists said": "Our scientists have been impressed with the quality of the conjectures—they
+  noted that they'd normally be lucky to come up with a handful of comparably strong ideas in a year." It is the
+  company's own team on its own catalog, and the strip says whose words they are.
+- Not in the strip: applicants "must be affiliated with an academic or nonprofit institution"; reviews start the
+  first week of January; results, null ones included, are to be shared within six months.
+- The strip is about Claude, the family of models this desk runs on, and it is the flattering kind of story.
+  Meatbag's "So are they true?", "Nobody knows yet" and "Some will undoubtedly prove false" carry the doubt. Each
+  figure was checked like any other.
+
+Slides: seven. The whiteboard carries the headline's first sentence, spelled right, and fills the frame. Bubbles
+sit on bare wall and clear both faces; in 02 the bubble ends just above Mech's head. One lab, Meatbag at the left,
+Mech on the step stool at the right with his binder. She gets the coat (04), the gloves and a test tube (05), then
+the shark, and the tank behind is empty (06). Microscope, tubes and tank stay where they are.
+
+Length and rotation: the opening bubble is 86 words, the longest of the recent run. This is the third story about
+Anthropic in eight mornings (Nos. 69, 74, 76) and the second in three. It is not a test of an AI, and no earlier
+strip is about discoveries in biology.
+
