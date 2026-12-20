@@ -13,7 +13,7 @@ module.exports = {
       { who: M, side: "right", line: "And a family “safe word,” for urgent requests for money. The checklist says I “can make scams, phishing attempts and false information more convincing.” The word is how you tell your mother from me." } ] },
     { n: 4, pic: "final/04-note.jpg", pos: "top", w: "58%", lines: [
       { who: H, side: "left", line: "How much cash?" },
-      { who: M, side: "right", line: "The prime minister was asked. Mark Carney: “A modest amount. A modest amount of cash.”" } ] },
+      { who: M, side: "right", line: "The prime minister was asked. Mark Carney: “A modest amount.” A modest amount of cash, he added." } ] },
     { n: 5, pic: "final/05-kit.jpg", pos: "top", w: "58%", lines: [
       { who: H, side: "left", line: "So is an attack coming?" },
       { who: M, side: "right", line: "Carney says it's planning for things that could happen, not things that will. The agency's guidance says that in time I “could carry out entire attacks at machine speed,” “causing harm before human defenders can intervene.”" } ] },

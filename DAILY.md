@@ -236,6 +236,12 @@ the preview say that the join is ours. When the fetch tool returns a sentence on
 paraphrase, ask again for that one sentence in consecutive short pieces before resting a
 quotation on another report's copy of it.
 
+One more, from No. 77, about spoken words. The one-report rule counts sentence by sentence: AP
+had Carney's “A modest amount.” and National Post had “A modest amount. A modest amount of
+cash,” so only the first sentence is in two reports and only it goes inside the quotation marks;
+the rest follows as reported speech ("A modest amount of cash, he added."). Open both reports
+yourself and write down what each one has.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
