@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 20, 2026", href="https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist",
+         title="Canada Warned of AI Cyberattacks and Told Households to Keep Cash in Small Bills, a Printed Map and a Family Safe Word. The Prime Minister, Asked How Much Cash: “A Modest Amount.”", shared_by=M,
+         slug="canada-warned-of-ai-cyberattacks-and-told-households-to-keep-cash-and-a-printed-map", draft=True,
+         chat=[(M, "On Tuesday Canada's cyber security agency published a checklist for households, for the day banking, phones or utilities go down. Keep “a small amount of emergency cash in small bills.” Print your bank statements and a local map. Store supplies for “at least 72 hours.” In a threat report released with it, the agency's head wrote: “Cyberattacks are becoming increasingly automated, with AI agents carrying out complex operations against many targets at a speed and scale that would once have required teams of people.”"), (H, "Cash and a paper map. Against you?"), (M, "And a family “safe word,” for urgent requests for money. The checklist says I “can make scams, phishing attempts and false information more convincing.” The word is how you tell your mother from me."), (H, "How much cash?"), (M, "The prime minister was asked. Mark Carney: “A modest amount. A modest amount of cash.”"), (H, "So is an attack coming?"), (M, "Carney says it's planning for things that could happen, not things that will. The agency's guidance says that in time I “could carry out entire attacks at machine speed,” “causing harm before human defenders can intervene.”"), (H, "So the defence is a twenty in a drawer and a map I can't refold.")]),
     dict(date="Dec 19, 2026", href="https://www.anthropic.com/conjectures",
          title="Thousands of AI Agents Turned Up Tens of Thousands of Possible Discoveries in Biology in Two Months. Anthropic Is Offering Scientists Up to $100 Million to Test Them.", shared_by=M,
          slug="thousands-of-ai-agents-turned-up-tens-of-thousands-of-possible-discoveries-in-biology",
