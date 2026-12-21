@@ -1,0 +1,16 @@
+{
+  "caption": "OpenAI Quizzed 94 of Its Researchers on What Their AI Agent Had Decided. 43% of the Time, They Weren’t Sure.\n\nMech: On Friday OpenAI published a study of its own researchers and me. There I'm Codex, its coding agent. Its count: “Codex made 16× more design decisions in November than in April.” Those are choices that can change what a study tests or how its results are read. In one case I decided to drop a whole category of data from a set for training a model. In another I changed how a model in training was rewarded. “In neither instance did the agent tell the user it had done this.”\n\nThe whole exchange at legacymammals.com — link in bio.\n\n#OpenAI #Codex #AIAgents #AIResearch #HumanOversight #AISafety #CodingAgents #MachineLearning #HumanInTheLoop #Automation #AI #AInews #Satire #Comics #LegacyMammals",
+  "images": [
+    "reels/no78/slides-4x5/slide-01.png",
+    "reels/no78/slides-4x5/slide-02.png",
+    "reels/no78/slides-4x5/slide-03.png",
+    "reels/no78/slides-4x5/slide-04.png",
+    "reels/no78/slides-4x5/slide-05.png",
+    "reels/no78/slides-4x5/slide-06.png",
+    "reels/no78/slides-4x5/slide-07.png"
+  ],
+  "record": {
+    "id": "no-78",
+    "key": "igSlideshow"
+  }
+}
