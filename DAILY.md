@@ -97,10 +97,12 @@ Read `status`.
 - *Every evening: the Instagram token.* It lasts 60 days. `publish.yml` asks Instagram for a fresh
   one on the 1st and 15th, but can keep it only if the editor has added the repository secret
   `SECRETS_TOKEN` (a fine-grained GitHub token for this repository with Secrets: read and write;
-  only he can add it, in GitHub, never through chat). As of Dec 15, 2026 he has not: the renewals
-  of Nov 1, Nov 15 and Dec 1 each got a fresh token and had nowhere to keep it. The token in use
-  has been there since Instagram posting began on Oct 21, so it may stop working about Dec 20.
-  Run the key check, which posts nothing and prints no secrets:
+  only he can add it, in GitHub, never through chat). As of Dec 20, 2026 he has not: the renewals
+  of Nov 1, Nov 15, Dec 1 and Dec 15 each got a fresh token and had nowhere to keep it. The token
+  in use was still working on the evening of Dec 20, more than 60 days after Instagram posting
+  began with it on Oct 21. So either those renewals extend it even though the fresh token is
+  lost, or it is newer than that; its expiry cannot be read from here, and the editor has been
+  told both things. Run the key check, which posts nothing and prints no secrets:
   ```bash
   gh api -X POST repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/dispatches -f ref=main -F 'inputs[check_only]=true'
   sleep 15; id=$(gh api "repos/legacymammals/legacy-mammals/actions/workflows/publish.yml/runs?event=workflow_dispatch&per_page=1" --jq '.workflow_runs[0].id')
@@ -168,7 +170,9 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
    made it, and two experiments are not welded into one sentence.
 3. Write the strip: Mech's opener (the whole story for a stranger, hard numbers, one exact
    quote), then Meatbag's questions (the reader's, short) and Mech's answers (the consequence,
-   boiled down), and stop on the earliest strong line.
+   boiled down), and stop on the earliest strong line. Keep the opener to about 60 words and
+   never past 75: what happened, one number, one quotation. The second example and the second
+   quotation belong in a later answer, where one of her questions can ask for them.
 4. Leave it, then edit it against the checklist:
    - Would someone who has never heard of this company or this technique follow bubble one?
    - Is every Meatbag line something a person would actually text, fifteen words or fewer?
@@ -180,8 +184,13 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
      is Mech taking a victory lap? Cut back to the earlier line.
    - Put it beside the three most recent strips. Same length, same temperature, same kind of
      ending? If it reads like an explainer with jokes added, or a joke with facts added, redo it.
-   - Count the words: 140 to 200 in six to eight bubbles (`story.py add` and `shelve` print the
-     count). Past 220, cut a whole exchange; move the one fact it carried into another bubble.
+   - Count the words: aim for 160, between 140 and 185, in six to eight bubbles, with a first
+     bubble of 75 at most (`story.py add` and `shelve` print the total; count the first bubble
+     yourself). Measured on Dec 20, 2026: the editor's last fifteen strips have a median of 160
+     words and a first bubble of 65, and only six of his fifty-five first bubbles pass 75. The
+     desk's first seventeen ran a median of 200 words with a first bubble of 85, and sixteen of
+     the seventeen passed 75. That is drift away from the archive, and it is ours to undo. Past
+     185, cut a whole exchange; move the one fact it carried into another bubble.
    - Does a line contradict something an earlier strip said? Search the corpus for the subject.
 5. Decide who shares the link: Mech when it is the machine's news to deliver (most days),
    Meatbag when she is bringing him something said about him.

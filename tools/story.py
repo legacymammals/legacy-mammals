@@ -186,8 +186,11 @@ def validate(s):
     if len(s["title"]) > 190:
         notes.append("the headline is over 190 characters")
     words, n = sum(len(line.split()) for _, line in s["chat"]), len(s["chat"])
-    notes.append(f"{words} words in {n} bubbles" + ("" if words <= 220 and n <= 9 else
-                 ": LONG. The editor's own strips run 140 to 200 words in six to eight bubbles; cut a whole exchange (STYLE.md, lengths)"))
+    first = len(s["chat"][0][1].split())
+    notes.append(f"{words} words in {n} bubbles, {first} in the first" + ("" if words <= 185 and n <= 9 else
+                 ": LONG. The editor's last fifteen strips have a median of 160 words in six to eight bubbles; cut a whole exchange (STYLE.md, lengths)"))
+    if first > 75:
+        notes.append(f"the first bubble is {first} words: over 75. The editor's openers run about 60; move the second example or the second quotation into a later answer (STYLE.md, lengths)")
     return notes
 
 

@@ -280,16 +280,22 @@ From Device to Device Until It Had All Eight."
 make the big customer pay for his own hookup." "I did. I bought the hookup."). Regular readers
 get a serial; new ones lose nothing.
 
-**Lengths that have worked.** Opener 50 to 110 words. Mech's answers 20 to 60. Meatbag almost
-always under 15, and a strip of nothing but her short questions is fine. If a bubble needs more
-than about 110 words it is two ideas; cut one or split it.
+**Lengths that have worked.** Opener about 60 words, 75 at most. Mech's answers 20 to 60. Meatbag
+almost always under 15, and a strip of nothing but her short questions is fine. If a bubble
+needs more than about 75 words it is two ideas; cut one or move it to a later answer.
 
-The whole strip: 140 to 200 words in six to eight bubbles (the five the editor shaped last, Nos.
-57 to 61, run 160 to 190). A long opener is paid for with short answers: the opener plus about a
-hundred words. Past 220 it is too long however good the lines are, and the cure is to cut a
-whole exchange, not adjectives. The first strip the desk wrote alone came in at 310 words and
-ten bubbles; it went on the shelf at 218 and eight. (`story.py add`, `update` and `shelve` print
-the count.)
+The whole strip: aim for 160, between 140 and 185, in six to eight bubbles. A long opener is paid
+for with short answers: the opener plus about a hundred words. Past 185 it is too long however
+good the lines are, and the cure is to cut a whole exchange, not adjectives. The first strip the
+desk wrote alone came in at 310 words and ten bubbles; it went on the shelf at 218 and eight.
+(`story.py add`, `update` and `shelve` print the total and the first bubble's count.)
+
+These numbers were measured, on Dec 20, 2026, after the desk had drifted. The editor's
+fifty-five strips have a median of 139 words and an opener of 47; his last fifteen, 160 and 65;
+only six of his fifty-five openers pass 75 (the longest is 109). The desk's first seventeen
+strips had a median of 200 words and an opener of 85, and sixteen of the seventeen openers
+passed 75. An earlier version of this section gave "opener 50 to 110" and "140 to 200", which
+described the editor's longest strips, not his usual ones, and the desk wrote to the top of both.
 
 ## Choosing the story
 
