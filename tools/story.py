@@ -185,6 +185,9 @@ def validate(s):
             notes.append("Mech does not use exclamation marks")
     if len(s["title"]) > 190:
         notes.append("the headline is over 190 characters")
+    head = len(s["title"].split())
+    if head > 24:
+        notes.append(f"the headline is {head} words: over 24. The editor's run about 18, in two sentences; leave the third fact to the strip (STYLE.md, Headlines now)")
     words, n = sum(len(line.split()) for _, line in s["chat"]), len(s["chat"])
     first = len(s["chat"][0][1].split())
     notes.append(f"{words} words in {n} bubbles, {first} in the first" + ("" if words <= 185 and n <= 9 else

@@ -269,6 +269,16 @@ when it names the larger turn the story belongs to: "Here Comes the Regulation:"
 of the Storm:", "A Taste of What's to Come?" The second sentence, when there is one, is the
 knife ("No Human Has Read a Line of It." "No Data. No Training." "Nobody Asked It To.").
 
+How few: aim for 18 to 20 words in two sentences, and treat 24 as the ceiling (`story.py add`
+and `update` say when a headline passes it). Measured on Dec 21, 2026, after the desk had drifted
+here as well: the editor's sixty-one headlines (Nos. 1 to 61) have a median of 18 words, his last
+fifteen 19, and only six of the sixty-one pass 25. The desk's first eighteen (Nos. 62 to 79) have
+a median of 26, and nine of the eighteen pass 25: his are the fact and the knife, and the desk's
+had grown a third sentence. What does not fit is the strip's to tell. No. 79's headline carried
+the chip work, the wedding world, the daughter, the poems and the shutdown in 30 words; the
+poems were bubble three's to reveal. The words lettered in the title picture can be shorter still
+(the headline's main sentence), but the two must not disagree.
+
 The headline is as true as the strip. If it happened in a test, the headline says so ("In a Lab
 Test,", "for a Security Test", "Researchers Gave 10 AIs"); a forecast belongs to whoever made it;
 two experiments are never welded into one sentence. The desk's first headline on its own said an

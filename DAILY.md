@@ -167,7 +167,10 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
    step 6 they go in `reels/no<N>/notes.md` with the fact table (`reels/no62/notes.md` is the model).
 2. Write five headlines; pick the plainest one that carries the most unbelievable true fact.
    It has to be as true as the strip: a test is called a test, a forecast belongs to whoever
-   made it, and two experiments are not welded into one sentence.
+   made it, and two experiments are not welded into one sentence. Eighteen to twenty words in
+   two sentences, 24 at the very most (`story.py add` says when it is over): measured on Dec 21,
+   2026, the editor's sixty-one headlines have a median of 18 words and the desk's first eighteen
+   had drifted to 26, with a third sentence. The third fact goes into the strip.
 3. Write the strip: Mech's opener (the whole story for a stranger, hard numbers, one exact
    quote), then Meatbag's questions (the reader's, short) and Mech's answers (the consequence,
    boiled down), and stop on the earliest strong line. Keep the opener to about 60 words and
@@ -251,6 +254,14 @@ cash,” so only the first sentence is in two reports and only it goes inside th
 the rest follows as reported speech ("A modest amount of cash, he added."). Open both reports
 yourself and write down what each one has.
 
+Two more, from No. 79, about small words. *Then* is a claim. A report that sets out what happened
+in themed bullets ("Creative activity", "Group wedding") gives no order between them, and "We
+started writing songs and poems. Then we built a virtual world for a wedding" says one came
+first. Without a date or an order in the document, the two sentences stand side by side. And
+*nothing*, *never*, *all* and *every* are the document's to use: a monitor that "did not flag
+these behaviors for human review" did not flag the override it had just recognized, and the
+report does not say it flagged nothing. Keep the document's object: "didn't flag it".
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
@@ -282,7 +293,9 @@ pictures) before starting. Then:
    mail; she is left holding it), so write that list first and render one frame per line of it.
    Nothing that has arrived goes away: a thing that turns up on one slide (the row of toy robots
    on the doorstep in No. 65) is in every later slide, so each later frame is rendered from the
-   frame before it, not from the anchor.
+   frame before it, not from the anchor. A change of state stays too: the rack that goes dark on
+   No. 79's slide 5 came back with its lamps lit on slide 6. Draw the later frame from the
+   changed one, and say the change again in its prompt ("the rack's lamps are all off").
 2. **Title and anchor**, two renders at once:
    ```bash
    REFS="characters/meatbag/looks/1-01.jpg,characters/mech/mech.jpg"
@@ -320,7 +333,8 @@ pictures) before starting. Then:
    python3 -I tools/art.py tile <scratch>/slides.jpg 4 1000 "01=reels/no<N>/slides-4x5/slide-01.png" ...
    ```
    Look at every slide. A bubble on a face, a clipped bubble, a wrong word, a prop that moved,
-   someone facing the wrong way: fix it (more pad, a narrower `w`, another take) and render again.
+   someone facing the wrong way, a thing that went out or shut on one slide and is lit or open
+   again on the next: fix it (more pad, a narrower `w`, another take) and render again.
 7. **Manifest and caption.** `reels/no<N>/carousel.json`:
    ```json
    { "caption": "", "images": ["reels/no<N>/slides-4x5/slide-01.png", "…"], "record": { "id": "no-<N>", "key": "igSlideshow" } }
