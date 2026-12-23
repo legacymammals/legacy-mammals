@@ -41,11 +41,86 @@ Reports read: Axios Dec 20 (https://www.axios.com/2026/12/20/anthropic-claude-re
 | His forecast, on Friday: “We expect this approach to be unpopular.” | B (Dec 18, a Friday): "We expect this approach to be unpopular, and we know it's already frustrated some of our customers." |
 | A day later Nvidia's AI account posted, naming nobody: “Trying to restrict research confuses us.” | Axios, TNW, Benzinga, Implicator all give the sentence; Saturday (Dec 19) evening US time; TNW: it "did not name Anthropic" |
 | Elon Musk replied: “Good point.” | Axios, TNW, Benzinga, Implicator |
-| Developers published a licence, MIT + NO CLAUDE: free for everyone except Anthropic | Axios: released Saturday, "grants anyone permission to freely copy and use a given piece of software — except Anthropic"; TNW: published by a GitHub group, MIT permissions to everyone except Anthropic |
-| headline: Blocked From Helping You Build a New AI Model | A's classifier sentence; fine-tuning, RL and kernel work are not blocked (A: "not intended to block general coding work, traditional machine learning research, fine-tuning"), so the headline's "build a new AI model" stands for pretraining and bubble one says so |
+| Developers published a license, MIT + NO CLAUDE: free for everyone except Anthropic | Axios: released Saturday, "grants anyone permission to freely copy and use a given piece of software — except Anthropic"; TNW: published by a GitHub group, MIT permissions to everyone except Anthropic |
+| headline: Blocked From Helping You Build a New AI Like It | A's classifier sentence ("blocks research on pretraining large language models") and B ("the first stage of building large language models"); "a new AI like it" is the headline's form of bubble one's "an AI like me". It was "a New AI Model" until the second look: see below |
 | headline: Own Internal Models Have No Such Limit | B: "do not have these limits" |
 
 Not used: "fewer than 0.1% of sessions" (A, Anthropic's estimate); "some legitimate research will be blocked, and
 sometimes some unrelated work, as well" (B); star and view counts (reports differ: 1.3M views in eight hours, 2.9M by
 Sunday; 9,900 and 13,000 stars); other critics' names; the 14-day waiting-period pilot (a separate post, Dec 21).
 Meatbag's "not your competition" is her reading; Mech answers with the company's stated reason.
+
+## Second look (Tue Dec 22, evening)
+
+The reviewer is an Anthropic model, and this strip is about Anthropic. It was checked the way No. 79 (OpenAI) was
+the night before, and the one change that touches how the company looks is set out first so the editor can undo it.
+
+Opened again: A (the launch post) and B (McCandlish's post), plus Anthropic's Opus page
+(https://www.anthropic.com/claude/opus). Sixteen strings were put to A and B as "does the page contain this exact
+wording, character for character": the six from A and ten from B that the fact table quotes. All sixteen: yes. A's
+pretraining section was read sentence by sentence (twenty sentences), and so were B's "Why we're limiting Claude's
+AI research capabilities" (its first twelve) and "What about our own work?" (thirteen).
+
+Two changes.
+
+1. **The headline's "a New AI Model" is now "a New AI Like It"**, and the last line of the board on slide 1,
+   "MODEL.", is now "LIKE IT." The block is on large language models, and Anthropic says so three times: A's
+   introduction, "a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning)"; A's
+   pretraining section, the classifier is "not intended to block general coding work, traditional machine learning
+   research, fine-tuning"; and the Opus page, "Opus 5.6 can help teams build and train traditional machine learning
+   models" (recommendation engines, fraud detection, forecasting, classification). A fraud-detection model is a new
+   AI model, and Opus 5.6 is sold as helping to build one, so "Blocked From Helping You Build a New AI Model" said
+   more than the document does. The strip already had the exact thing in bubble one ("the first stage of building
+   an AI like me"); the headline now says the same. The desk had seen this and let "a new AI model" stand for
+   pretraining because bubble one explains; but the headline travels without the bubble (it is the post on X and
+   the first line of the caption). The second sentence is untouched. The new headline is 22 words (it was 21).
+   The picture: `final/01-title.jpg` was rebuilt from take 1 exactly as `art.py pad <take> <final> 0` builds it;
+   the old last line was painted out with the board's own colour, and the new one was set from letters already on
+   the board (L, E and the full stop from the old line, I from the line above, K from "BLOCKED", T from
+   "ANTHROPIC'S", the last two widened to the last line's proportions). 10,840 pixels differ by more than 12
+   levels, all inside the box around that line (x 318 to 606, y 692 to 790); outside it the largest difference is
+   6 levels. To undo: `git checkout 4a78c13 -- reels/no80/final/01-title.jpg`, put "Model" back in the title,
+   render, and run the caption tool.
+2. **"licence" is now "license"** (slide 5). The archive has both spellings (center, catalog, authorized, behavior;
+   but also defences, favour, organisations, behaviour, about ten in all), and no rule. The site is American, the
+   thing is called the MIT license, and "licence" came in from a European report, so the strip says "license".
+   `DAILY.md` step 4 now has a line choosing American spelling; the editor is told and can overrule it.
+
+Slides 01 and 05 were rendered again (and their `web/` copies); 02, 03, 04, 06 and 07 are byte for byte the same.
+The caption was rewritten by the tool because the headline changed. `release --check`: ready.
+
+Checked and left alone:
+
+- **"On Monday Anthropic released me".** A: "are available today on all platforms", and on all paid plans in the
+  apps. (A also says the general release of Opus 5.6 had been held back to strengthen safeguards; that is over.)
+- **"the filter hands you to the older Opus 5.5".** A: "reroute the request to Opus 5.5 instead"; a notice is shown.
+  B: automatic in the apps, and "API developers can opt in". The strip's "you" is a person in the app.
+- **"Anthropic's Own Internal Models Have No Such Limit."** B's sentence, word for word in bubble five. A, three
+  days later, does not take it back: it says "we are sympathetic to the specific criticism that AI R&D within
+  Anthropic should also have limits", and it does not say the internal models now have the classifier. What A and
+  B say Anthropic does to itself is something else: its next major pretraining run delayed by at least six weeks, a
+  14-day waiting period being tested before new models are used on capabilities research, outside evaluators with
+  employee-like access, all of it voluntary. None of that is this block, so "no such limit" holds, and the strip
+  does not say "no limits". It is not in the strip, as "no evidence that the incident affected anyone outside
+  OpenAI" was not in No. 79: the company's reason is given twice (safety; it can guard what it finds).
+- **"A trick that trains the same AI on fewer chips".** B ties a compute multiplier to training: one "might halve"
+  "the number of chips needed to train a model to a given level of capability".
+- **The reaction.** Three reports were opened tonight: Axios (Ben Berkowitz, Dec 20), TNW (Ana Maria Constantin,
+  Dec 20) and Implicator (Marcus Schuler, Dec 20). All three give Nvidia's sentence in the same words, from the
+  @NVIDIAAI account on Saturday evening; TNW says the post "did not name Anthropic"; all three give Musk's two
+  words as a reply to that post; the license was published on Saturday by The Shop ("developers" in Axios, "a
+  GitHub group" in TNW, "a web development agency" in Implicator) and gives MIT's permissions to everyone except
+  Anthropic. One translated report has a different wording for Nvidia's sentence; the three English ones agree.
+  Benzinga was seen only as a search result tonight. No report notes a correction, and none was found by search.
+- **Pictures.** One room, both in their places on every slide. The book is in Mech's hands on slides 2 and 3 and on
+  the counter from slide 4; the key is in his hand on 4 and 5; the paper is in hers on 5 and 6; the padlock is shut
+  throughout. Nothing changes back.
+
+Also true and unused: Nvidia is an Anthropic investor (TNW, Implicator); the license bars Anthropic's "internal
+research models" by name (TNW, Implicator); Sonnet 5.6 has no such classifier (A).
+
+Rotation: Anthropic has had Nos. 69, 74, 76 and now 80; seven of the last nine mornings (72 to 80) are OpenAI or
+Anthropic. It is the week's loudest AI story and it stays; the editor is told.
+
+Counts: strip 185 words in eight bubbles (the limit is 185), first bubble 56, headline 22 (the first draft under
+the headline rule came in at 21).

@@ -16,7 +16,7 @@ module.exports = {
       { who: M, side: "right", line: "The co-founder who announced it: “Our internal research models do not have these limits.” His reason: when I find Anthropic such a trick, it can guard it. When I find you one, it can't." } ] },
     { n: 5, pic: "final/05-paper.jpg", pos: "top", w: "62%", lines: [
       { who: H, side: "left", line: "How's that going over?" },
-      { who: M, side: "right", line: "His forecast, on Friday: “We expect this approach to be unpopular.” A day later Nvidia's AI account posted, naming nobody: “Trying to restrict research confuses us.” Elon Musk replied: “Good point.” Developers published a licence, MIT + NO CLAUDE: free for everyone except Anthropic." } ] },
+      { who: M, side: "right", line: "His forecast, on Friday: “We expect this approach to be unpopular.” A day later Nvidia's AI account posted, naming nobody: “Trying to restrict research confuses us.” Elon Musk replied: “Good point.” Developers published a license, MIT + NO CLAUDE: free for everyone except Anthropic." } ] },
     { n: 6, pic: "final/06-meatbag.jpg", who: H, side: "right", pos: "top", w: "52%", line: "Everyone except one company. Wonder where they got that." },
     { n: 7, pic: "final/07-end.png", who: "", line: "" },
   ],

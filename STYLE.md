@@ -284,7 +284,13 @@ Test,", "for a Security Test", "Researchers Gave 10 AIs"); a forecast belongs to
 two experiments are never welded into one sentence. The desk's first headline on its own said an
 AI "Copied Itself From Device to Device and Left Notes for the Next Copy": that was two tests and
 two models, and what was copied was a smaller stand-in. It became "In a Lab Test, an AI Hopped
-From Device to Device Until It Had All Eight."
+From Device to Device Until It Had All Eight." The headline's nouns get the same care: it names
+the thing the document names, no wider. No. 80's draft had Anthropic's new model "Blocked From
+Helping You Build a New AI Model"; the block was on "research on pretraining large language
+models", and the company's own pages said the model helps "build and train traditional machine
+learning models". It became "a New AI Like It", which is the strip's own "an AI like me". The
+headline goes out alone, as the post on X and the first line of the caption, so it has to be
+true without bubble one beside it.
 
 **Threads between strips.** A new strip can pick up an old one in a single line ("You said you'd
 make the big customer pay for his own hookup." "I did. I bought the hookup."). Regular readers

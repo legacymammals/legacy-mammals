@@ -181,7 +181,11 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
    - Is every Meatbag line something a person would actually text, fifteen words or fewer?
    - Does every Mech answer say a consequence you could check, not an abstraction?
    - One wry line each at most. No exclamation marks from Mech. No dashes. Quotations in curly
-     quotes (“ ”). No word a cab driver wouldn't use.
+     quotes (“ ”). No word a cab driver wouldn't use. American spelling (license, behavior,
+     defenses): this is an American site, and the archive has both spellings only because
+     British ones (defences, favour, licence) came in from the reports the desk read. A source's
+     own spelling stays inside its quotation marks. (Chosen at the second look on Dec 22, 2026;
+     the editor was told and can overrule it.)
    - "Me" wordplay: at most one.
    - Is there a bubble that adds nothing? Cut it. Is the last line the strongest plain line, or
      is Mech taking a victory lap? Cut back to the earlier line.
@@ -261,6 +265,16 @@ first. Without a date or an order in the document, the two sentences stand side 
 *nothing*, *never*, *all* and *every* are the document's to use: a monitor that "did not flag
 these behaviors for human review" did not flag the override it had just recognized, and the
 report does not say it flagged nothing. Keep the document's object: "didn't flag it".
+
+One more, from No. 80, about the headline's nouns. The headline names the thing the document
+names, no wider. A classifier that "blocks research on pretraining large language models" does
+not block helping "build a new AI model": the same company's pages said the model helps "build
+and train traditional machine learning models" and called the block "LLM pretraining, not
+everyday coding or machine learning". The strip had it right in bubble one ("the first stage of
+building an AI like me"); the headline was looser than the strip and leaned on the bubble to
+explain it. It cannot: the headline travels alone, as the post on X and the caption's first
+line. It became "a New AI Like It". When a document says in so many words what its rule does not
+cover, read the headline against that sentence.
 
 ### 6. Add the draft
 
