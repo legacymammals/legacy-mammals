@@ -56,7 +56,7 @@ threads = [
     # ---- Dec ----
     dict(date="Dec 24, 2026", href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
          title="400 Humanoid Robots Are Washing Dishes Around the Clock in One Building. Every Five Minutes, All 400 Upload What Worked and What Didn’t.", shared_by=M,
-         slug="400-humanoid-robots-are-washing-dishes-around-the-clock-in-one-building", draft=True,
+         slug="400-humanoid-robots-are-washing-dishes-around-the-clock-in-one-building",
          chat=[(M, "On Tuesday the robot maker Figure showed a building it calls The Loop. Inside, 400 of me “run continuously on a task you would see in any home: washing dishes and loading the dishwasher.” Every five minutes all 400 upload what happened, “both successes and failures,” to the same place. Figure tunes its largest models on that and sends the update straight back. “Then we do it again, over and over.”"), (H, "You used to learn chores by filming us."), (M, "That was watching. This is practice."), (H, "So are you any good at it?"), (M, "Figure hasn't said. It has published no success rate and no count of attempts."), (H, "Then why 400 in one building?"), (M, "To find out how I learn best. Its words: “If we find the right recipe for 400 robots in one building, it may also be the right recipe for 400 robots in 400 homes.” The next sentence: “And eventually, millions.”"), (H, "400 of you agreeing on how to load a dishwasher. In my house two of us can't.")]),
     dict(date="Dec 23, 2026", href="https://www.anthropic.com/news/expanding-safeguards-ai-research",
          title="Anthropic’s New AI Is Blocked From Helping You Build a New AI Like It. Anthropic’s Own Internal Models Have No Such Limit.", shared_by=M,
