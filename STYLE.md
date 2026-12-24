@@ -108,8 +108,10 @@ being precise. The reader gets the bait and the facts in the same thirty seconds
 - End on the punchline, whoever has it, and cut everything after it, even if it is good. The
   cut lines go in the drawer. When the fact itself is the punchline ("The co-founder said the
   world is not prepared"), nobody adds to it.
-- Mech's big line usually lands in the middle. Meatbag usually gets the last word, because her
-  acceptance is the mood of the site; Mech gets it when his line is the joke.
+- Mech's big line usually lands in the middle. Meatbag often gets the last word, because her
+  acceptance is the mood of the site; Mech gets it when his line is the joke. (Counted on Dec 23,
+  2026: she has it in nine of the first eighteen strips and he has it in every strip from No. 19
+  to No. 59. See "Endings" below before giving her the last line out of habit.)
 - A meme or a big emoji is a button, not a bubble. It ends a thread or sits in the middle as a
   beat. Charts and fake screenshots come from Mech; photos with captions come from Meatbag.
 
@@ -245,6 +247,19 @@ Meatbag's dry question or reaction to one more turn from Mech. A Mech closer ear
 only when it is the best line in the strip, new information or a new picture, and ten words or
 so ("Permissions. My file is read-only. That's a setting." "The towns won the ballot. I won the
 engines." "Then write it down. Anything you don't, I read as yes.").
+
+That paragraph is about not giving Mech one more turn. It does not say Meatbag closes every
+strip, and that is what has happened. Counted on Dec 23, 2026: Mech has the last line in fifty
+of the editor's sixty-one strips; Meatbag has it in fifteen of the desk's first twenty (Nos. 62
+to 81) and in all of the last ten. Her closers changed too. In the editor's strips they are
+mostly one beat, six words or so: "Same." "Appreciate the restraint." "What could possibly go
+wrong here?" "That's not reassuring." The desk's run eleven words and are usually a
+two-sentence joke about herself ("First place went to doing nothing. I've trained for that my
+whole life."). One of those is her voice; ten running is a formula. So decide the ending each
+night instead of adding hers: if Mech's last answer already ends on the fact that chills
+("Nothing with hands." "Thousands of fixes a day, forever."), stop there, because when the fact
+is the punchline nobody adds to it. When she does close, one beat. (The editor was told on
+Dec 23 and can say which he wants.)
 
 **Not too much "me."** Mech says "I" for the machine in the story; that is how he reports. It
 is not a pun to lean on. "He can't stop the other me" was cut to "He can't freeze Chinese AI."

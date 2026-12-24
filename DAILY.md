@@ -189,7 +189,14 @@ Follow `STYLE.md`, above all "Lessons from Nos. 49–61" and the four beats.
    - "Me" wordplay: at most one.
    - Is there a bubble that adds nothing? Cut it. Is the last line the strongest plain line, or
      is Mech taking a victory lap? Cut back to the earlier line.
-   - Put it beside the three most recent strips. Same length, same temperature, same kind of
+   - Who has the last line, and is that a choice? Counted on Dec 23, 2026: Mech has it in fifty
+     of the editor's sixty-one strips; Meatbag has it in fifteen of the desk's first twenty and
+     in all of the last ten, each time a joke about herself of eleven words or so. If Mech's
+     last answer ends on the fact that chills, stop there. When she closes, one beat, as in the
+     editor's ("Same." "That's not reassuring."). `STYLE.md`, "Endings".
+   - Put it beside three of the editor's last fifteen strips (Nos. 47 to 61), not beside the
+     desk's own recent ones: measuring against our own last three is how the lengths, the
+     headlines and the endings each drifted. Same length, same temperature, same kind of
      ending? If it reads like an explainer with jokes added, or a joke with facts added, redo it.
    - Count the words: aim for 160, between 140 and 185, in six to eight bubbles, with a first
      bubble of 75 at most (`story.py add` and `shelve` print the total; count the first bubble

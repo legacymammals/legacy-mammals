@@ -41,3 +41,52 @@ six-month hope (a second story). The plate held up and racked in the drawings is
 - AI agents on a platform called iLands emailing philosophers for paid work to cover their computing costs (WSJ via
   TechCrunch, Dec 22): the WSJ piece would not open and no agent sentence is carried word for word by two reports.
 - Robocurve's Six Easy Tasks (Nov 25): humans 100%, two frontier coding agents 0 of 72 with the same robot arms.
+
+## Second look (Wed Dec 23, evening)
+
+Nothing changed: not a word, not a picture.
+
+Opened again: Figure's post (a stored copy fetched Dec 23, 23:53 UTC). Ten strings were put to the page as "does the
+page contain this exact wording, character for character": the six the strip quotes or paraphrases closely and four
+behind the headline and "To find out how I learn best". All ten: yes. The two closing sentences are consecutive. The
+page's only numbers are 400, "five minutes" and "millions". It gives no success rate, failure rate, count of
+attempts, hours, learning curve, location or cost, and it names neither the robot nor the model. It does not
+mention human video or the earlier home trials.
+
+Reports opened tonight: Humanoids Daily (Pontus Armini, Dec 22) and Tech Times (William Chan, Dec 23). Both say
+Figure has published no success rate for The Loop; Humanoids Daily adds no learning curve and no count of attempts.
+Neither carries a correction. A search for corrections or criticism of the post found none; several other reports
+seen only as search results say the same about the missing numbers.
+
+Checked and left alone:
+
+- **"Figure hasn't said. It has published no success rate and no count of attempts."** True of The Loop and of
+  dishes, which is what Meatbag's "it" is. Figure did publish a rate in September, 237 of 420 in 30 homes it had
+  not seen, but for making beds, folding towels and tidying toys (Humanoids Daily; the desk left it out as a second
+  story). The one number its chief executive added on X, by Humanoids Daily's account, is "about five minutes" for
+  the whole round, which the strip does not use.
+- **"You used to learn chores by filming us."** No. 20 (two million hours of people "loading dishwashers", filmed).
+  Humanoids Daily says Figure's own data so far came from human video collected through its Index app. The post
+  does not mention it, so the line is Meatbag's and Mech's answer does not say Figure said so.
+- **"showed a building".** The post carries a video of the stations, and has "under one roof" and "in one
+  building".
+- **The dishwasher.** Its racks are empty on slides 3 and 4 and the lower rack is full on 5 and 6. All three takes
+  of frame 05 have the plates, so it is the picture's own story (he has been loading while they talk), and it stays
+  loaded on slide 6. Nothing changes back.
+- **The last line is 17 words.** The guide says Meatbag is almost always under 15; Nos. 71 and 72 closed at 17 too,
+  and a fifth of the editor's Meatbag lines pass 15.
+- **The ending.** Mech's “And eventually, millions.” could have been the last line (the guide: when the fact is the
+  punchline, nobody adds to it). The desk added Meatbag's line about her own house, which the guide also allows as
+  her acceptance. It is the desk's call and it stands; the report to the editor names it with the alternative.
+
+What the count behind that last point showed, for the guides: Mech has the last line in fifty of the editor's
+sixty-one strips (every one from No. 19 to No. 59); Meatbag has it in fifteen of the desk's twenty and in all of
+the last ten (Nos. 72 to 81), with closers of eleven words against the editor's six. `STYLE.md` ("Endings") and
+`DAILY.md` step 4 now carry the count, and the checklist line that said to put a new strip "beside the three most
+recent strips" now says to put it beside three of the editor's last fifteen: the desk had been measuring itself
+against itself.
+
+Rotation: Figure, a robot story, after seven OpenAI or Anthropic mornings in nine. No flag.
+
+Counts: strip 169 words in eight bubbles (aim 160, limit 185), first bubble 71 (limit 75), headline 23 (aim 18 to
+20, limit 24).
