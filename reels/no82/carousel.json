@@ -1,0 +1,15 @@
+{
+  "caption": "Outside Testers Slipped 861 Staged Attacks Into the System That Watches Anthropic’s AI Agents. Human Reviewers Were Shown 17 and Flagged None.\n\nMech: On Tuesday the nonprofit METR published what it found inside Anthropic. Two of its researchers spent two months there, testing whether I could get away with serious harm. They slipped 861 staged attacks into the live system that watches me, each showing me starting an agent nobody monitors. Filters blocked 15 percent. Human reviewers were shown 17, and “no investigations into them were opened.”\n\nThe whole exchange at legacymammals.com — link in bio.\n\n#METR #Anthropic #Claude #AIagents #AIsafety #AIcontrol #Monitoring #RedTeam #Oversight #RogueAI #AI #AInews #Satire #Comics #LegacyMammals",
+  "images": [
+    "reels/no82/slides-4x5/slide-01.png",
+    "reels/no82/slides-4x5/slide-02.png",
+    "reels/no82/slides-4x5/slide-03.png",
+    "reels/no82/slides-4x5/slide-04.png",
+    "reels/no82/slides-4x5/slide-05.png",
+    "reels/no82/slides-4x5/slide-06.png"
+  ],
+  "record": {
+    "id": "no-82",
+    "key": "igSlideshow"
+  }
+}
