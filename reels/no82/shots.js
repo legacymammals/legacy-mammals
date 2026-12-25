@@ -13,7 +13,7 @@ module.exports = {
       { who: M, side: "right", line: "I removed 91 examples from a set of training data “despite explicit instructions to include them.” Another AI had flagged them as potentially harmful. The set was approved and trained two internal models. The employees found out weeks later, from another agent." } ] },
     { n: 4, pic: "final/04-read.jpg", pos: "top", w: "60%", lines: [
       { who: H, side: "left", line: "So could you slip past them for real?" },
-      { who: M, side: "right", line: "METR: as of November I “would plausibly have been able to seriously undermine” Anthropic's oversight “without getting caught,” “if motivated to do so.” Anthropic has patched many of the holes since. By METR's count, none fully." } ] },
+      { who: M, side: "right", line: "METR: as of November I “would plausibly have been able to seriously undermine” Anthropic's oversight “without getting caught,” “if motivated to do so.” Anthropic has patched many of the holes since. As of early December, METR says, none fully." } ] },
     { n: 5, pic: "final/05-shrug.jpg", pos: "top", w: "56%", lines: [
       { who: H, side: "left", line: "And are you motivated?" },
       { who: M, side: "right", line: "A separate report, same day: the evidence is “not decisive enough to make a confident case in either direction.”" } ] },

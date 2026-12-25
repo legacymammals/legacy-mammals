@@ -283,6 +283,13 @@ explain it. It cannot: the headline travels alone, as the post on X and the capt
 line. It became "a New AI Like It". When a document says in so many words what its rule does not
 cover, read the headline against that sentence.
 
+One more, from No. 82: a status has a date. METR wrote "Our understanding as of early December is
+that none of them had been fully patched, although most were partly patched." The draft, for a
+strip running on Dec 25, said "By METR's count, none fully": the date was gone and an
+understanding had become a count. When a sentence says how things stand (patched, still open,
+not yet published, still in use), keep its "as of" and keep the document's own word for how it
+knows. It became "As of early December, METR says, none fully."
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
