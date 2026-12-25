@@ -725,6 +725,16 @@
       "igDrawn": true,
       "igStory": "18144873889653241",
       "igStoryAt": "2026-12-24T14:05:15.829Z"
+    },
+    "no-82": {
+      "title": "Outside Testers Slipped 861 Staged Attacks Into the System That Watches Anthropic’s AI Agents. Human Reviewers Were Shown 17 and Flagged None.",
+      "at": "2026-12-25T14:01:32.556Z",
+      "x": "2136462860259844507",
+      "ig": "18269979883307793",
+      "igSlides": 6,
+      "igDrawn": true,
+      "igStory": "18200872441395950",
+      "igStoryAt": "2026-12-25T14:05:12.636Z"
     }
   }
 }
