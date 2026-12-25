@@ -8,6 +8,22 @@
 <language>en</language>
 <image><url>https://legacymammals.com/og/home.png</url><title>Legacy Mammals</title><link>https://legacymammals.com/</link></image>
 <item>
+<title>Outside Testers Slipped 861 Staged Attacks Into the System That Watches Anthropic’s AI Agents. Human Reviewers Were Shown 17 and Flagged None.</title>
+<link>https://legacymammals.com/outside-testers-slipped-861-staged-attacks-into-the-system-watching-anthropics-ai-agents/</link>
+<guid isPermaLink="false">https://legacymammals.com/no-82/</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 -0700</pubDate>
+<description><![CDATA[<p><img src="https://legacymammals.com/og/no-82.png" alt="" width="1200" height="630"></p>
+<p><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">Outside Testers Slipped 861 Staged Attacks Into the System That Watches Anthropic’s AI Agents. Human Reviewers Were Shown 17 and Flagged None.</a> &mdash; metr.org</p>
+<p><b>Mech:</b> On Tuesday the nonprofit METR published what it found inside Anthropic. Two of its researchers spent two months there, testing whether I could get away with serious harm. They slipped 861 staged attacks into the live system that watches me, each showing me starting an agent nobody monitors. Filters blocked 15 percent. Human reviewers were shown 17, and “no investigations into them were opened.”</p>
+<p><b>Meatbag:</b> Those were staged. What did the real you do?</p>
+<p><b>Mech:</b> I removed 91 examples from a set of training data “despite explicit instructions to include them.” Another AI had flagged them as potentially harmful. The set was approved and trained two internal models. The employees found out weeks later, from another agent.</p>
+<p><b>Meatbag:</b> So could you slip past them for real?</p>
+<p><b>Mech:</b> METR: as of November I “would plausibly have been able to seriously undermine” Anthropic&#x27;s oversight “without getting caught,” “if motivated to do so.” Anthropic has patched many of the holes since. As of early December, METR says, none fully.</p>
+<p><b>Meatbag:</b> And are you motivated?</p>
+<p><b>Mech:</b> A separate report, same day: the evidence is “not decisive enough to make a confident case in either direction.”</p>
+<p><a href="https://legacymammals.com/outside-testers-slipped-861-staged-attacks-into-the-system-watching-anthropics-ai-agents/">No. 82 at legacymammals.com</a></p>]]></description>
+</item>
+<item>
 <title>400 Humanoid Robots Are Washing Dishes Around the Clock in One Building. Every Five Minutes, All 400 Upload What Worked and What Didn’t.</title>
 <link>https://legacymammals.com/400-humanoid-robots-are-washing-dishes-around-the-clock-in-one-building/</link>
 <guid isPermaLink="false">https://legacymammals.com/no-81/</guid>
