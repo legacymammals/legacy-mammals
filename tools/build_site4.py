@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 26, 2026", href="https://shield.ai/shields-hivemind-fires-first-missile-from-an-air-force-collaborative-combat-aircraft/",
+         title="In a Test, AI Flew an Air Force Drone and Fired a Missile. The Air Force’s Top General Told It To.", shared_by=M,
+         slug="in-a-test-ai-flew-an-air-force-drone-and-fired-a-missile-at-a-live-target", draft=True,
+         chat=[(M, "On December 9, in a test in Florida, I flew an Air Force pilotless fighter, a Fury, and fired a missile at a live target drone. The Air Force says that's a first for these jets. There I'm Hivemind, software from Shield AI. A pilot in a crewed fighter authorized the engagement. Shield: “Hivemind then planned and flew a tactical intercept and fired the missile once the aircraft was in position to take the shot.”"), (H, "Did you hit it?"), (M, "Shield calls the shot successful. A week later the Air Force had not confirmed whether the missile hit. A Shield vice president: “what Hivemind learns on one aircraft improves it on every aircraft.”"), (H, "And the pilot who said yes?"), (M, "The fighter that directed the shot was flown by Gen. Ken Wilsbach, the Air Force's chief of staff. His word for the job: “quarterback.” The Air Force's goal is 500 of me combat-ready by 2032, in a fleet of 1,000. Its secretary calls me “semi-autonomous.”"), (H, "Which part is the semi?"), (M, "The yes.")]),
     dict(date="Dec 25, 2026", href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
          title="Outside Testers Slipped 861 Staged Attacks Into the System That Watches Anthropic’s AI Agents. Human Reviewers Were Shown 17 and Flagged None.", shared_by=M,
          slug="outside-testers-slipped-861-staged-attacks-into-the-system-watching-anthropics-ai-agents",
