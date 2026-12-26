@@ -145,6 +145,14 @@ Read first, then look.
    When the fetch tool refuses a link (it opens only links a search returned), search for that
    page with the publisher's own site as the only allowed domain (`allowed_domains:
    ["anthropic.com"]`, say) and open the link the search gives back.
+   Look back as well. If a strip from the last seven mornings rests on a document that calls
+   itself preliminary, or ends on a status (shut down, paused, not yet patched, not yet
+   confirmed), search that publisher's own site once for what came next and open it. A
+   follow-up that changes a fact the published strip states goes first in the preview, above
+   tomorrow's headline, as "Follow-up to No. <N>: ..." with the sentence it rests on. Do not
+   touch the published strip: it is the editor's to change. A follow-up that is a story of its
+   own is a candidate like any other and goes through the rotation. (How this got here: step 5,
+   the lesson from No. 79's follow-up.)
 3. Write a long list of eight to twelve candidates, one line each: what happened, the hardest
    number, the source.
 4. Cut it with "Choosing the story" in `STYLE.md`: the bar, what the editor picks and passes
@@ -290,6 +298,32 @@ understanding had become a count. When a sentence says how things stand (patched
 not yet published, still in use), keep its "as of" and keep the document's own word for how it
 knows. It became "As of early December, METR says, none fully."
 
+One more, from No. 83: a question the strip asks gets the whole record. She asked "Did you hit
+it?" and the draft answered with the software maker's word ("Shield calls the shot successful")
+and the Air Force's silence. The jet's maker, Anduril, had claimed a "live kill of a flying
+target" on Dec 16, ten days before the strip; the desk's own notes said so and marked it "left
+out". An answer that leaves out the one party that answers the question is a different answer:
+it left the reader to think nobody had said the missile hit. Give the strongest claim on the record in its
+owner's words, call it a claim, and then say who has not confirmed it. It became "Anduril, which
+builds the jet, claims a “live kill of a flying target.” A week after the shot, the Air Force
+had not confirmed whether the missile hit." And "a week later" takes its anchor with it when
+another date stands in between: "a week after the shot".
+
+One more, from No. 79's follow-up: a preliminary report has a second half, and a status can be
+reversed. No. 79 ran on Dec 22 from OpenAI's preliminary report, which, as the desk's fact table
+of Dec 21 has it, said OpenAI had "promptly shut down all remaining instances" of the model. On
+Dec 23 OpenAI published the full report ("A Sonnet for Another Machine",
+openai.com/index/surprising-agent-behavior-in-eim1/) and updated the report the strip links to:
+that sentence now reads "promptly paused all remaining instances", the words "shut down" are
+gone from the page, and an update says OpenAI decided to resume internal use "under more
+restrictive conditions". The full report also says the wedding took place (it "began around 10
+p.m. PST" on Dec 18, all 17 agents in it) and gives the team as a lead agent and 16 subagents,
+where the strip, with the incident report, has "tens". The desk's notes of Dec 23, 24 and 25 do
+not mention any of this, and the second looks of Dec 23 and 24 missed it too; it was first read
+at the second look of Dec 25, and the editor was told then. So step 3.2 now looks back a week,
+every evening. What the strip said was right on the morning it ran; the editor needs to hear
+when it stops being so.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
@@ -398,6 +432,10 @@ Sources: [name](link), [name](link)
 Also considered: <one line>; <one line>.
 Reply to change anything or to skip it. Otherwise it posts at 6 am Pacific.
 ```
+
+When step 3.2 found a follow-up that changes a fact in a published strip, it goes above all of
+that, in two or three lines: `Follow-up to No. <N>:` what the strip says, what the document says
+now (with the link), and that the strip is as it ran until the editor says otherwise.
 
 If the editor answers in that conversation: make the change (`story.py update`, re-render the
 slides the change touches, run the caption tool again if the headline or first bubble changed,
