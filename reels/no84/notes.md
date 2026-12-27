@@ -69,3 +69,68 @@ of a Microsoft web-server flaw, unsourced.
 
 No. 83: one search; SOFREP (Dec 26) still has no Air Force word on whether the missile hit. No. 82, No. 80: one search
 of metr.org and anthropic.com; no update or correction turned up. Nothing changes a published strip tonight.
+
+## Second look (Sat Dec 26, evening)
+
+Nothing changed: no word, no picture, no caption. `release --check`: ready.
+
+**Opened.** The governor's release of Dec 21 (GovDelivery copy, sent 12/21/2026 12:39 PM CST, no update or correction
+note). Ten strings were put to it as "does the page contain this exact wording, character for character": the
+quotation in bubble one, "between July 1, 2018 to December 9, 2026", "may include a combination of name, date of
+birth, contact information, Social Security number, or banking information", "suspends the two-week regulatory
+limit", "the two-week window Kansans have to file claims", "KDOL was targeted along with over 30 other states", "a
+letter by mail from KDOL", "in the coming weeks", "Findings to date show no signs that claim records were changed",
+"On December 8, public access to the system was disabled". All ten: yes. Asked what is not there: no entry method,
+no person, group, country or company, no AI model or tool, no account of how KDOL determined it was an AI agent, no
+count of people, no federal agency; the vendor is only "a third-party vendor"; the order is numbered 26-08, with no
+legal authority and no end date given. KDOL's release of Dec 10: headline "Unemployment Insurance System Outage"
+(the word is in the headline only; the body says "temporarily disabled" and "suspicious activity"), and "At this
+time, we do not see any evidence that the system has been compromised." word for word. KDOL's release of Dec 15:
+"the investigation has confirmed that artificial intelligence (AI) was used to gain unauthorized access to the UI
+system" word for word; it does not say how, or who, and does not yet say data was taken ("If personal information
+was accessed"). Reports opened: StateScoop (Dec 22, Keely Quinlan), Kansas Reflector (Dec 23, Anna Kaminski), The
+Sabetha Herald (Dec 24, reprinting KDOL's release of Dec 22), and StateScoop's Dec 11 piece on Maryland in the
+search result. dol.ks.gov answered with a client error again.
+
+**Checked and left alone.**
+
+- **"The release doesn't say. Or who sent me."** After No. 83 the question was whether anybody else has said. Nobody
+  read has. StateScoop (Dec 22) names no method for Kansas and no group; it quotes a Center for Internet Security
+  analyst on how such attacks work in general (password spraying, brute force, known flaws, perhaps social
+  engineering) and says the incidents may not come from one flaw or one vendor; the U.S. Department of Labor and its
+  inspector general lead a criminal investigation. Kansas Reflector (Dec 23) does not say how or who either. So the
+  strip's answer is the whole record, and it is worded as what the release says, which is the part that can be
+  checked.
+- **"because the public website has been off since December 8"** is a status, so its date was looked for. The
+  newest official word found is KDOL's release of Dec 22 (reprinted Dec 24): "We do not yet have an estimated date
+  for restoring full public access to the UI website"; new claims by phone were planned for Wednesday, Dec 23, a
+  date that "may change". Kansas Reflector, Dec 23: still closed to the public, no new claims. Nothing newer turned
+  up tonight. If the site reopens before 6 am the sentence would be stale; nothing suggests it will over the weekend.
+- **"the two-week limit on filing a claim".** The regulation limits how far back a claim can be dated; "the two-week
+  window Kansans have to file claims" is the governor's own phrase in the release.
+- **"Maryland called in the National Guard."** StateScoop, Dec 11: the order "calls the Maryland National Guard into
+  state service to provide additional cybersecurity support". Cyber support, not soldiers at the door; the sentence
+  is true as it stands.
+- **"It has found no sign that claims were changed or faked."** The release's "Findings to date"; early national
+  reports (AP, via others) described spikes in claims filed in dead people's names in other states. The strip gives
+  Kansas's finding as Kansas's.
+- **Slide 1** carries a shortened headline (it drops "and Took Personal Data"), as Nos. 79 and 82 did. **Slide 2**
+  shows one chair and no ticket kiosk where slides 3 to 5 show a bench of three and the kiosk; it is the close shot
+  and reads as the same lobby. Slides 3 to 5: one camera, both in the same spots, shutter half down in all three,
+  her claim form in the same hand. No bubble touches a face.
+
+**What the strip leaves out.** The vendor: Kansas Reflector names Tata Consultancy Services and a $43 million
+contract from 2022; the state names nobody. The federal criminal investigation. That payments restarted on Dec 21
+($2,577,396 to 2,930 claimants by Dec 22) and that existing claimants can certify weekly again. The free credit
+monitoring. The labor secretary's apology. That no report read explains how Kansas knows the intruder was an AI
+agent: the word is the state's, and the strip says "Kansas Says".
+
+**Rotation.** A state government and an intruder nobody has named: neither OpenAI nor Anthropic, the second morning
+running. **Ending.** Mech has the last line, twelve words, for the third night running; one line earlier would stop
+on her question. **Counts.** 180 words in seven bubbles, 62 in the first, a headline of 19 words in two sentences,
+six slides.
+
+**Follow-ups to the last five strips**, one search each on the publisher's own site: the Air Force's pages on the
+Dec 9 shot still say nothing on whether the missile hit (No. 83); nothing new from OpenAI since Dec 23 (No. 79, set
+out in its notes); nothing found that changes Nos. 80, 81 or 82. The desk's own look-back tonight covered Nos. 83,
+82 and 80.
