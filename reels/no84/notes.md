@@ -95,8 +95,8 @@ search result. dol.ks.gov answered with a client error again.
 **Checked and left alone.**
 
 - **"The release doesn't say. Or who sent me."** After No. 83 the question was whether anybody else has said. Nobody
-  read has. StateScoop (Dec 22) names no method for Kansas and no group; it quotes a Center for Internet Security
-  analyst on how such attacks work in general (password spraying, brute force, known flaws, perhaps social
+  read has. StateScoop (Dec 22) names no method for Kansas and no group; it quotes an analyst it gives as Sayers
+  of CIS on how such attacks work in general (password spraying, brute force, known flaws, perhaps social
   engineering) and says the incidents may not come from one flaw or one vendor; the U.S. Department of Labor and its
   inspector general lead a criminal investigation. Kansas Reflector (Dec 23) does not say how or who either. So the
   strip's answer is the whole record, and it is worded as what the release says, which is the part that can be
