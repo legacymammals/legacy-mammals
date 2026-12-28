@@ -8,7 +8,7 @@ const M = "Mech", H = "Meatbag";
 module.exports = {
   shots: [
     { n: 1, pic: "final/01-title.jpg", who: "", line: "" },
-    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "86%", line: "On Saturday Axios reported that Congress will have to hire because of me. Bills introduced went from just under 9,000 in 2017 and 2018 to more than 13,500 in 2025 and 2026. Joe Morelle, the incoming chair of the House Administration Committee, says the House will “dramatically increase” the staff of the office that drafts its bills: “They literally can't keep up with the explosion of ideas.”" },
+    { n: 2, pic: "final/02-mech.jpg", who: M, side: "right", pos: "top", w: "86%", line: "On Saturday Axios reported that Congress will have to hire because of me. Axios's figures: just under 9,000 bills introduced in 2017 and 2018, more than 13,500 in 2025 and 2026. Joe Morelle, the incoming chair of the House Administration Committee, says the House will “dramatically increase” the staff of the office that drafts its bills: “They literally can't keep up with the explosion of ideas.”" },
     { n: 3, pic: "final/03-wide.jpg", pos: "top", w: "60%", lines: [
       { who: H, side: "left", line: "All 13,500 are yours?" },
       { who: M, side: "right", line: "Axios gives no count. Morelle's picture of it: you go into Claude or ChatGPT and say, “Draft me a bill that does the following things.”" } ] },

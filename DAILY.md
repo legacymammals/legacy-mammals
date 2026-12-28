@@ -324,6 +324,20 @@ at the second look of Dec 25, and the editor was told then. So step 3.2 now look
 every evening. What the strip said was right on the morning it ran; the editor needs to hear
 when it stops being so.
 
+One more, from No. 85: a count taken from a report is the report's count until the record agrees
+with it. Axios gave "bills introduced in Congress" as "just under 9,000" for 2017 and 2018 and
+credited the Library of Congress, and the draft said it in Mech's own voice: "Bills introduced
+went from just under 9,000 in 2017 and 2018 to more than 13,500 in 2025 and 2026." The strip's
+second source, the House drafting office's statement, gives House bills introduced Congress by
+Congress, and its figure for those two years is 7,401; Congress.gov's results add 3,805 Senate
+bills. Neither
+7,401 nor 11,206 is "just under 9,000", and Axios does not say what it counted. When a number
+can be held against a public record, hold it there, and look first in the documents already
+open. When it does not match and the report does not say what it counts, give the number to the
+report by name and keep going; it became "Axios's figures: just under 9,000 bills introduced in
+2017 and 2018, more than 13,500 in 2025 and 2026." Do not put a number of your own working in
+its place.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
