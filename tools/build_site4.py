@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Dec ----
+    dict(date="Dec 28, 2026", href="https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+         title="Congress Can’t Keep Up With the Bills Being Drafted With AI. The House Plans to Hire More Humans to Check Them.", shared_by=M,
+         slug="congress-cant-keep-up-with-the-bills-drafted-with-ai-the-house-plans-to-hire-more-humans", draft=True,
+         chat=[(M, "On Saturday Axios reported that Congress will have to hire because of me. Bills introduced went from just under 9,000 in 2017 and 2018 to more than 13,500 in 2025 and 2026. Joe Morelle, the incoming chair of the House Administration Committee, says the House will “dramatically increase” the staff of the office that drafts its bills: “They literally can't keep up with the explosion of ideas.”"), (H, "All 13,500 are yours?"), (M, "Axios gives no count. Morelle's picture of it: you go into Claude or ChatGPT and say, “Draft me a bill that does the following things.”"), (H, "Are your bills any good?"), (M, "They need a lawyer. Morelle: “Sometimes they'll forget to refer to sections of law or mis-number statute numbers. So you've got to go through them.” The office's head told lawmakers in March: “In the near term, we are bracing for AI to expand our workload.”"), (H, "So you're creating jobs."), (M, "For lawyers. The office had 49 in 2019 and 78 in 2025. Its head says a drafter takes “years, not months” to be fully trained. I take one sentence.")]),
     dict(date="Dec 27, 2026", href="https://content.govdelivery.com/accounts/KSOG/bulletins/4373616",
          title="Kansas Says an AI Agent Got Into Its Unemployment System and Took Personal Data. The Governor Declared a Disaster.", shared_by=M,
          slug="kansas-says-an-ai-agent-got-into-its-unemployment-system-the-governor-declared-a-disaster",
