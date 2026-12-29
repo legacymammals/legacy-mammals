@@ -84,6 +84,11 @@ These rules all came from notes on finished slides.
   (`pos: "top"`, `side`, `w`). Ask for heads "no higher than the middle of the picture" and "plain
   wall, one flat colour to the top", then add headroom with `tools/art.py pad` and keep the top of
   the frame in the crop with `focus: "50% 0%"`. If a long bubble still reaches a head, pad more.
+  Resting on the top of Mech's monitor counts as reaching it: on No. 86's slide 5 a 48-word answer hid
+  the top 13 rows of the casing and the tile did not show it, so look at a long bubble's slide at full size. A
+  frame that is already bottom-aligned (`"50% 100%"`) can come down a little without new pad: each
+  point below 100 lowers the picture by about a row and a half (`"50% 82%"` is 30 rows on a 1212-row
+  frame). Give the same value to the slides that hold the same shot.
 - **A long bubble needs room.** Mech's opener runs 60 to 110 words and its bubble covers the top
   half of a slide: use a closer shot of him with 300 or more rows of pad and `w: "70%"` or wider.
   An answer of more than about 60 words beside a question will reach the heads in a wide shot:

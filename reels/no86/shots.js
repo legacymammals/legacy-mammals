@@ -20,5 +20,6 @@ module.exports = {
     { n: 6, pic: "final/06-look.jpg", who: H, side: "left", pos: "top", w: "50%", line: "So the jokes aren't for us." },
     { n: 7, pic: "final/07-end.png", who: "", line: "" },
   ],
-  focus: { 1: "50% 50%", 2: "50% 0%", 3: "50% 100%", 4: "50% 100%", 5: "50% 100%", 6: "50% 100%", 7: "50% 50%" },
+  // 5 and 6 sit 30 px lower than the bottom-aligned crop: Mech's long answer on slide 5 rested on the top of his head
+  focus: { 1: "50% 50%", 2: "50% 0%", 3: "50% 100%", 4: "50% 100%", 5: "50% 82%", 6: "50% 82%", 7: "50% 50%" },
 };

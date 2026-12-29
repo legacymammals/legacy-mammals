@@ -52,3 +52,75 @@ caption in 3 of 4 pairs.
 Nos. 79 to 85: no new fact found that changes a published strip. No. 84: WIBW's page, as stored Dec 28, still says
 KDOL has no date for reopening the system. No. 83: no Air Force confirmation of a hit found. No. 82: METR's page
 shows no update note in the parts read (the page is very long and was not read whole).
+
+## Second look (Mon Dec 28, evening)
+
+The reviewer is an Anthropic model, and the strip gives a number to Claude Opus 5.5 (53, the closest of the three
+AI judges to even). That line is as Mercor's chart has it and was not touched.
+
+No word of the strip changed. Slides 5 and 6 were set 30 px lower; the other five slides, every file in `final/`
+and the caption are byte for byte the same. `release --check`: ready.
+
+**Opened.** Mercor's post, four times (the stored copy of Dec 28, 16:10 UTC; dated Dec 22, 2026; Barton, Vatan and
+Robinson; no update or correction note). Seven strings were put to it as "does the page contain this exact
+wording": the 141 cartoons sentence, the 40 judges, the pairs, "not told beforehand", "it lost to the best humans
+74% of the time", "brevity and clarity" and "One possible reason: ...". All seven: yes. The windmill cartoon's two
+captions were read back as the strip has them, with "A is the contest winner, and B was written by AI." The chart's own description gives the share of
+pairs in which each kind of judge preferred the AI caption: experts 26, generalists 38, Claude Opus 5.5 53, Gemini
+4 Neon 69, GPT-6.3 Astra 81; those three are the only AI judges on the page. Then asked what is not there: no error
+bars or sample sizes for 53, 69 and 81 (the one count is 1,919 pairs for the experts); nothing said about Claude's
+53 in particular; nothing on why 6.2 wrote and 6.3 judged; no word on whether judges who follow the contest could
+recognize the published captions, or on the model having seen them in training. The Decoder's report (Dec 27,
+Matthias Bastian, no correction note) agrees on every figure it gives and carries no reply from OpenAI, Anthropic,
+Google or the magazine.
+
+**The change: slides 5 and 6 sit 30 px lower.** On slide 5 Mech's 48-word answer came down onto his own head: the
+bubble hid the top of the monitor's casing, about 13 rows of it (the face itself was clear). `focus` for 5 and 6
+went from "50% 100%" to "50% 82%" in `shots.js`, which keeps a little more of the frame's top and lowers the
+picture; there are now 17 rows of wall between the bubble and his head. Slide 6 holds the same shot, so it moved with
+5. The stage edge on 5 and 6 goes from row 1082 to 1112; slides 3 and 4 have it at 1095. To undo: put "50% 100%"
+back for 5 and 6 and render. The draft's slides are at commit 92cd232.
+
+**Checked and left alone.**
+
+- **"Lost to Humans 74% of the Time."** Mercor's sentence says "the best humans": the AI's captions were paired
+  with published finalists, and the post puts three finalists against about 4,000 entries a week. The first bubble
+  says "real finalists' captions" and quotes "the best humans"; the headline, alone, says "Humans". It is at 24
+  words, and the title slide's lettering ("...CAPTION CONTEST TO HUMANS 74% OF THE TIME.") is drawn, not typed.
+  True as it stands; left as written; the editor is told.
+- **"AI Judges Preferred the AI."** All three are over half. The page gives no margin for any of them.
+- **"That was the judges' note."** The desk marked this join as ours. It holds better than that: the judges wrote
+  a reason for every choice, and the post's chart counts the qualities the expert judges cited. Human captions were
+  cited more for brevity and clarity; AI captions more for originality and wit. Said of the panel, not of this pair.
+- **"Mercor's guess why."** In the post the sentence follows a chart of the AI judges' liking for AI captions
+  climbing from GPT-4o to GPT-6.2 Astra, under the heading "...and they're not getting much better." It explains why
+  AI judges find each new model funnier. The strip uses it for why they prefer the newest one's captions: the same
+  claim, read at its end point.
+- **"Mine:"** The post says option B "was written by AI" and that finalists never picked any of Astra's three
+  captions for this cartoon. Mech says "I" for every machine.
+- **"Nobody told them any were AI."** "Not told beforehand." After grading they were told, and were paid for
+  spotting the AI captions.
+- **The title slide** begins "IN A TEST", as DAILY.md asks, and is a short form of the headline.
+- **The other slides.** One stage, both in their places, the cartoon in his hand from slide 3 on, the three toy
+  robots staying once they arrive; no bubble on a face.
+
+**What the strip leaves out,** besides the desk's list. That AI captions tended to win on originality and wit.
+That the experts, asked afterwards to spot the AI captions, marked 77 percent of GPT-4o's as AI and 52 percent of
+GPT-6.2 Astra's (and 26 percent of the real finalists'). That the generalists were people on Mercor's own platform.
+And who Mercor is: its site says it is "organizing human intelligence to power the AI economy" for "the top AI
+labs" (seen in a search result; the home page was not opened), and the post's footer lists "Human data" and "Mercor
+benchmarks". A result in which expert humans and AI judges disagree suits a company that supplies human
+judgment; that reading is mine. Neither the strip nor The Decoder says what Mercor does.
+
+**Rotation.** Mercor's study; the writer is OpenAI's model, the three judges are Anthropic's, Google's and
+OpenAI's. **Ending.** Meatbag has the last line, six words, the first time since No. 81. **Counts.** 178 words in
+eight bubbles, 56 in the first, a headline of 24 words in two sentences, seven slides.
+
+**Follow-ups to the last seven strips (Nos. 79 to 85)**, one search each on the publisher's own site, none of
+which changes a published fact. No. 85: Axios's page still has no correction note and its page data still says
+last modified Dec 26, 15:31 UTC (stored copy of Dec 28, 16:48 UTC); the bill counts stand unexplained. No. 84:
+KDOL's newest release is still Dec 22's, with no date for the public website; Kansas Reflector's newest is Dec
+23's. No. 83: nothing after the mid-December Emerald Flag reports in Air & Space Forces Magazine. Nothing newer
+on metr.org (No. 82), figure.ai (No. 81), anthropic.com about the research safeguards (No. 80) or openai.com
+about EIM-1 (No. 79).
+
