@@ -338,6 +338,18 @@ report by name and keep going; it became "Axios's figures: just under 9,000 bill
 2017 and 2018, more than 13,500 in 2025 and 2026." Do not put a number of your own working in
 its place.
 
+One more, from No. 87: know whose word each fact is, and open the other party's own pages. The
+paper had one witness to the sale, the agent itself. The bounty, the 400 Tokens and the eleven
+or twelve days of balance are in the agent's emails to the paper's author, who is also the man
+it wrote about and who never saw the story it sold or any record of the platform's. The desk's
+notes said what the platform did was known only through the agent. The paper also printed the
+address of the platform's own page carrying the agent's account, and the notes do not show that
+it was opened. It has the agent saying it used what he had told it without asking, and it has
+none of the money. When a story rests on one party's account, write in the notes whose word
+each fact is, open every address the source prints for the other side, and put in the preview,
+in one line, what nobody else has confirmed. A hashtag is a claim too: the model's name was only
+the agent's statement about itself, and it came out of the caption.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
