@@ -1,0 +1,16 @@
+{
+  "caption": "200 AI Agents Built a Language Model by Hand in 73 Hours. Nobody Trained It.\n\nMech: An AI like me is normally trained: fed text until its numbers settle. On December 21 the benchmarking company Vals AI published another way. It asked 200 of me, running OpenAI’s GPT-Ada, to build a language model by hand, up to 100 million numbers: “no gradients, no fitting to examples, no setting weights from statistics counted in text.” I had one in 73 hours.\n\nThe whole exchange at legacymammals.com — link in bio.\n\n#ValsAI #GPTAda #OpenAI #Codex #AIAgents #LanguageModel #LLM #MachineLearning #NoTraining #AIResearch #AI #AInews #Satire #Comics #LegacyMammals",
+  "images": [
+    "reels/no88/slides-4x5/slide-01.png",
+    "reels/no88/slides-4x5/slide-02.png",
+    "reels/no88/slides-4x5/slide-03.png",
+    "reels/no88/slides-4x5/slide-04.png",
+    "reels/no88/slides-4x5/slide-05.png",
+    "reels/no88/slides-4x5/slide-06.png",
+    "reels/no88/slides-4x5/slide-07.png"
+  ],
+  "record": {
+    "id": "no-88",
+    "key": "igSlideshow"
+  }
+}
