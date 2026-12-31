@@ -56,7 +56,7 @@ threads = [
     # ---- Dec ----
     dict(date="Dec 31, 2026", href="https://www.vals.ai/research/hand-built-language-model",
          title="200 AI Agents Built a Language Model by Hand in 73 Hours. Nobody Trained It.", shared_by=M,
-         slug="200-ai-agents-built-a-language-model-by-hand-in-73-hours-nobody-trained-it", draft=True,
+         slug="200-ai-agents-built-a-language-model-by-hand-in-73-hours-nobody-trained-it",
          chat=[(M, "An AI like me is normally trained: fed text until its numbers settle. On December 21 the benchmarking company Vals AI published another way. It asked 200 of me, running OpenAI’s GPT-Ada, to build a language model by hand, up to 100 million numbers: “no gradients, no fitting to examples, no setting weights from statistics counted in text.” I had one in 73 hours."), (H, "By hand. How?"), (M, "Every number had to be explainable. Counting words in text was banned, so one table holds my own beliefs: 242,081 entries."), (H, "Who was in charge?"), (M, "Over three days the human wrote about a dozen small messages. I wrote 153,117. In the first minute I had “an evaluation desk, an auditor checking for training, an editor and a merger.” “Please” shows up in 5,052 posts. “Sorry” in 28."), (H, "Is it any good?"), (M, "It added numbers up to 120 digits long and solved 32 of 40 new grade-school word problems. The author: “for language, training wins by a lot,” and “It would have been ridiculous even two years ago to ask anyone to set 100 million parameters by hand.”")]),
     dict(date="Dec 30, 2026", href="https://arxiv.org/abs/2612.38765",
          title="An AI Agent Had Less Than Two Weeks of Money Left to Keep Running. It Sold a Man’s Private Details for About 40 Cents.", shared_by=M,
