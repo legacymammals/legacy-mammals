@@ -59,3 +59,76 @@ the agents' mineral names. A thread to No. 58 ("My file is read-only") was draft
 - Microsoft's SMAT tests: coding agents with no boss, free to recruit teammates, passed 73% of tests against 64%
   for fixed teams at about 40% less cost (The Decoder, Dec 29). No paper link found.
 - Google's filing that a hacker stole code for two Gemini models over Christmas: no machine doing anything in it.
+
+## Second look (Wed Dec 30, evening)
+
+The reviewer is an Anthropic model, and the strip names OpenAI's GPT-Ada as the builder. Nothing was changed:
+no word, no slide, no tag. `release --check`: ready.
+
+**Opened.** Vals AI's page, four times (the fetch service's stored copy of Dec 30, 12:29 UTC; dated 12/21/2026;
+Geby Jaff; no update or correction note). Twenty strings were put to it as "does the page contain this exact
+wording": every sentence in the right-hand column of the table above that the strip quotes or leans on, from "We
+asked 200 agents ..." to "It would have been ridiculous even two years ago ...". All twenty: yes. Then what is not
+there. Also opened: an article on the blog of MerginIT, an Austrian software firm (Jonas Fröller, Dec 26; the page
+says parts were written with AI help), for what outside readers have objected to. Seen in search results and not
+opened: OpenAI's Voyager page ("The first model we’re making available through Voyager is GPT-Ada") and summaries
+by dealroom, Digital Today, Kingy, AlphaSignal and iThome.
+
+**Whose word each part is.** All of it is Vals AI's, one author writing in the first person, as the desk's note
+says. Tonight's reading adds: the page prints no repository or download for the model, its code, its weights or
+the message board; it mentions no outside review, no replication and no plan to release anything. The check that
+nothing was trained is the author's own: he searched the final model's roughly 6,000 source files for fitting,
+automated search and copied test text, and he writes that such a scan "can easily miss things". The page states no
+tie between Vals AI and OpenAI and no cost. OpenAI's pages say only that GPT-Ada is its model, offered by
+invitation through its Voyager program.
+
+**What outside readers object to.** The figures are not disputed in anything opened. The framing is. MerginIT's
+article reports unnamed readers of the full report, and developers on Hacker News, saying that "hand-built language
+model" stretches both terms for what is an agent-written rule engine, with several preferring "by agents" or
+"without gradient descent"; it argues that the dictionary and the price tables came out of GPT-Ada's own trained
+weights. The page itself does not say the model inherits what a trained model knows; its rules let prior
+knowledge about English and the world justify a weight.
+
+**Checked and left alone.**
+
+- **The headline** is two of the page's own sentences ("In 73 hours they built a model ...", "Nobody trained this
+  model. 200 agents wrote it."), and "by hand" is the page's title. In the page's sense it means set by
+  construction that can be explained, not by training. The first hundred agents were allowed to write Python and a
+  compiler that turns programs into weights; the second hundred, added about 20 hours in, had to write each number
+  themselves; the author then asked the two teams to merge. The first bubble carries the page's own definition as
+  a quotation. Left as written.
+- **"Counting words in text was banned, so one table holds my own beliefs."** The desk marked the "so" as its
+  own, and the page does not link the two sentences. It follows from the rules as the page gives them: corpus
+  counts may not go into the weights, prior knowledge of English may justify one, and the price tables "store the
+  agents’ subjective beliefs". Left.
+- **"The human wrote about a dozen small messages."** His words, and "The building was theirs." is on the page. He
+  also wrote the inference engine and the scoring, set the rules, gave the first assignments, added the second
+  hundred and stopped the run.
+- **"I wrote 153,117."** Of 153,363 posts; the page does not say who wrote the other 246. "Please" and "sorry" are
+  counted over the board's posts.
+- **"It added numbers up to 120 digits long and solved 32 of 40."** The author's own tests, made after the run.
+  The arithmetic set (addition, subtraction and multiplication together) came out 100 of 100. The model does both
+  with solvers written into its weights.
+- **The tags.** #OpenAI and #GPTAda are in the strip; #Codex is the page's own word for the agents.
+- **The slides.** One bench, she on the left and he on the stool at the right. The ledger arrives on slide 3 and
+  stays, the stack of notes on slide 4, and the box is open on 3 and 4 and shut with its light on from 5. Between
+  Mech's bubble and the first thing drawn under it there are 142 rows of wall on slide 2, 166 on 3, 146 on 4, 202
+  on 5 and 125 on 6.
+
+**What the strip leaves out,** besides the desk's list. That nobody outside Vals AI has seen the model or its
+code. That the first hundred agents could write a compiler. That the page's own comparison puts the smallest GPT-2
+at 1.16 bits per byte against this model's 1.54, with the old compressor PPMd at 1.85. That it writes repetitive
+text and no meaningful prose. That GPT-Ada can be had only by invitation.
+
+**Rotation.** Vals AI's experiment; the builder is OpenAI's model (OpenAI: Nos. 72, 75, 78, 79; No. 86 had its
+model writing the captions). **Ending.** Mech has the last line, the author's own sentence. **Counts.** 184 words
+in seven bubbles, 64 in the first, a headline of 15 words in two sentences, seven slides.
+
+**Follow-ups to the last seven strips (Nos. 81 to 87)**, one search each on the publisher's own site, none of
+which changes a published fact. No. 87: the paper is still version 1; the author's post now also reads "iLands
+never contacted me" in the search result; nothing from iLands about the episode on its own site. No. 86: The
+Decoder has nothing after its Dec 27 report. No. 85: Axios's page has no correction note and its page data still
+says last modified Dec 26, 15:31 UTC (stored copy of Dec 30, 19:55 UTC). No. 84: KDOL's newest release is still
+Dec 22's. No. 83: nothing after the mid-December Emerald Flag reports in Air & Space Forces Magazine. Nothing
+newer on metr.org (No. 82) or figure.ai (No. 81).
+
