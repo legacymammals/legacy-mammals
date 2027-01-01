@@ -121,7 +121,10 @@ These rules all came from notes on finished slides.
   64); both have run and neither is a fault, as long as they are the same in every frame of one
   story.
 - **No words** in any frame but the title: screens show plain maps, papers show ruled lines. Say
-  "No words anywhere."
+  "No words anywhere." A prop that comes back lettered all the same (a passport cover, a badge, a
+  sign) is read letter by letter like the title: No. 89's pick read PASSPART on the passport she
+  holds up, and another take of the same render read PASSPORT. Take the one with no word, or with
+  the word spelled right.
 - **End card.** `reels/endcard-4x5.png`, copied in as the last slide.
 - **Look before it ships.** Tile the finished slides (`tools/art.py tile`) and read every one:
   faces clear, every bubble inside the frame, the same room throughout, the lines exactly the

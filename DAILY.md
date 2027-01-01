@@ -350,6 +350,20 @@ each fact is, open every address the source prints for the other side, and put i
 in one line, what nobody else has confirmed. A hashtag is a claim too: the model's name was only
 the agent's statement about itself, and it came out of the caption.
 
+One more, from No. 89: read the strip on the morning it runs, and ask what a number counts. The
+draft was written on Dec 31 for Jan 1 and had Mech say "Next year the government plans to develop
+AI counselors for public offices." The source's next year was 2027, the year the strip would
+appear in; on the morning it posted the sentence would have pointed at 2028. Every word about
+time (next year, this month, yesterday, on Wednesday) is read against the date the strip carries,
+not the evening it is written: a week, a month or a year can turn in between. The same draft gave
+a government figure as "Its count for the main services: about 23,000 weekly users in October,
+about 1.17 million in December." The release named no service and no method, and both numbers
+had been published three weeks earlier by an app tracker as its estimate for one app. When an
+official figure comes with no source and no method, search for the number itself: it may be
+somebody else's, and it may count less than the sentence says. It became "Its figure for one
+major service"; the strip still gives it as the government's, because the release does not say
+where it comes from.
+
 ### 6. Add the draft
 
 Write `story.json` (in your scratch folder):
