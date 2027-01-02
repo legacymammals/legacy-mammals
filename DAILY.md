@@ -97,9 +97,10 @@ Read `status`.
 - *Every evening: the Instagram token.* It lasts 60 days. `publish.yml` asks Instagram for a fresh
   one on the 1st and 15th, but can keep it only if the editor has added the repository secret
   `SECRETS_TOKEN` (a fine-grained GitHub token for this repository with Secrets: read and write;
-  only he can add it, in GitHub, never through chat). As of Dec 20, 2026 he has not: the renewals
-  of Nov 1, Nov 15, Dec 1 and Dec 15 each got a fresh token and had nowhere to keep it. The token
-  in use was still working on the evening of Dec 20, more than 60 days after Instagram posting
+  only he can add it, in GitHub, never through chat). As of Jan 1, 2027 he has not: the renewals
+  of Nov 1, Nov 15, Dec 1, Dec 15 and Jan 1 each got a fresh token and had nowhere to keep it
+  (the workflow marks such a run as failed; that is the expected outcome, not a fault). The token
+  in use was still working on the evening of Jan 1, more than 60 days after Instagram posting
   began with it on Oct 21. So either those renewals extend it even though the fresh token is
   lost, or it is newer than that; its expiry cannot be read from here, and the editor has been
   told both things. Run the key check, which posts nothing and prints no secrets:
@@ -363,6 +364,19 @@ official figure comes with no source and no method, search for the number itself
 somebody else's, and it may count less than the sentence says. It became "Its figure for one
 major service"; the strip still gives it as the government's, because the release does not say
 where it comes from.
+
+One more, from No. 90: when a sentence is cut, look at what the next one now points at. The
+government's note said AI contributes "a tale evoluzione", to this development, and this
+development was the sentence before it: attacks through software flaws going from 7.1 to 60.6 percent of cases. The
+draft cut that sentence for length and kept "It says AI, agents especially, is part of why", so
+"why" came to rest on the sentence that was left, a count of incidents ten times the year
+before's, which the note does not put down to AI. It became what the note says for certain: AI
+"finds weak points in as little as a few seconds". The same count raised the other question to
+ask of any year-on-year figure: did the rules for counting change in between? Here they had (far
+more organizations had to report incidents from January 2026), the note did not say so, and under
+the new rules the monthly count still doubled. The strip kept the comparison as the government's
+and the preview told the editor both halves. (governo.it and acn.gov.it refuse the fetch tool;
+a search limited to the site shows the page's own text.)
 
 ### 6. Add the draft
 
