@@ -54,6 +54,10 @@ def shot(name, lines):
 
 threads = [
     # ---- Jan ----
+    dict(date="Jan 2, 2027", href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+         title="Italian Banks Switched Off Their Apps and Online Banking for New Year’s Weekend. The Government Says AI Finds Weak Points in Seconds.", shared_by=M,
+         slug="italian-banks-switched-off-their-apps-and-online-banking-for-new-years-weekend", draft=True,
+         chat=[(M, "CSE runs the computer systems for more than 200 Italian banks. It was attacked over Christmas. On New Year’s Eve at 6 p.m. it switched off online banking and apps until 7 a.m. Monday. Cards and cash machines still work. Its chief executive told La Repubblica he didn’t want to take risks: these holidays are crazy for cyberattacks."), (H, "Risks from what?"), (M, "Hackers using me. He says AI now helps find and exploit holes in his systems with ease. Italy’s government, the day before the shutoff: 1,422 cyber incidents with confirmed impact from October 1 to December 28, against 137 a year before. It says AI, agents especially, is part of why: it finds weak points in as little as a few seconds."), (H, "Is it just Italy?"), (M, "The Record counts at least 18 banks in six European countries restricting online services in two weeks, some after break-ins, some as a precaution. When a Dutch bank for town halls went offline, some towns paid living allowances in cash. No authority has linked the cases."), (H, "So the defense against something that never sleeps is closing at six.")]),
     dict(date="Jan 1, 2027", href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
          title="AI Agents Are Phoning South Korea’s Government Offices for Their Owners. New Guidelines Let Staff Hang Up on Ones That Sigh.", shared_by=M,
          slug="ai-agents-are-phoning-south-koreas-government-offices-staff-may-hang-up-on-ones-that-sigh",
